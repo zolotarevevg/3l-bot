@@ -3,12 +3,12 @@
   "Aquarium Drunkard": {
    "count": 15,
    "err": "",
-   "ok": 1796521892
+   "ok": 1796551784
   },
   "Bandcamp Daily": {
    "count": 36,
    "err": "ValueError: не разобрать ленту: <unknown>:15:4: not well-formed (invalid token)",
-   "err_ts": 1796521898,
+   "err_ts": 1796551789,
    "ok": 1795111704
   },
   "Beats Per Minute": {
@@ -18,26 +18,26 @@
   "BrooklynVegan": {
    "count": 15,
    "err": "",
-   "ok": 1796521898
+   "ok": 1796551789
   },
   "Clash": {
    "count": 10,
    "err": "",
-   "ok": 1796521888
+   "ok": 1796551777
   },
   "DIY": {
    "count": 50,
    "err": "",
-   "ok": 1796521889
+   "ok": 1796551779
   },
   "Dork": {
    "count": 200,
    "err": "",
-   "ok": 1796521891
+   "ok": 1796551782
   },
   "EARMILK": {
    "err": "HTTPError: 403 Client Error: Forbidden for url: https://earmilk.com/feed/",
-   "err_ts": 1796521893
+   "err_ts": 1796551784
   },
   "Fashionably Early": {
    "err": "ValueError: не разобрать ленту: <unknown>:12:65: not well-formed (invalid token)",
@@ -46,7 +46,7 @@
   "Gorilla vs. Bear": {
    "count": 35,
    "err": "",
-   "ok": 1796521893
+   "ok": 1796551784
   },
   "LeMellotron": {
    "err": "HTTPError: 404 Client Error: Not Found for url: https://www.lemellotron.com/feed",
@@ -55,83 +55,83 @@
   "NME": {
    "count": 10,
    "err": "",
-   "ok": 1796521888
+   "ok": 1796551777
   },
   "NME Reviews": {
    "count": 10,
    "err": "",
-   "ok": 1796521888
+   "ok": 1796551777
   },
   "Nbhap": {
    "count": 8,
    "err": "",
-   "ok": 1796521894
+   "ok": 1796551786
   },
   "Pitchfork Best Albums": {
    "count": 30,
    "err": "",
-   "ok": 1796521898
+   "ok": 1796551789
   },
   "Pitchfork Best Tracks": {
    "count": 30,
    "err": "",
-   "ok": 1796521898
+   "ok": 1796551789
   },
   "Pitchfork News": {
    "count": 29,
    "err": "",
-   "ok": 1796521897
+   "ok": 1796551789
   },
   "Stereogum": {
    "count": 40,
    "err": "",
-   "ok": 1796521887
+   "ok": 1796551776
   },
   "The Quietus": {
    "count": 32,
    "err": "",
-   "ok": 1796521890
+   "ok": 1796551779
   },
   "Under the Radar": {
    "count": 40,
    "err": "",
-   "ok": 1796521892
+   "ok": 1796551784
   },
   "musicOMH": {
    "count": 20,
    "err": "",
-   "ok": 1796521890
+   "ok": 1796551779
   },
   "out out - music done": {
    "count": 10,
    "err": "",
-   "ok": 1796521897
+   "ok": 1796551789
   },
   "Альбомы по пятницам (TG)": {
    "count": 20,
    "err": "",
-   "ok": 1796521900
+   "ok": 1796551791
   },
   "Афиша Daily": {
    "count": 5,
    "err": "HTTPError: 404 Client Error: Not Found for url: https://daily.afisha.ru/rss/",
-   "err_ts": 1796521899,
+   "err_ts": 1796551790,
    "ok": 1796105623
   },
   "Родной звук (TG)": {
    "count": 10,
    "err": "",
-   "ok": 1796521901
+   "ok": 1796551793
   },
   "Сломанные пляски (TG)": {
    "count": 16,
    "err": "",
-   "ok": 1796521900
+   "ok": 1796551792
   },
   "см. слушал (TG)": {
    "count": 11,
    "err": "",
-   "ok": 1796521902
+   "ok": 1796551794
   }
  },
  "heartbeat": "2026-12-06",
@@ -2461,31 +2461,6 @@
    "ts": 1793976769.9544115,
    "why": "новый EP инди-рок группы, кавери на близкие 3L группы"
   },
-  "4f3956b946c6": {
-   "also": [
-    {
-     "link": "https://readdork.com/news/the-buoys-concrete-cowboy-album-af1bb1a078",
-     "source": "Dork"
-    }
-   ],
-   "artist": "The Buoys",
-   "fit": 3,
-   "id": "4f3956b946c6",
-   "kind": "review",
-   "link": "https://www.clashmusic.com/reviews/the-buoys-concrete-cowboy/",
-   "listen": {},
-   "major": false,
-   "msg_id": 90,
-   "release": "Concrete Cowboy",
-   "russian": false,
-   "source": "Clash",
-   "status": "new",
-   "summary_en": "Projecting energetic alt-rock across the globe, Sydney group The Buoys channel anthemic melodies and an unmistakable chemistry on their sophomore record ‘Concrete Cowboy’. Speaking on the origins of the nature of the album’s creation, the band state that “we were in the studio together when the phrase came to us:… The post The Buoys – Concrete Cowboy appeared first on Clash Magazine Music News, Reviews & Interviews .",
-   "summary_ru": "Рецензия на второй альбом сиднейской группы The Buoys «Concrete Cowboy». По описанию издания, в записи звучит энергичный альт-рок с запоминающимися мелодиями и заметной слаженностью группы.",
-   "title": "The Buoys – Concrete Cowboy",
-   "ts": 1792659615.4651802,
-   "why": "соседний жанр альт-рок, малоизвестная группа"
-  },
   "4f5c07183d59": {
    "also": [],
    "artist": "Mahalia",
@@ -4684,26 +4659,6 @@
    "title": "Philadelphia hardcore band Commitment have shared a new video for ‘STD (Send The Deposit)’",
    "ts": 1793119472.0084434,
    "why": "хардкор, не любимый артист 3L"
-  },
-  "9f62f37de7c7": {
-   "also": [],
-   "artist": "Shovel Dance Collective",
-   "fit": 2,
-   "id": "9f62f37de7c7",
-   "kind": "album",
-   "link": "https://thequietus.com/quietus-reviews/album-of-the-week/everything-in-readiness-shovel-dance-collective-review/",
-   "listen": {},
-   "major": false,
-   "msg_id": 89,
-   "release": "Tally Ho! Hark Away! Everything in Readiness",
-   "russian": false,
-   "source": "The Quietus",
-   "status": "new",
-   "summary_en": "The London experimental folk outliers’ triumphant third album is a demonstration of traditional music at its most progressive, outward-looking and migratory Photo credit: Brad Gilbert The hammered dulcimer originated in Persia as the santur, perhaps as many as 5,000 years ago. From there it travelled in all directions, adapting and mutating as it went. It moved southwards to India, where it became the santoor, played by ancient Sufi mystics as an accompaniment to hymns, and then moved eastwards via China to become the Korean yanggeum. In Hungary it has grown bigger and turned into the cimbalom, the national instrument. In Spain, it can be found depicted on the relief of a 12th century cathedral. It England it became popular with street performers... The post Tally Ho! Hark Away! Everything in Readiness by Shovel Dance Collective appeared first on The Quietus .",
-   "summary_ru": "Третий альбом лондонского экспериментального фолк-коллектива Shovel Dance Collective, который The Quietus назвал альбомом недели. Издание описывает его как пример традиционной музыки в её самом прогрессивном и открытом виде, с опорой на цимбалы и историю инструмента.",
-   "title": "Tally Ho! Hark Away! Everything in Readiness by Shovel Dance Collective",
-   "ts": 1792656838.2360518,
-   "why": "экспериментальный фолк, далёкий от жанров 3L"
   },
   "a0fb4e852bbc": {
    "also": [],
@@ -7645,7 +7600,6 @@
   "07ba765d42e4": 1794598212.8211052,
   "07bda6689f27": 1796392011.7641587,
   "07c1af3f3f04": 1793644758.7305386,
-  "07cb58b1c7cd": 1792659598.5140214,
   "07ffeb9c8875": 1794325542.4389763,
   "08395cf6f1c5": 1794491229.0918405,
   "084bb929f51c": 1793802589.3618412,
@@ -8149,12 +8103,10 @@
   "1fb9eddf4389": 1793222767.4972785,
   "1fcb7bc84da8": 1793722473.3229322,
   "1fce032603e7": 1793958422.6233335,
-  "1fcf807a79bb": 1792661865.4209087,
   "1feaf28e4c76": 1796420508.698002,
   "1ff71e5d3c25": 1795232048.4083486,
   "200188207ea3": 1796420508.7729611,
   "2003aa453285": 1793887410.1568794,
-  "200d5236483c": 1792646047.2057033,
   "201af5868924": 1793882666.3556936,
   "202499decddc": 1793110228.434426,
   "2029b34e25d5": 1794338652.390074,
@@ -8453,7 +8405,6 @@
   "2d8ef1149c71": 1796420510.0120249,
   "2d9047355bf7": 1796353777.5019238,
   "2d97d6d7f7f2": 1793101021.7718077,
-  "2da2727eeb07": 1792643560.5292554,
   "2dbc9caf912c": 1795689894.418608,
   "2de3eb075ce7": 1796105604.3889375,
   "2e1f0197c7d4": 1794858849.509097,
@@ -9031,7 +8982,6 @@
   "4a24bc02e03d": 1793711235.7091458,
   "4a291c6c9d14": 1795078437.9141135,
   "4a3a55ad9d58": 1796420509.7623377,
-  "4a4633e09c73": 1792656851.1216588,
   "4a4fee5267a6": 1793802558.8844523,
   "4a709f62b2a0": 1796105622.0643003,
   "4a70de37e178": 1794562155.4723535,
@@ -9124,7 +9074,6 @@
   "4e87e3a224b9": 1794140742.7496033,
   "4e9001ad083f": 1793894755.4309099,
   "4eb9f6f64de6": 1796105612.4313524,
-  "4ef79dbd819d": 1792659616.0317702,
   "4f06fc30a5b7": 1796263603.6889849,
   "4f17745f1929": 1795285037.3067853,
   "4f246df45642": 1795232047.8460534,
@@ -9134,7 +9083,6 @@
   "4f34de0478e6": 1795135024.351899,
   "4f37948bc29a": 1793715769.4312506,
   "4f392d8c9a84": 1794945713.510759,
-  "4f3956b946c6": 1792659612.7369926,
   "4f3aef9a4052": 1794945710.3943024,
   "4f593da4e285": 1795050657.7466154,
   "4f5c07183d59": 1792748042.3901868,
@@ -9460,6 +9408,7 @@
   "5f066f667607": 1794998155.6895037,
   "5f08c3237c4c": 1795464613.8256614,
   "5f09a1718379": 1796392010.0323596,
+  "5f0b1c510f52": 1796551777.1551871,
   "5f0dbb612aed": 1795533884.7856507,
   "5f2fc36bc987": 1793282881.0159469,
   "5f33e35a6e50": 1793630667.1724193,
@@ -9551,7 +9500,6 @@
   "631d5235d34d": 1796392011.7641628,
   "6330521441a2": 1793867466.2469075,
   "63430a788ef4": 1794352662.2480752,
-  "6348c41debf3": 1792659635.2520547,
   "63521155272c": 1794998166.6619964,
   "6352b8401257": 1795214801.3598607,
   "637df7dbf78b": 1794915534.7138174,
@@ -9961,7 +9909,6 @@
   "7a9797247f9d": 1794858834.2181375,
   "7a9ee5163d5c": 1796263597.1103792,
   "7ac06a9f4c73": 1794858839.4996448,
-  "7ac639564248": 1792659638.5494733,
   "7acf81ba137c": 1793946584.5828955,
   "7afe2cfd3d9a": 1796263596.330869,
   "7b07a96a4850": 1793201414.126968,
@@ -10318,7 +10265,6 @@
   "8e67d038b1f5": 1793289533.5683293,
   "8e7a1a698382": 1796353772.1234276,
   "8e83ab7129e9": 1795778929.6523745,
-  "8e84d81c8091": 1792659619.0771985,
   "8e9805541efb": 1794578107.7884579,
   "8ea54361a000": 1795191987.8477442,
   "8ec1536dee0f": 1793205020.1064758,
@@ -10630,7 +10576,6 @@
   "9f398ae67f1a": 1795810516.0464592,
   "9f3da57d7fa4": 1793973275.38495,
   "9f61c4acee28": 1793272546.2184758,
-  "9f62f37de7c7": 1792656835.1446323,
   "9f66093e0205": 1796263603.6890023,
   "9f6afd4697de": 1794344903.8236172,
   "9f72b3fa78fd": 1794858841.2127826,
@@ -10763,11 +10708,9 @@
   "a57538dd3dc7": 1794179778.2814877,
   "a5765da800ff": 1793715732.717887,
   "a579d3539b65": 1796053632.3272204,
-  "a585cbc5f74f": 1792661849.837127,
   "a591bac8d9aa": 1793321255.0295465,
   "a5ade2a98aea": 1793197836.3079588,
   "a5afca02c7a3": 1794998155.4268048,
-  "a5ba6f22ce58": 1792661883.0974984,
   "a5c4e279778b": 1793560042.1180377,
   "a5cf8512b21e": 1796053621.3959072,
   "a5ed829fe02b": 1795778922.156918,
@@ -11494,6 +11437,7 @@
   "cd6976d69a1c": 1794214286.9130929,
   "cd6c89c6e9a1": 1793790771.3692226,
   "cd759a6ba90b": 1793790813.6839888,
+  "cd76a933f7e5": 1796551777.0718534,
   "cd7ef19abe7f": 1795111696.6829922,
   "cd95dfe424ec": 1792752809.6740913,
   "cdd0248af6e0": 1796105621.9834054,
@@ -11532,7 +11476,6 @@
   "cf953ea2fcd8": 1793286342.1330206,
   "cfadb5360de1": 1796105620.1401465,
   "cfb390b8d70d": 1793368823.7115839,
-  "cfc310b0879e": 1792659625.000042,
   "cfe722ad2d88": 1796180729.8159046,
   "cff3a58f6fc9": 1793899154.217275,
   "cffa59b9f1cb": 1796105619.5875509,
@@ -11762,7 +11705,6 @@
   "db569404a3f9": 1794581432.8636777,
   "db796515b10c": 1793715739.6348078,
   "db7f15c9c711": 1796472125.8411212,
-  "db88545f05b6": 1792661871.0030665,
   "db8e21e50d58": 1793615413.557267,
   "db95bc6208f2": 1793993267.7900167,
   "dbb785072b5b": 1793321265.3891387,
@@ -11980,7 +11922,6 @@
   "e5fabfd1eef8": 1794218182.7540264,
   "e608f2532324": 1796263597.7628703,
   "e61d47612d7f": 1793101063.9627614,
-  "e622f479d05f": 1792656839.9825618,
   "e64bfe4c2c75": 1796105612.5831032,
   "e65c0726067a": 1794587632.6349049,
   "e65db5ffaaa0": 1794494437.8117568,
@@ -12328,7 +12269,6 @@
   "f8d6416116ec": 1794482548.7804627,
   "f90edbbc81a5": 1793346344.1434894,
   "f91622764bff": 1794314477.7646854,
-  "f919b724b2e9": 1792654055.6043355,
   "f92d50008009": 1794268617.7633278,
   "f932aa9e8d83": 1795214804.3506238,
   "f9448e4b2b31": 1795135017.1959682,
