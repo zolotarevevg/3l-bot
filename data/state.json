@@ -3,12 +3,12 @@
   "Aquarium Drunkard": {
    "count": 15,
    "err": "",
-   "ok": 1797558387
+   "ok": 1797578585
   },
   "Bandcamp Daily": {
    "count": 36,
    "err": "ValueError: не разобрать ленту: <unknown>:15:4: not well-formed (invalid token)",
-   "err_ts": 1797558392,
+   "err_ts": 1797578591,
    "ok": 1795111704
   },
   "Beats Per Minute": {
@@ -18,26 +18,26 @@
   "BrooklynVegan": {
    "count": 15,
    "err": "",
-   "ok": 1797558393
+   "ok": 1797578591
   },
   "Clash": {
    "count": 10,
    "err": "",
-   "ok": 1797558383
+   "ok": 1797578581
   },
   "DIY": {
    "count": 50,
    "err": "",
-   "ok": 1797558384
+   "ok": 1797578583
   },
   "Dork": {
    "count": 200,
    "err": "",
-   "ok": 1797558386
+   "ok": 1797578584
   },
   "EARMILK": {
    "err": "HTTPError: 403 Client Error: Forbidden for url: https://earmilk.com/feed/",
-   "err_ts": 1797558387
+   "err_ts": 1797578585
   },
   "Fashionably Early": {
    "err": "ValueError: не разобрать ленту: <unknown>:12:65: not well-formed (invalid token)",
@@ -46,7 +46,7 @@
   "Gorilla vs. Bear": {
    "count": 35,
    "err": "",
-   "ok": 1797558387
+   "ok": 1797578585
   },
   "LeMellotron": {
    "err": "HTTPError: 404 Client Error: Not Found for url: https://www.lemellotron.com/feed",
@@ -55,83 +55,84 @@
   "NME": {
    "count": 10,
    "err": "",
-   "ok": 1797558382
+   "ok": 1797578581
   },
   "NME Reviews": {
    "count": 10,
    "err": "",
-   "ok": 1797558382
+   "ok": 1797578581
   },
   "Nbhap": {
    "count": 8,
    "err": "",
-   "ok": 1797558389
+   "ok": 1797578586
   },
   "Pitchfork Best Albums": {
    "count": 30,
    "err": "",
-   "ok": 1797558392
+   "ok": 1797578590
   },
   "Pitchfork Best Tracks": {
    "count": 30,
    "err": "",
-   "ok": 1797558392
+   "ok": 1797578590
   },
   "Pitchfork News": {
    "count": 30,
    "err": "",
-   "ok": 1797558392
+   "ok": 1797578589
   },
   "Stereogum": {
    "count": 40,
    "err": "",
-   "ok": 1797558382
+   "ok": 1797578581
   },
   "The Quietus": {
    "count": 32,
    "err": "",
-   "ok": 1797558386
+   "ok": 1797578584
   },
   "Under the Radar": {
    "count": 40,
-   "err": "",
+   "err": "HTTPError: 415 Client Error: Unsupported Media Type for url: https://www.undertheradarmag.com/site/rss",
+   "err_ts": 1797578584,
    "ok": 1797558387
   },
   "musicOMH": {
    "count": 20,
    "err": "",
-   "ok": 1797558385
+   "ok": 1797578583
   },
   "out out - music done": {
    "count": 10,
    "err": "",
-   "ok": 1797558392
+   "ok": 1797578589
   },
   "Альбомы по пятницам (TG)": {
    "count": 20,
    "err": "",
-   "ok": 1797558395
+   "ok": 1797578592
   },
   "Афиша Daily": {
    "count": 5,
    "err": "HTTPError: 404 Client Error: Not Found for url: https://daily.afisha.ru/rss/",
-   "err_ts": 1797558394,
+   "err_ts": 1797578592,
    "ok": 1796105623
   },
   "Родной звук (TG)": {
    "count": 13,
    "err": "",
-   "ok": 1797558397
+   "ok": 1797578595
   },
   "Сломанные пляски (TG)": {
    "count": 15,
    "err": "",
-   "ok": 1797558396
+   "ok": 1797578594
   },
   "см. слушал (TG)": {
    "count": 11,
    "err": "",
-   "ok": 1797558397
+   "ok": 1797578595
   }
  },
  "heartbeat": "2026-12-18",
@@ -3048,26 +3049,6 @@
    "title": "Quinn Oulton Unveils New Album ‘What I Meant To Say’",
    "ts": 1794573454.0513988,
    "why": "новый альбом, но жанр соседний, джазовые корни"
-  },
-  "cace25d61f45": {
-   "also": [],
-   "artist": "Marta Salogni & Stefano Pilia",
-   "fit": 3,
-   "id": "cace25d61f45",
-   "kind": "album",
-   "link": "https://thequietus.com/quietus-reviews/marta-salogni-stefano-pilia-phren-review/",
-   "listen": {},
-   "major": false,
-   "msg_id": 261,
-   "release": "Phren",
-   "russian": false,
-   "source": "The Quietus",
-   "status": "new",
-   "summary_en": "Marta Salogni & Stefano Pilia Phren Spooky sounds from two Italian masters of modern electro-acoustic composition Phren by Marta Salogni & Stefano Pilia Marta Salogni and Stefano Pilia’s Phren is music of accretion. Inputs are fed through Pilia’s chain of filters and tape echo and on into Salogni’s Revox reel-to-reel tape machine for further manipulation and modulation, the signals absorbing new layers and mutations as they go. According to the release notes, that initial input is often Pilia’s guitar, but the pair’s plastic approach to sound makes that far from obvious. They telescope the act of mediation, mottling, shading and bending signals as they pass from sound source to ears. ‘Sopra l’acque scavate’ opens with distorted notes sparking like a frosty firework display. The more... The post Marta Salogni & Stefano Pilia – Phren appeared first on The Quietus .",
-   "summary_ru": "Марта Салоньи и Стефано Пилия выпустили альбом Phren: электроакустическая музыка, где сигналы гитары Пилии проходят через фильтры, ленточное эхо и магнитофон Revox Салоньи. Открывает альбом трек «Sopra l'acque scavate» с искажёнными нотами.",
-   "title": "Marta Salogni & Stefano Pilia – Phren",
-   "ts": 1793689133.5451775,
-   "why": "экспериментальная электроакустика, далеко от инди-жанров 3L"
   },
   "cb8a5f4cf865": {
    "also": [],
@@ -7171,6 +7152,7 @@
   "b4e39107eb5f": 1796180729.8159037,
   "b50d955c5756": 1795464589.9100897,
   "b51ceea0f766": 1796105605.1279452,
+  "b529c5e36f80": 1797578584.0762815,
   "b52cfbf3792b": 1794598252.8888667,
   "b52e0f37a3af": 1794945710.015979,
   "b553532703a5": 1796180729.8159122,
@@ -7531,7 +7513,6 @@
   "ca86aadd44de": 1793850705.7518916,
   "ca886d5ca2a5": 1794734789.3101037,
   "cab2f2efdf89": 1796105620.796898,
-  "cace25d61f45": 1793689132.2058082,
   "caf601a32656": 1797406905.6595511,
   "cb18bce0399a": 1793982883.0698283,
   "cb466b700942": 1796683710.4787133,
