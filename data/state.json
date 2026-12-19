@@ -3,12 +3,12 @@
   "Aquarium Drunkard": {
    "count": 15,
    "err": "",
-   "ok": 1797712607
+   "ok": 1797723161
   },
   "Bandcamp Daily": {
    "count": 36,
    "err": "ValueError: не разобрать ленту: <unknown>:15:4: not well-formed (invalid token)",
-   "err_ts": 1797712613,
+   "err_ts": 1797723167,
    "ok": 1795111704
   },
   "Beats Per Minute": {
@@ -18,26 +18,26 @@
   "BrooklynVegan": {
    "count": 15,
    "err": "",
-   "ok": 1797712613
+   "ok": 1797723167
   },
   "Clash": {
    "count": 10,
    "err": "",
-   "ok": 1797712604
+   "ok": 1797723157
   },
   "DIY": {
    "count": 50,
    "err": "",
-   "ok": 1797712605
+   "ok": 1797723158
   },
   "Dork": {
    "count": 200,
    "err": "",
-   "ok": 1797712606
+   "ok": 1797723160
   },
   "EARMILK": {
    "err": "HTTPError: 403 Client Error: Forbidden for url: https://earmilk.com/feed/",
-   "err_ts": 1797712608
+   "err_ts": 1797723162
   },
   "Fashionably Early": {
    "err": "ValueError: не разобрать ленту: <unknown>:12:65: not well-formed (invalid token)",
@@ -46,7 +46,7 @@
   "Gorilla vs. Bear": {
    "count": 35,
    "err": "",
-   "ok": 1797712608
+   "ok": 1797723161
   },
   "LeMellotron": {
    "err": "HTTPError: 404 Client Error: Not Found for url: https://www.lemellotron.com/feed",
@@ -55,83 +55,83 @@
   "NME": {
    "count": 10,
    "err": "",
-   "ok": 1797712594
+   "ok": 1797723156
   },
   "NME Reviews": {
    "count": 10,
    "err": "",
-   "ok": 1797712604
+   "ok": 1797723157
   },
   "Nbhap": {
    "count": 8,
    "err": "",
-   "ok": 1797712610
+   "ok": 1797723163
   },
   "Pitchfork Best Albums": {
    "count": 30,
    "err": "",
-   "ok": 1797712613
+   "ok": 1797723167
   },
   "Pitchfork Best Tracks": {
    "count": 30,
    "err": "",
-   "ok": 1797712613
+   "ok": 1797723167
   },
   "Pitchfork News": {
    "count": 30,
    "err": "",
-   "ok": 1797712613
+   "ok": 1797723167
   },
   "Stereogum": {
    "count": 40,
    "err": "",
-   "ok": 1797712593
+   "ok": 1797723156
   },
   "The Quietus": {
    "count": 32,
    "err": "",
-   "ok": 1797712606
+   "ok": 1797723160
   },
   "Under the Radar": {
    "count": 40,
    "err": "",
-   "ok": 1797712607
+   "ok": 1797723161
   },
   "musicOMH": {
    "count": 20,
    "err": "",
-   "ok": 1797712606
+   "ok": 1797723159
   },
   "out out - music done": {
    "count": 10,
    "err": "",
-   "ok": 1797712613
+   "ok": 1797723166
   },
   "Альбомы по пятницам (TG)": {
    "count": 20,
    "err": "",
-   "ok": 1797712615
+   "ok": 1797723169
   },
   "Афиша Daily": {
    "count": 5,
    "err": "HTTPError: 404 Client Error: Not Found for url: https://daily.afisha.ru/rss/",
-   "err_ts": 1797712614,
+   "err_ts": 1797723168,
    "ok": 1796105623
   },
   "Родной звук (TG)": {
    "count": 19,
    "err": "",
-   "ok": 1797712616
+   "ok": 1797723171
   },
   "Сломанные пляски (TG)": {
    "count": 15,
    "err": "",
-   "ok": 1797712615
+   "ok": 1797723170
   },
   "см. слушал (TG)": {
    "count": 11,
    "err": "",
-   "ok": 1797712616
+   "ok": 1797723172
   }
  },
  "heartbeat": "2026-12-19",
@@ -3395,7 +3395,6 @@
   "0f93682232f3": 1794140742.749638,
   "0f9b7f31fc2a": 1794578092.6014993,
   "0fb0a5c1b286": 1796841998.5801485,
-  "0fb4b742a3f4": 1793827419.614348,
   "0fb62dfa4f83": 1796420514.0801034,
   "0fbd0a0fe5fd": 1794234268.8435364,
   "0fbd3770940e": 1795533899.0123649,
@@ -4075,7 +4074,6 @@
   "347c477aeeb5": 1794352658.8634157,
   "34832250a055": 1797286465.1515293,
   "348e1a951997": 1797065070.8030007,
-  "349a52a89dda": 1793833607.9828033,
   "34a05945210b": 1796180729.815895,
   "34b4bfcdd59f": 1796353769.203627,
   "34b60e7160f3": 1796952271.4076264,
@@ -5861,7 +5859,6 @@
   "9c1ed7b7a88e": 1794505193.6095412,
   "9c37e8d9837f": 1793965206.8711014,
   "9c3856726aef": 1794410374.3649936,
-  "9c445981cba7": 1793830685.8904698,
   "9c53c2056af3": 1796263597.7628675,
   "9c59a1335d66": 1796952282.0988533,
   "9c9e47635c37": 1796263603.1883502,
