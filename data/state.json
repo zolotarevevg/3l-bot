@@ -3,12 +3,12 @@
   "Aquarium Drunkard": {
    "count": 15,
    "err": "",
-   "ok": 1797663855
+   "ok": 1797685940
   },
   "Bandcamp Daily": {
    "count": 36,
    "err": "ValueError: не разобрать ленту: <unknown>:15:4: not well-formed (invalid token)",
-   "err_ts": 1797663860,
+   "err_ts": 1797685945,
    "ok": 1795111704
   },
   "Beats Per Minute": {
@@ -18,26 +18,26 @@
   "BrooklynVegan": {
    "count": 15,
    "err": "",
-   "ok": 1797663861
+   "ok": 1797685945
   },
   "Clash": {
    "count": 10,
    "err": "",
-   "ok": 1797663851
+   "ok": 1797685936
   },
   "DIY": {
    "count": 50,
    "err": "",
-   "ok": 1797663853
+   "ok": 1797685937
   },
   "Dork": {
    "count": 200,
    "err": "",
-   "ok": 1797663854
+   "ok": 1797685938
   },
   "EARMILK": {
    "err": "HTTPError: 403 Client Error: Forbidden for url: https://earmilk.com/feed/",
-   "err_ts": 1797663855
+   "err_ts": 1797685940
   },
   "Fashionably Early": {
    "err": "ValueError: не разобрать ленту: <unknown>:12:65: not well-formed (invalid token)",
@@ -46,7 +46,7 @@
   "Gorilla vs. Bear": {
    "count": 35,
    "err": "",
-   "ok": 1797663855
+   "ok": 1797685940
   },
   "LeMellotron": {
    "err": "HTTPError: 404 Client Error: Not Found for url: https://www.lemellotron.com/feed",
@@ -55,83 +55,83 @@
   "NME": {
    "count": 10,
    "err": "",
-   "ok": 1797663851
+   "ok": 1797685935
   },
   "NME Reviews": {
    "count": 10,
    "err": "",
-   "ok": 1797663851
+   "ok": 1797685936
   },
   "Nbhap": {
    "count": 8,
    "err": "",
-   "ok": 1797663857
+   "ok": 1797685942
   },
   "Pitchfork Best Albums": {
    "count": 30,
    "err": "",
-   "ok": 1797663860
+   "ok": 1797685945
   },
   "Pitchfork Best Tracks": {
    "count": 30,
    "err": "",
-   "ok": 1797663860
+   "ok": 1797685945
   },
   "Pitchfork News": {
    "count": 30,
    "err": "",
-   "ok": 1797663860
+   "ok": 1797685945
   },
   "Stereogum": {
    "count": 40,
    "err": "",
-   "ok": 1797663851
+   "ok": 1797685935
   },
   "The Quietus": {
    "count": 32,
    "err": "",
-   "ok": 1797663853
+   "ok": 1797685938
   },
   "Under the Radar": {
    "count": 40,
    "err": "",
-   "ok": 1797663855
+   "ok": 1797685940
   },
   "musicOMH": {
    "count": 20,
    "err": "",
-   "ok": 1797663853
+   "ok": 1797685937
   },
   "out out - music done": {
    "count": 10,
    "err": "",
-   "ok": 1797663860
+   "ok": 1797685945
   },
   "Альбомы по пятницам (TG)": {
    "count": 20,
    "err": "",
-   "ok": 1797663863
+   "ok": 1797685950
   },
   "Афиша Daily": {
    "count": 5,
    "err": "HTTPError: 404 Client Error: Not Found for url: https://daily.afisha.ru/rss/",
-   "err_ts": 1797663862,
+   "err_ts": 1797685947,
    "ok": 1796105623
   },
   "Родной звук (TG)": {
    "count": 17,
    "err": "",
-   "ok": 1797663865
+   "ok": 1797685954
   },
   "Сломанные пляски (TG)": {
    "count": 15,
    "err": "",
-   "ok": 1797663864
+   "ok": 1797685953
   },
   "см. слушал (TG)": {
    "count": 11,
    "err": "",
-   "ok": 1797663866
+   "ok": 1797685956
   }
  },
  "heartbeat": "2026-12-19",
@@ -175,26 +175,6 @@
    "title": "Toro Y Moi has announced new album ‘Unusua’ and shared piano-led single ‘Motive’",
    "ts": 1793923170.862822,
    "why": "любимый артист, анонс нового альбома"
-  },
-  "073d90699f3d": {
-   "also": [],
-   "artist": "Zetra",
-   "fit": 3,
-   "id": "073d90699f3d",
-   "kind": "single",
-   "link": "https://readdork.com/news/zetra-adrena-single-video-55d0cbfeae",
-   "listen": {},
-   "major": false,
-   "msg_id": 278,
-   "release": "Adrena",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "Zetra have shared ‘Adrena’, a new single and video that introduces a bare-faced visual era and a 90s-informed pop direction.",
-   "summary_ru": "Британский гот-поп дуэт Zetra выпустил новый сингл «Adrena» с видео, которое открывает новую визуальную эпоху. Звучание опирается на поп-стилистику 90-х.",
-   "title": "British goth-pop duo Zetra have embraced a retro-futurist makeover for new single ‘Adrena’",
-   "ts": 1793790762.313412,
-   "why": "Гот-поп дуэт, соседний жанр, малоизвестный артист"
   },
   "07ba765d42e4": {
    "also": [],
@@ -488,26 +468,6 @@
    "ts": 1794578088.7220514,
    "why": "малоизвестный артист, жанр по описанию неясен"
   },
-  "19b0cb46dc18": {
-   "also": [],
-   "artist": "The Cure",
-   "fit": 5,
-   "id": "19b0cb46dc18",
-   "kind": "news",
-   "link": "https://www.nme.com/news/music/the-cures-robert-smith-promises-tour-dates-for-2027-bursting-with-new-songs-3974950?utm_source=rss&utm_medium=rss&utm_campaign=the-cures-robert-smith-promises-tour-dates-for-2027-bursting-with-new-songs",
-   "listen": {},
-   "major": true,
-   "msg_id": 274,
-   "release": "",
-   "russian": false,
-   "source": "NME",
-   "status": "new",
-   "summary_en": "Robert Smith has promised that more tour dates from The Cure are on the way for 2027, and that the setlists will be “bursting with new songs”. READ MORE: The Cure – ‘Songs Of A Lost World’: a masterful reflection on loss The band have been on the road throughout the summer, celebrating their latest album ‘ Songs of a Lost World ’ and recently wrapping up their European and UK festival tour , which included a huge show at Manchester’s Wythenshawe Park plus Isle Of Wight , Primavera Sound Barcelona and Rock en Seine. Now, the frontman has shared some good news with Nick Grimshaw’s BBC Radio 6 show, teasing that there are still more announcements set for 2027, including more shows and some new material. Smith shared the message to acknowledging the band’s making the 6Music 2026 Artist of the Year shortlist, and shared that he will be adding it “to my personal music highlight list of 2026 so far”, alongside curating the Teenage Cancer Trust shows at Royal Albert Hall, joining Olivia Rodrigo for the live premiere of her song ‘What’s Wrong With Me’ , and more. “The Cure’s last show of summer at the Rock En Seine show in Paris” also made the list, as did “pretty much every one of The Cure shows that happened in between.” “I’m looking forward to more Cure concerts in 2027,” Smith concluded. “Of course, I’m not allowed to say where or when yet, but I’m confident they will be bursting with new songs. Watch this space…” The band have been teasing another new album for a while now. As far back as 2020, Smith told NME that fans should await “two new albums and an album of noise”. Later after the release of ‘Songs Of A Lost World’, he shared that another new album was “virtually finished”, as well as a third new record also on the way . They later revealed recorded 13 new songs for the first of two LPs at the legendary Rockfield Studios back in March 2025, but no material from that album has been aired live yet. Smith also said that he could imagine the celebrations continuing all the way up until the band hits their 50th anniversary in 2028, and then confirmed earlier this summer that the two albums they were working on are “done”, with the first set to be more broody, and the second set to be more “poppy”. The first upcoming record, he explained, will be “more dismal than ‘Songs Of A Lost World’”. “I mean dismal is a horrible word to use, but it’s quite dark, it’s related to ‘Songs Of A Lost World’, but it’s a different perspective on things,” he added. As for the second upcoming album, he said it will be “weird” and more upbeat than some fans may expect. “People think, ‘Ah, it’s because he’s been working with Olivia, because the third one is actually really upbeat’. [And] It’s really poppy, but it doesn’t compare melodically to the stuff that Olivia does, but it’s my idea of Cure Pop,” he continued. “It’s probably 20 BPM slower than anything she does, but [compared to] what we’ve done in last couple of years, it’s really rocking. It’s banging.” In a five-st",
-   "summary_ru": "Роберт Смит пообещал новые концертные даты The Cure на 2027 год и заявил, что сетлисты будут «переполнены новыми песнями». Группа также намекнула на новые альбомы, которые уже записаны или близки к завершению.",
-   "title": "The Cure’s Robert Smith promises tour dates for 2027 “bursting with new songs”",
-   "ts": 1793790729.0242562,
-   "why": "любимые артисты, новый материал и анонсы альбомов"
-  },
   "19f16132083d": {
    "also": [
     {
@@ -532,26 +492,6 @@
    "title": "Guppy – “Looking Right At It”",
    "ts": 1794004024.6564429,
    "why": "новый трек малоизвестной группы, жанр по записи не ясен"
-  },
-  "1df7c3427d9f": {
-   "also": [],
-   "artist": "Maruja",
-   "fit": 4,
-   "id": "1df7c3427d9f",
-   "kind": "album",
-   "link": "https://readdork.com/news/maruja-the-holy-inadequate-live-album-68d89bec84",
-   "listen": {},
-   "major": false,
-   "msg_id": 279,
-   "release": "The Holy Inadequate",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "Manchester four-piece Maruja will release ‘The Holy Inadequate’, recorded at headline shows in Manchester and London, on 20th November.",
-   "summary_ru": "Манчестерская группа Maruja выпускает 20 ноября live-альбом The Holy Inadequate, записанный на хедлайнерских концертах в Манчестере и Лондоне.",
-   "title": "Maruja are revisiting a “beautiful and brutal” year with new live album ‘The Holy Inadequate’",
-   "ts": 1793790767.848916,
-   "why": "манчестерский пост-панк, новый релиз, но не любимый артист"
   },
   "1f60d42213a9": {
    "also": [],
@@ -1712,26 +1652,6 @@
    "ts": 1793878916.3294744,
    "why": "панк, далеко от жанров 3L"
   },
-  "7175ba614ac4": {
-   "also": [],
-   "artist": "Mira Disconnect",
-   "fit": 2,
-   "id": "7175ba614ac4",
-   "kind": "single",
-   "link": "https://readdork.com/news/mira-disconnect-decoherence-entangled-ep-be35b697ec",
-   "listen": {},
-   "major": false,
-   "msg_id": 286,
-   "release": "Decoherence",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "Mira Disconnect complete their three-track EP ‘Entangled’ with ‘Decoherence’, a new single that brings quantum physics and occult mysticism together.",
-   "summary_ru": "Британская пост-хардкор группа Mira Disconnect выпустила сингл «Decoherence», который завершает трёхтрековый EP «Entangled». В песне соединены квантовая физика и оккультная мистика.",
-   "title": "UK post-hardcore newcomers Mira Disconnect have shared ‘Decoherence’, a song where science meets occult mysticism",
-   "ts": 1793794153.0451431,
-   "why": "пост-хардкор, далёк от жанров 3L, новички"
-  },
   "741a71378c09": {
    "also": [],
    "artist": "Zsela",
@@ -1771,26 +1691,6 @@
    "title": "Sheffield psych-pop quartet Sister Wives are getting heavier on their new album ‘Heavy Set’",
    "ts": 1794245882.773378,
    "why": "психоп-поп, новый альбом, близко к шугейзу"
-  },
-  "76be031fe580": {
-   "also": [],
-   "artist": "Kynsy",
-   "fit": 4,
-   "id": "76be031fe580",
-   "kind": "single",
-   "link": "https://readdork.com/news/kynsy-eleanor-new-single-36a38ad8fc",
-   "listen": {},
-   "major": false,
-   "msg_id": 287,
-   "release": "eleanor",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "Ciara Lindsey’s latest track is the first taste of what follows her 2024 EP ‘Utopia’.",
-   "summary_ru": "Дублинская артистка Кинси (Киара Линдси) выпустила новый трек «eleanor», навеянный безрассудной любовной историей из сериала «Skins» начала 2000-х. Это первый материал после EP «Utopia» 2024 года, поэтому трек предваряет её следующий релиз.",
-   "title": "Dublin-born artist Kynsy has returned with ‘eleanor’, inspired by the reckless romance of early-2000s ‘Skins’",
-   "ts": 1793794159.2269826,
-   "why": "новый сингл, жанр вероятно инди-поп"
   },
   "772a0914474d": {
    "also": [
@@ -1896,26 +1796,6 @@
    "title": "Georgia Mooney has shared ‘Australian Crawl’, a new single inspired by a rather elaborate romantic rejection",
    "ts": 1794314477.3998597,
    "why": "фолк-звучание, малоизвестная артистка, соседний жанр"
-  },
-  "821d561736b6": {
-   "also": [],
-   "artist": "prom",
-   "fit": 2,
-   "id": "821d561736b6",
-   "kind": "single",
-   "link": "https://readdork.com/news/prom-borderline-church-road-records-63937fe51d",
-   "listen": {},
-   "major": false,
-   "msg_id": 284,
-   "release": "Borderline",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "Brighton emotional-hardcore trio prom have marked their Church Road Records signing with a new video single, ‘Borderline’.",
-   "summary_ru": "Брайтонское эмо-хардкор-трио prom подписало контракт с лейблом Church Road Records и выпустило новый сингл «Borderline» в виде видеоклипа.",
-   "title": "Brighton emotional-hardcore trio prom have signed to Church Road Records and shared new single ‘Borderline’",
-   "ts": 1793794147.0222256,
-   "why": "эмо-хардкор, далеко от жанров 3L"
   },
   "83a2d88dcc91": {
    "also": [],
@@ -2187,26 +2067,6 @@
    "ts": 1794417867.1412652,
    "why": "новый сингл инди-рок группы, близкий жанр"
   },
-  "9720288f7f59": {
-   "also": [],
-   "artist": "USA Nails",
-   "fit": 3,
-   "id": "9720288f7f59",
-   "kind": "single",
-   "link": "https://readdork.com/news/usa-nails-two-grim-choices-single-d0aa201f66",
-   "listen": {},
-   "major": false,
-   "msg_id": 285,
-   "release": "Two Grim Choices",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "USA Nails’ latest ‘Routine Flesh’ preview pairs techno-minded noise-rock with a video filmed in Belgium and beneath Waterloo.",
-   "summary_ru": "Лондонская нойз-рок группа USA Nails выпустила трек «Two Grim Choices», вдохновлённый техно и переживанием тревожности. Это превью нового альбома Routine Flesh, видео снято в Бельгии и под Ватерлоо.",
-   "title": "London noise-rock band USA Nails have released ‘Two Grim Choices’, inspired by techno and the experience of anxiety",
-   "ts": 1793794150.2138093,
-   "why": "соседний жанр, нойз-рок с техно-элементами"
-  },
   "98de91cd3564": {
    "also": [],
    "artist": "Index",
@@ -2410,26 +2270,6 @@
    "ts": 1794334658.8324795,
    "why": "новый сингл, жанр по записи неясен"
   },
-  "a78797eafea7": {
-   "also": [],
-   "artist": "Internet Cafe",
-   "fit": 4,
-   "id": "a78797eafea7",
-   "kind": "single",
-   "link": "https://readdork.com/news/internet-cafe-trapdoor-single-daf16a01d8",
-   "listen": {},
-   "major": false,
-   "msg_id": 281,
-   "release": "Trapdoor",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "South London duo Internet Cafe’s latest track turns social anxiety into bright synth melodies and chopped jungle breaks.",
-   "summary_ru": "Лондонский дуэт Internet Cafe выпустил новый сингл «Trapdoor», в котором социальная тревожность передана через яркие синтезаторные мелодии и нарезанные джангл-брейки.",
-   "title": "Internet Cafe have turned social anxiety into a jungle-infused new single, ‘Trapdoor’",
-   "ts": 1793790786.2023787,
-   "why": "новый сингл, инди-электроника с синтезаторами"
-  },
   "a81063350fae": {
    "also": [],
    "artist": "SerpentS",
@@ -2549,31 +2389,6 @@
    "title": "Tallia Storm Links With Jeremih On ‘She Decides’",
    "ts": 1794249041.8015985,
    "why": "R&B/поп-мейнстрим, далеко от жанров 3L"
-  },
-  "b13b29554f8e": {
-   "also": [
-    {
-     "link": "https://stereogum.com/2516468/shygirl-eternal/music/",
-     "source": "Stereogum"
-    }
-   ],
-   "artist": "Shygirl",
-   "fit": 3,
-   "id": "b13b29554f8e",
-   "kind": "single",
-   "link": "https://readdork.com/news/shygirl-eternal-swallow-single-006e4c78f1",
-   "listen": {},
-   "major": false,
-   "msg_id": 283,
-   "release": "Eternal",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "Shygirl’s final ‘Swallow!’ single is out now, with the album following on Friday 6th November.",
-   "summary_ru": "Shygirl выпустила финальный сингл «Eternal» перед своим альбомом Swallow!, который выйдет 6 ноября. Сингл уже доступен.",
-   "title": "Shygirl is getting romantic with ‘Eternal’, the final preview of her new album ‘Swallow!’",
-   "ts": 1793794141.9127045,
-   "why": "соседний электронный поп, не любимый артист"
   },
   "b1b057458440": {
    "also": [],
@@ -2965,31 +2780,6 @@
    "ts": 1794573498.1904643,
    "why": "мейнстрим-рок, не любимый артист, без нового релиза"
   },
-  "d2141f4e670a": {
-   "also": [
-    {
-     "link": "https://www.clashmusic.com/news/the-gnomes-unleash-a-savage-psych-garage-ep/",
-     "source": "Clash"
-    }
-   ],
-   "artist": "The Gnomes",
-   "fit": 3,
-   "id": "d2141f4e670a",
-   "kind": "ep",
-   "link": "https://readdork.com/news/the-gnomes-with-a-gnome-ep-video-2cfef18e20",
-   "listen": {},
-   "major": false,
-   "msg_id": 280,
-   "release": "With A Gnome",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "Melbourne four-piece The Gnomes pair their new four-track EP with an ice-rink video for its title track.",
-   "summary_ru": "Мельбурнский квартет The Gnomes выпустил новый мини-альбом из четырёх треков With A Gnome. К заглавному треку вышло видео, снятое на катке.",
-   "title": "Melbourne garage-rockers The Gnomes have released new EP ‘With A Gnome’ alongside an ice-skating video",
-   "ts": 1793790776.6676838,
-   "why": "гаражный рок, соседний жанр, малоизвестная группа"
-  },
   "d2339cc5e776": {
    "also": [],
    "artist": "Molly Payton",
@@ -3210,26 +3000,6 @@
    "ts": 1794613580.22996,
    "why": "кантри, мейнстрим, вне жанров 3L"
   },
-  "dcf2607e5586": {
-   "also": [],
-   "artist": "Petra",
-   "fit": 3,
-   "id": "dcf2607e5586",
-   "kind": "single",
-   "link": "https://readdork.com/news/petra-i-am-god-pitchfork-music-festival-paris-4717b4b9e0",
-   "listen": {},
-   "major": false,
-   "msg_id": 277,
-   "release": "I Am God",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "The Slovakian-born, London-based artist’s latest single arrives before her Paris performance this Friday.",
-   "summary_ru": "Словацко-лондонская исполнительница Петра выпустила сингл «I Am God» о вере, уверенности в себе и сомнениях. Трек выходит перед её концертом в Париже в эту пятницу.",
-   "title": "Slovakian avant-pop newcomer Petra has released ‘I Am God’, exploring faith, self-belief and doubt",
-   "ts": 1793790760.5989804,
-   "why": "новичок авангардного попа, соседний к дрим-попу"
-  },
   "dea25637eb02": {
    "also": [],
    "artist": "FLO",
@@ -3249,26 +3019,6 @@
    "title": "FLO Drop Fan Favourite ‘Leave You (Never)’",
    "ts": 1794562154.7927988,
    "why": "мейнстрим-поп-группа, не в жанрах 3L"
-  },
-  "e15c21d445d1": {
-   "also": [],
-   "artist": "1000 Rabbits",
-   "fit": 3,
-   "id": "e15c21d445d1",
-   "kind": "single",
-   "link": "https://www.clashmusic.com/news/1000-rabbits-share-rapturous-single-stupid-boy/",
-   "listen": {},
-   "major": false,
-   "msg_id": 282,
-   "release": "Stupid Boy",
-   "russian": false,
-   "source": "Clash",
-   "status": "new",
-   "summary_en": "Art-pop quintet 1000 Rabbits have shared their new single, ‘Stupid Boy’, out via young. 1000 Rabbits comprises Laura (violin/viola), Liv (synthesiser), Paolo (guitar), River (vocals) and Luke (drums). The London-based band emphatically solidified their off-beat, post-rock potential with six-track EP, ‘Are We Friends Yet?’, memorialising their first two years in… The post 1000 Rabbits Share Rapturous Single ‘Stupid Boy’ appeared first on Clash Magazine Music News, Reviews & Interviews .",
-   "summary_ru": "Лондонский art-pop квинтет 1000 Rabbits выпустил новый сингл «Stupid Boy» на лейбле young. Ранее группа выпустила шеститрековый EP «Are We Friends Yet?».",
-   "title": "1000 Rabbits Share Rapturous Single ‘Stupid Boy’",
-   "ts": 1793794132.4416616,
-   "why": "соседний art-pop и пост-рок, малоизвестная группа"
   },
   "e2e977f34d81": {
    "also": [],
@@ -3430,26 +3180,6 @@
    "ts": 1793962115.8935964,
    "why": "новый сингл, инди-поп, жанр близок 3L"
   },
-  "f77b4a6d07bd": {
-   "also": [],
-   "artist": "The Ninth Wave",
-   "fit": 4,
-   "id": "f77b4a6d07bd",
-   "kind": "album",
-   "link": "https://readdork.com/news/the-ninth-wave-theres-no-such-thing-as-death-sd54-fxz-0cc12026c3",
-   "listen": {},
-   "major": false,
-   "msg_id": 276,
-   "release": "There's No Such Thing as Death",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "The Glasgow band’s first album in four years arrives in March 2027, led by new single ‘SD54 FXZ’.",
-   "summary_ru": "Глазговская группа The Ninth Wave анонсировала альбом There's No Such Thing as Death - первый за четыре года, выход запланирован на март 2027. Лид-синглом стал трек SD54 FXZ.",
-   "title": "The Ninth Wave have announced their first album in four years, ‘There’s No Such Thing as Death’",
-   "ts": 1793790757.7317226,
-   "why": "Новый альбом и сингл, инди-группа в близких жанрах"
-  },
   "f8d6416116ec": {
    "also": [],
    "artist": "Make Them Suffer",
@@ -3529,26 +3259,6 @@
    "title": "TV Priest have shared ‘Daily Recommendations’ as new album ‘Cartoons’ arrives",
    "ts": 1794179767.0759964,
    "why": "новый альбом постпанк-группы, жанр подходит"
-  },
-  "fcfbd2979c8c": {
-   "also": [],
-   "artist": "Big Softy",
-   "fit": 3,
-   "id": "fcfbd2979c8c",
-   "kind": "ep",
-   "link": "https://www.clashmusic.com/news/big-softy-unveil-debut-ep/",
-   "listen": {},
-   "major": false,
-   "msg_id": 275,
-   "release": "",
-   "russian": false,
-   "source": "Clash",
-   "status": "new",
-   "summary_en": "East London club-pop pranksters Big Softy have shared their debut EP. The production duo – Hijac and s.g.cackle – merge club tropes with future pop aspects, using their subversive sense of humour as glue. Singles such as ‘Headbanger’ and the gnarly ‘Troubleshooter’ paved the way, with Big Softy’s anarchic sonic… The post Big Softy Unveil Debut EP appeared first on Clash Magazine Music News, Reviews & Interviews .",
-   "summary_ru": "Лондонский клаб-поп дуэт Big Softy выпустил дебютный EP. Продюсеры Hijac и s.g.cackle соединяют клубные приёмы с фьючер-попом, а до релиза вышли синглы «Headbanger» и «Troubleshooter».",
-   "title": "Big Softy Unveil Debut EP",
-   "ts": 1793790743.180382,
-   "why": "клаб-поп, соседний жанр, малоизвестный дуэт"
   },
   "fd931caf6d55": {
    "also": [],
@@ -3710,6 +3420,7 @@
   "048e2e340927": 1793838945.795749,
   "04ab75a54190": 1793806023.7629082,
   "04afa34b3282": 1797406906.2432218,
+  "04b07255ebc1": 1797685935.6945224,
   "04c904cf8607": 1797633892.1506155,
   "04ce9eedd40f": 1794465635.175248,
   "04d3369ecbcd": 1796180725.6394978,
@@ -3740,7 +3451,6 @@
   "06097450414d": 1794425550.960374,
   "060d42489b7b": 1796263603.688975,
   "06149d6734e5": 1796760900.2209175,
-  "061c85d1505f": 1793790795.3876066,
   "06218c5db67b": 1794531566.3983364,
   "0628059873da": 1793809535.83958,
   "062f7cfa5e6f": 1794601768.4804065,
@@ -3755,7 +3465,6 @@
   "06fc5212ba78": 1796683710.4787042,
   "070a5ef6effa": 1795028641.4890344,
   "071fadeaeb21": 1795810527.046107,
-  "073d90699f3d": 1793790761.0698223,
   "0781cf4f9319": 1795135024.3519309,
   "078e9872aecd": 1796353777.111515,
   "07988de95825": 1794764513.754234,
@@ -3802,7 +3511,6 @@
   "09b2691381b3": 1794883916.577995,
   "09d790fdfb58": 1795632488.8041453,
   "09eb78bdb617": 1796502278.0694497,
-  "09f7e0f2ce01": 1793790777.1263592,
   "09f92cce8cb9": 1794331793.5645814,
   "0a06cf3be85e": 1795464590.3554046,
   "0a0707783ea5": 1795135024.3519344,
@@ -3939,9 +3647,7 @@
   "1165ac1bacbf": 1794587678.597424,
   "116ad47394c9": 1795632506.1663337,
   "1171c00d631b": 1796353786.245864,
-  "117af2c93b87": 1793794133.1187913,
   "118c01ef260c": 1793962130.6958675,
-  "11a0b466b57a": 1793790743.65232,
   "11ba85272926": 1796952271.5502641,
   "11bdae9a197c": 1797350678.8299985,
   "11c22fc758f5": 1794998156.1459436,
@@ -4102,7 +3808,6 @@
   "19a427b1b034": 1795028622.5453665,
   "19a9e9cb396a": 1796952268.201163,
   "19af1792b624": 1794578086.105325,
-  "19b0cb46dc18": 1793790727.3290732,
   "19b51c6625c2": 1796263603.689006,
   "19b786aacea4": 1795778921.2074335,
   "19cea09b1c44": 1796889413.8609173,
@@ -4185,7 +3890,6 @@
   "1dd94da63d22": 1794822239.7954233,
   "1de7108e0f7b": 1796263603.688983,
   "1debd0c2e035": 1794325526.3663383,
-  "1df7c3427d9f": 1793790765.7561154,
   "1e0ada0a03f8": 1794140742.7496376,
   "1e17e3774c5e": 1794587686.6625183,
   "1e2ae3777f55": 1795891910.819759,
@@ -4216,7 +3920,6 @@
   "1f450cd5ee04": 1794334700.8749537,
   "1f5142fc2d41": 1795658333.1797438,
   "1f60d42213a9": 1793894800.118488,
-  "1f764b8138bf": 1793794159.6331007,
   "1f91897e7e7b": 1796952271.6148307,
   "1f9e8de13509": 1794573466.7366555,
   "1faa9f3045cd": 1796353780.364558,
@@ -4553,6 +4256,7 @@
   "30e598dc0847": 1797445627.6606956,
   "30fa67d57a6f": 1795285040.134785,
   "312f852a7349": 1795135024.3519444,
+  "3134090d9f11": 1797685935.5580192,
   "314209368a70": 1794140742.7496219,
   "314ef0b1a12e": 1795533893.2313693,
   "3152750a194a": 1796263596.9940333,
@@ -4724,7 +4428,6 @@
   "3a57e2b77b23": 1797620633.4812384,
   "3a6d946515d4": 1796420514.3395762,
   "3a71ef2a4441": 1797533015.3981419,
-  "3a8992f754a7": 1793794153.5111275,
   "3a8a224f5c88": 1795028626.8589478,
   "3ab3e87688ba": 1793968728.551616,
   "3abd75f9dc67": 1795135023.2618988,
@@ -4738,7 +4441,6 @@
   "3b21c7c39838": 1796180728.8007123,
   "3b2433da1c9f": 1796353779.584785,
   "3b36291c507f": 1794731782.1292706,
-  "3b37b2cb1c09": 1793790752.7739236,
   "3b3ad8132f6e": 1794311269.0532088,
   "3b4d800218e0": 1795632487.6053896,
   "3b643f120411": 1794438720.289166,
@@ -4945,7 +4647,6 @@
   "46ac5b472b44": 1795191987.9393508,
   "46afd3831bd5": 1796263603.6889808,
   "46c626e50e33": 1794314505.6952941,
-  "46c78319e231": 1793794142.46521,
   "46ec0704e1b9": 1794179778.2814825,
   "46f4f51b835a": 1795111704.1924446,
   "470ec47d35df": 1796841961.948907,
@@ -5069,7 +4770,6 @@
   "4dbd4144569c": 1794858835.5609984,
   "4dc59357cca4": 1795464626.887239,
   "4ddc7c7d921a": 1796105612.000699,
-  "4ded1df51121": 1793779121.5038774,
   "4defbee0b71d": 1794407089.6660326,
   "4df006123f6f": 1796263597.5531754,
   "4e1abfbd2bc6": 1795421044.2431962,
@@ -5268,7 +4968,6 @@
   "576c5bd0318c": 1796180728.0099962,
   "5788dcd74bbf": 1796760895.847617,
   "57ac7e5a4efb": 1794391470.1269543,
-  "57c535ee4fc1": 1793790768.2923963,
   "57c65e7edc85": 1796053616.300489,
   "57c71bf4b282": 1797515258.6005864,
   "57cc8e36ae8a": 1794311256.939928,
@@ -5414,7 +5113,6 @@
   "5fda62be33c1": 1796420508.434272,
   "5ffb06b1c4ee": 1794398386.7304902,
   "5ffc20e3f560": 1796180725.8009298,
-  "5fff6ac5a30c": 1793782589.4123557,
   "60008c3be115": 1795348461.971034,
   "60045a150d82": 1794048853.7377467,
   "600fae974927": 1794140742.749627,
@@ -5530,6 +5228,7 @@
   "66f80b53532f": 1794505218.655499,
   "6714554ec5b1": 1794613584.930087,
   "672776847124": 1794945710.9780502,
+  "673017a91697": 1797685935.7862797,
   "6747faebf6b4": 1795135024.351934,
   "6755a0e36776": 1794249053.7839334,
   "6758bc7a09a6": 1795632506.8453794,
@@ -5686,7 +5385,6 @@
   "71590a7e2b07": 1795232053.9830148,
   "715ab165d823": 1794338638.9388423,
   "7167d68d1e52": 1797350679.6138327,
-  "7175ba614ac4": 1793794150.8140943,
   "71bdde2d6a22": 1793989379.8004084,
   "71d5604153f1": 1795135022.9182723,
   "71e4ef2f7101": 1794731781.3936477,
@@ -5783,7 +5481,6 @@
   "76ba9db8ea84": 1793813132.9959233,
   "76bb4b363277": 1797406916.585693,
   "76bbf809a698": 1797445645.3360372,
-  "76be031fe580": 1793794156.2034988,
   "76c2f13949d6": 1796842000.3921099,
   "76c3e924fcc2": 1795495742.8061638,
   "76d19a3d2471": 1796353788.2951543,
@@ -5976,7 +5673,6 @@
   "820979ee8bbc": 1795810515.9730961,
   "82103712d967": 1794858841.2127783,
   "821838831362": 1797065071.7751946,
-  "821d561736b6": 1793794144.8856003,
   "8224298b14b4": 1796180729.815914,
   "822927a9593d": 1796263617.144396,
   "82307797187a": 1794780475.128225,
@@ -6138,7 +5834,6 @@
   "8b3201f4faa0": 1795348462.2899115,
   "8b48821a6e83": 1796263603.6889682,
   "8b54e15a451a": 1796105607.969382,
-  "8b5af88fa531": 1793790762.9480424,
   "8b8519e4ebea": 1796841961.6661105,
   "8b8e8b05cb04": 1795533880.9912827,
   "8b8f9be71a57": 1794858841.2127836,
@@ -6347,7 +6042,6 @@
   "9709e33589b1": 1797350689.6511195,
   "970b37520aff": 1797603407.165605,
   "9714d9c6d72b": 1797603396.3612497,
-  "9720288f7f59": 1793794147.5562096,
   "9727773ad86a": 1794179778.2814896,
   "972d3760b6e9": 1796180736.6219466,
   "97442b2800a0": 1796263603.6889944,
@@ -6516,7 +6210,6 @@
   "a04e89d29402": 1794591108.2796328,
   "a05ffece5321": 1794858835.8895617,
   "a072a4ada155": 1795564960.072599,
-  "a0847958f6f4": 1793782599.5492918,
   "a096bff29567": 1797350680.9273012,
   "a09ae21fe693": 1795261578.5693312,
   "a0a3d47c4283": 1795464590.137985,
@@ -6533,7 +6226,6 @@
   "a1624b7667a1": 1794673458.865316,
   "a164b14e341e": 1793976773.9535894,
   "a16900b38d68": 1797008502.5391526,
-  "a16dfdfa2035": 1793779115.0476215,
   "a16e4eba542f": 1794945696.644109,
   "a19d816a1463": 1796889411.6339185,
   "a1d5bc19728a": 1794569665.4427164,
@@ -6597,7 +6289,6 @@
   "a4c5ff772715": 1796952272.2571406,
   "a4f52beca948": 1794764513.6710641,
   "a523d234360a": 1795111688.6114597,
-  "a5240de9c923": 1793790795.3876052,
   "a537ffd0f8b6": 1794998154.6314974,
   "a54a7ec41647": 1796760908.45726,
   "a554d274a40e": 1794945711.6656194,
@@ -6635,7 +6326,6 @@
   "a773b2a1e56f": 1795778920.0368838,
   "a77b0390a61c": 1795285048.965741,
   "a78593ff07b6": 1795232048.4083545,
-  "a78797eafea7": 1793790783.68374,
   "a7884b5aa297": 1796683703.8792796,
   "a7886feae60f": 1795632495.0845876,
   "a79a9c0f9555": 1797286464.5187454,
@@ -6655,7 +6345,6 @@
   "a839680e8858": 1794179743.5122027,
   "a8415f23fa11": 1795632487.138468,
   "a84542d401b9": 1796952273.0995367,
-  "a87675ed8040": 1793782586.8934708,
   "a893b9a4bbc8": 1794601746.851359,
   "a8a8f0b6bfde": 1795135024.351938,
   "a8ab29f33ae6": 1795810516.438651,
@@ -6762,7 +6451,6 @@
   "ae6e84046d1c": 1794998157.6218271,
   "ae84328dc975": 1795533886.8887541,
   "aeb08b2ab174": 1793968742.0822184,
-  "aed1f7e35d27": 1793790795.3876035,
   "aed4a5ef244d": 1794527495.7240906,
   "aeede90bb32c": 1796760894.9458716,
   "af05360d80f6": 1795533886.8033726,
@@ -6809,7 +6497,6 @@
   "b11f7e714b33": 1794498125.9251242,
   "b129637e5443": 1796760908.3563292,
   "b12e06669984": 1796760900.8779018,
-  "b13b29554f8e": 1793794139.0718827,
   "b13fc302a1ca": 1796683703.78253,
   "b161e55a0694": 1795191988.135912,
   "b17098131698": 1794379621.2267287,
@@ -7272,8 +6959,6 @@
   "cd2a63f0ce85": 1794234265.4346757,
   "cd51dbba37b4": 1797350673.4271104,
   "cd6976d69a1c": 1794214286.9130929,
-  "cd6c89c6e9a1": 1793790771.3692226,
-  "cd759a6ba90b": 1793790813.6839888,
   "cd76a933f7e5": 1796551777.0718534,
   "cd7ef19abe7f": 1795111696.6829922,
   "cdd0248af6e0": 1796105621.9834054,
@@ -7349,7 +7034,6 @@
   "d1f5e9f40ba0": 1794737852.929848,
   "d20604e6219e": 1796353777.3133276,
   "d20d2899902f": 1794234240.7024853,
-  "d2141f4e670a": 1793790774.1878192,
   "d2339cc5e776": 1793878916.9069479,
   "d253c09a4d7d": 1796353777.018733,
   "d260ddbd2067": 1796952266.6454847,
@@ -7397,10 +7081,10 @@
   "d483515e97a4": 1795533896.7567856,
   "d4a01fbe919a": 1794486425.876108,
   "d4a807a7aa8e": 1796180729.8159103,
+  "d4aa8895cdc6": 1797685945.3821752,
   "d4c36486831b": 1794325532.7255754,
   "d4d9a1a0b77f": 1794140742.7496197,
   "d4e3d4e84133": 1796180729.815899,
-  "d4f288b8f911": 1793790789.6093304,
   "d50a0fb3dc43": 1796420514.3395755,
   "d51753309089": 1797533015.5250611,
   "d51e737df56f": 1795160782.999961,
@@ -7430,6 +7114,7 @@
   "d6f4d460ba67": 1796053622.350304,
   "d6fc91c507e6": 1796353771.6435673,
   "d70016bd8b7b": 1794998156.0626688,
+  "d707c3a533ab": 1797685935.8832169,
   "d70daa95d141": 1795891925.5056694,
   "d71f859ff168": 1795028632.5811615,
   "d733ba826b0c": 1794307861.5677667,
@@ -7523,7 +7208,6 @@
   "dcbad660bcd7": 1796841963.3386543,
   "dcd64aaf43d5": 1794581395.0550077,
   "dcd71075e11f": 1794591111.2008667,
-  "dcf2607e5586": 1793790758.2468898,
   "dd1614491f2f": 1796683710.4787145,
   "dd1b2fe3db4d": 1794518743.385553,
   "dd24ed3925fc": 1797406906.342587,
@@ -7597,7 +7281,6 @@
   "e14fc3c1f9e6": 1795028632.6827905,
   "e1524901f18a": 1795632487.9634075,
   "e153951eaf38": 1797065070.9980745,
-  "e15c21d445d1": 1793794130.0868096,
   "e17682f06486": 1797620628.1646705,
   "e1869ead1454": 1796105613.1266007,
   "e186c55d0abc": 1794438710.5282161,
@@ -7672,7 +7355,6 @@
   "e4c4984a0393": 1796760910.3698997,
   "e4c565e9d589": 1796180729.5065932,
   "e4c8a61407cb": 1797065066.4924033,
-  "e4d32fdc18a2": 1793790792.3818948,
   "e5083694ba34": 1796353777.4102411,
   "e50e8676af01": 1794573468.959314,
   "e50ec0188c5f": 1796420509.4635296,
@@ -7696,7 +7378,6 @@
   "e65c0726067a": 1794587632.6349049,
   "e65db5ffaaa0": 1794494437.8117568,
   "e666bc36b316": 1797515258.3581727,
-  "e674de711dbf": 1793790795.3876,
   "e6d7b45eaf74": 1795632502.1688838,
   "e6e7a95dd4a5": 1795810516.0059974,
   "e6f93e60bf1c": 1797008495.2228208,
@@ -7841,7 +7522,6 @@
   "eeccb46dddd8": 1793899147.6310282,
   "eecfff749f34": 1794569682.40618,
   "eed796ee0822": 1794331762.7018223,
-  "eee13426d8f1": 1793790786.6860542,
   "eee84dfe1784": 1794764501.3770306,
   "eee855018087": 1796353788.4879222,
   "eeebd713bd8a": 1794671129.5776238,
@@ -7928,7 +7608,6 @@
   "f39ca2100fc7": 1796420513.5440583,
   "f3a8602aa1d6": 1797350688.9235337,
   "f3abac94a543": 1796180729.2731106,
-  "f3ad4edbdb2c": 1793790749.5382338,
   "f3b147663139": 1794140742.749617,
   "f3be3ec80607": 1793809583.960933,
   "f3c4d40e0c9f": 1794945694.492478,
@@ -7997,7 +7676,6 @@
   "f7640f8419ce": 1797603396.1965058,
   "f77032706764": 1796716596.8933325,
   "f779f872e763": 1796180725.997971,
-  "f77b4a6d07bd": 1793790755.2473671,
   "f77ecc215597": 1797008514.443033,
   "f78d59c6c528": 1796472122.9467576,
   "f78f7bc6ec78": 1795135024.3519137,
@@ -8036,7 +7714,6 @@
   "fa0c4d4da84e": 1794140700.5202909,
   "fa0e5dbe8121": 1796353769.1105702,
   "fa1947eef698": 1796353777.982343,
-  "fa1e886c05ea": 1793790795.387607,
   "fa3c6ca34f5a": 1795891910.4944844,
   "fa5be3f9f2f0": 1796263603.6889646,
   "fa5c05b430b6": 1795028648.507273,
@@ -8075,7 +7752,6 @@
   "fc9fbb4f2506": 1794338644.2676895,
   "fcbf8900a4f7": 1797533002.1005433,
   "fcdb14eb55c0": 1795564955.4529326,
-  "fcfbd2979c8c": 1793790740.6297083,
   "fcfd8a87980c": 1795722745.3419628,
   "fd1ecac8f3a9": 1796180725.8499348,
   "fd21f20cac8d": 1794587684.1519716,
@@ -8104,7 +7780,6 @@
   "fef412754017": 1795810515.8958647,
   "ff078bacfa9a": 1796180729.8159115,
   "ff0c4bcfe1a0": 1794338633.1283355,
-  "ff11d835db68": 1793790779.9473712,
   "ff1c057e5923": 1794431154.3871129,
   "ff1ccffa84a7": 1797350701.5955544,
   "ff267aec97aa": 1795564955.3476377,
