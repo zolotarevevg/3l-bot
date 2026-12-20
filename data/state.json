@@ -3,12 +3,12 @@
   "Aquarium Drunkard": {
    "count": 15,
    "err": "",
-   "ok": 1797723161
+   "ok": 1797733374
   },
   "Bandcamp Daily": {
    "count": 36,
    "err": "ValueError: не разобрать ленту: <unknown>:15:4: not well-formed (invalid token)",
-   "err_ts": 1797723167,
+   "err_ts": 1797733380,
    "ok": 1795111704
   },
   "Beats Per Minute": {
@@ -18,26 +18,26 @@
   "BrooklynVegan": {
    "count": 15,
    "err": "",
-   "ok": 1797723167
+   "ok": 1797733380
   },
   "Clash": {
    "count": 10,
    "err": "",
-   "ok": 1797723157
+   "ok": 1797733370
   },
   "DIY": {
    "count": 50,
    "err": "",
-   "ok": 1797723158
+   "ok": 1797733372
   },
   "Dork": {
    "count": 200,
    "err": "",
-   "ok": 1797723160
+   "ok": 1797733373
   },
   "EARMILK": {
    "err": "HTTPError: 403 Client Error: Forbidden for url: https://earmilk.com/feed/",
-   "err_ts": 1797723162
+   "err_ts": 1797733375
   },
   "Fashionably Early": {
    "err": "ValueError: не разобрать ленту: <unknown>:12:65: not well-formed (invalid token)",
@@ -46,7 +46,7 @@
   "Gorilla vs. Bear": {
    "count": 35,
    "err": "",
-   "ok": 1797723161
+   "ok": 1797733375
   },
   "LeMellotron": {
    "err": "HTTPError: 404 Client Error: Not Found for url: https://www.lemellotron.com/feed",
@@ -55,86 +55,87 @@
   "NME": {
    "count": 10,
    "err": "",
-   "ok": 1797723156
+   "ok": 1797733345
   },
   "NME Reviews": {
    "count": 10,
-   "err": "",
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.nme.com', port=443): Read timed out. (read timeout=25)",
+   "err_ts": 1797733370,
    "ok": 1797723157
   },
   "Nbhap": {
    "count": 8,
    "err": "",
-   "ok": 1797723163
+   "ok": 1797733376
   },
   "Pitchfork Best Albums": {
    "count": 30,
    "err": "",
-   "ok": 1797723167
+   "ok": 1797733380
   },
   "Pitchfork Best Tracks": {
    "count": 30,
    "err": "",
-   "ok": 1797723167
+   "ok": 1797733380
   },
   "Pitchfork News": {
    "count": 30,
    "err": "",
-   "ok": 1797723167
+   "ok": 1797733380
   },
   "Stereogum": {
    "count": 40,
    "err": "",
-   "ok": 1797723156
+   "ok": 1797733342
   },
   "The Quietus": {
    "count": 32,
    "err": "",
-   "ok": 1797723160
+   "ok": 1797733373
   },
   "Under the Radar": {
    "count": 40,
    "err": "",
-   "ok": 1797723161
+   "ok": 1797733374
   },
   "musicOMH": {
    "count": 20,
    "err": "",
-   "ok": 1797723159
+   "ok": 1797733372
   },
   "out out - music done": {
    "count": 10,
    "err": "",
-   "ok": 1797723166
+   "ok": 1797733379
   },
   "Альбомы по пятницам (TG)": {
    "count": 20,
    "err": "",
-   "ok": 1797723169
+   "ok": 1797733382
   },
   "Афиша Daily": {
    "count": 5,
    "err": "HTTPError: 404 Client Error: Not Found for url: https://daily.afisha.ru/rss/",
-   "err_ts": 1797723168,
+   "err_ts": 1797733381,
    "ok": 1796105623
   },
   "Родной звук (TG)": {
    "count": 19,
    "err": "",
-   "ok": 1797723171
+   "ok": 1797733383
   },
   "Сломанные пляски (TG)": {
    "count": 15,
    "err": "",
-   "ok": 1797723170
+   "ok": 1797733382
   },
   "см. слушал (TG)": {
    "count": 11,
    "err": "",
-   "ok": 1797723172
+   "ok": 1797733383
   }
  },
- "heartbeat": "2026-12-19",
+ "heartbeat": "2026-12-20",
  "items": {
   "029f61dd77d5": {
    "also": [],
@@ -922,26 +923,6 @@
    "title": "FEET Announce Album Gung-Ho: Hear “Slowly”",
    "ts": 1794331725.1883426,
    "why": "Анонс инди-альбома, явно в жанрах 3L"
-  },
-  "4a144a8f1fb0": {
-   "also": [],
-   "artist": "Royal Blood",
-   "fit": 2,
-   "id": "4a144a8f1fb0",
-   "kind": "single",
-   "link": "https://readdork.com/news/royal-blood-mother-never-told-you-single-6f99fa999f",
-   "listen": {},
-   "major": false,
-   "msg_id": 299,
-   "release": "Mother Never Told You",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "Royal Blood’s fourth and final preview of ‘Dead Company’, ‘Mother Never Told You’, is out now ahead of the album’s release on Friday 6th November.",
-   "summary_ru": "Royal Blood выпустили трек «Mother Never Told You», четвёртый и последний сингл перед пятым альбомом Dead Company, который выйдет 6 ноября.",
-   "title": "Royal Blood have released ‘Mother Never Told You’ ahead of their fifth album ‘Dead Company’",
-   "ts": 1793838956.790115,
-   "why": "хард-рок-дуэт, новый сингл, но жанр далёк от 3L"
   },
   "4a7c29da96f4": {
    "also": [],
@@ -2726,26 +2707,6 @@
    "ts": 1794608206.2798862,
    "why": "мейнстрим-поп, новый сингл, не любимый артист"
   },
-  "d7e97ba7f860": {
-   "also": [],
-   "artist": "Everything Everything",
-   "fit": 4,
-   "id": "d7e97ba7f860",
-   "kind": "album",
-   "link": "https://readdork.com/news/everything-everything-poison-pop-album-title-track-3e79acf28c",
-   "listen": {},
-   "major": false,
-   "msg_id": 298,
-   "release": "Poison Pop",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "Everything Everything’s eighth album ‘Poison Pop’ is due on 12th March, led by its title track and new video.",
-   "summary_ru": "Восьмой альбом Everything Everything Poison Pop выйдет 12 марта. Его продвигают одноименный трек и новый клип.",
-   "title": "Everything Everything want you to “drink the slop” on their new album ‘Poison Pop’",
-   "ts": 1793838945.4248147,
-   "why": "анонс альбома инди-рок группы, близкой к жанрам 3L"
-  },
   "d91c3cdb6d9e": {
    "also": [],
    "artist": "Amo Amo, Nico Georis",
@@ -3202,7 +3163,6 @@
   "047b9992adc8": 1793962092.4052086,
   "047edcad7a5b": 1795028622.330838,
   "048b9c3740eb": 1796105620.287262,
-  "048e2e340927": 1793838945.795749,
   "04afa34b3282": 1797406906.2432218,
   "04b07255ebc1": 1797685935.6945224,
   "04c904cf8607": 1797633892.1506155,
@@ -3941,7 +3901,6 @@
   "2ce1040cd013": 1794352653.122022,
   "2ce27b9b2682": 1794234283.1732094,
   "2ce41443a965": 1796716593.7112935,
-  "2cf12f398f75": 1793838947.9560156,
   "2cffc86c2011": 1795689881.0042617,
   "2d0b8ad8aaad": 1794505235.4043665,
   "2d0d74d93414": 1796105612.8189898,
@@ -4241,7 +4200,6 @@
   "3d643727be05": 1794601778.233129,
   "3d6a6ee31480": 1795160779.796326,
   "3d6f443e82b6": 1796105621.0149493,
-  "3d7c2343618e": 1793838950.957137,
   "3d905db39bd0": 1797170112.2923458,
   "3d96cd294c7b": 1796263603.6890073,
   "3d9899c7505f": 1795261574.2374873,
@@ -4445,7 +4403,6 @@
   "4a02b0406110": 1797008494.0143535,
   "4a06da35f0f2": 1795135024.351907,
   "4a12ac0cacd0": 1796263603.6890008,
-  "4a144a8f1fb0": 1793838954.2211626,
   "4a223bfbadac": 1795191988.7439506,
   "4a22c9d2a9b3": 1796353787.8901584,
   "4a291c6c9d14": 1795078437.9141135,
@@ -5236,7 +5193,6 @@
   "76f25dfb8267": 1794584239.4659724,
   "772a0914474d": 1794314474.1458247,
   "772b0171f547": 1794501957.9310818,
-  "7749436d47a4": 1793843514.243436,
   "776598ae9c66": 1794245869.6244633,
   "7786c38d62d0": 1794372160.5653884,
   "7791a1709d51": 1795191981.794714,
@@ -6856,7 +6812,6 @@
   "d7abbfc50680": 1794417881.001793,
   "d7adcba5fdba": 1795778921.4033437,
   "d7e540d0916c": 1794608203.734137,
-  "d7e97ba7f860": 1793838942.8631327,
   "d7ec5e751030": 1793979970.2346346,
   "d831e95d2a51": 1796180728.0535574,
   "d83be6755b6e": 1794338660.540595,
