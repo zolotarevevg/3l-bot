@@ -3,12 +3,12 @@
   "Aquarium Drunkard": {
    "count": 15,
    "err": "",
-   "ok": 1797793887
+   "ok": 1797806079
   },
   "Bandcamp Daily": {
    "count": 36,
    "err": "ValueError: не разобрать ленту: <unknown>:15:4: not well-formed (invalid token)",
-   "err_ts": 1797793893,
+   "err_ts": 1797806085,
    "ok": 1795111704
   },
   "Beats Per Minute": {
@@ -18,26 +18,26 @@
   "BrooklynVegan": {
    "count": 15,
    "err": "",
-   "ok": 1797793894
+   "ok": 1797806085
   },
   "Clash": {
    "count": 10,
    "err": "",
-   "ok": 1797793882
+   "ok": 1797806075
   },
   "DIY": {
    "count": 50,
    "err": "",
-   "ok": 1797793883
+   "ok": 1797806077
   },
   "Dork": {
    "count": 200,
    "err": "",
-   "ok": 1797793885
+   "ok": 1797806078
   },
   "EARMILK": {
    "err": "HTTPError: 403 Client Error: Forbidden for url: https://earmilk.com/feed/",
-   "err_ts": 1797793887
+   "err_ts": 1797806079
   },
   "Fashionably Early": {
    "err": "ValueError: не разобрать ленту: <unknown>:12:65: not well-formed (invalid token)",
@@ -46,7 +46,7 @@
   "Gorilla vs. Bear": {
    "count": 35,
    "err": "",
-   "ok": 1797793887
+   "ok": 1797806079
   },
   "LeMellotron": {
    "err": "HTTPError: 404 Client Error: Not Found for url: https://www.lemellotron.com/feed",
@@ -55,83 +55,83 @@
   "NME": {
    "count": 10,
    "err": "",
-   "ok": 1797793881
+   "ok": 1797806075
   },
   "NME Reviews": {
    "count": 10,
    "err": "",
-   "ok": 1797793882
+   "ok": 1797806075
   },
   "Nbhap": {
    "count": 8,
    "err": "",
-   "ok": 1797793889
+   "ok": 1797806081
   },
   "Pitchfork Best Albums": {
    "count": 30,
    "err": "",
-   "ok": 1797793893
+   "ok": 1797806085
   },
   "Pitchfork Best Tracks": {
    "count": 30,
    "err": "",
-   "ok": 1797793893
+   "ok": 1797806085
   },
   "Pitchfork News": {
    "count": 30,
    "err": "",
-   "ok": 1797793893
+   "ok": 1797806085
   },
   "Stereogum": {
    "count": 40,
    "err": "",
-   "ok": 1797793881
+   "ok": 1797806075
   },
   "The Quietus": {
    "count": 32,
    "err": "",
-   "ok": 1797793885
+   "ok": 1797806078
   },
   "Under the Radar": {
    "count": 40,
    "err": "",
-   "ok": 1797793886
+   "ok": 1797806079
   },
   "musicOMH": {
    "count": 20,
    "err": "",
-   "ok": 1797793884
+   "ok": 1797806077
   },
   "out out - music done": {
    "count": 10,
    "err": "",
-   "ok": 1797793893
+   "ok": 1797806085
   },
   "Альбомы по пятницам (TG)": {
    "count": 20,
    "err": "",
-   "ok": 1797793896
+   "ok": 1797806086
   },
   "Афиша Daily": {
    "count": 5,
    "err": "HTTPError: 404 Client Error: Not Found for url: https://daily.afisha.ru/rss/",
-   "err_ts": 1797793895,
+   "err_ts": 1797806086,
    "ok": 1796105623
   },
   "Родной звук (TG)": {
    "count": 19,
    "err": "",
-   "ok": 1797793901
+   "ok": 1797806087
   },
   "Сломанные пляски (TG)": {
    "count": 15,
    "err": "",
-   "ok": 1797793899
+   "ok": 1797806087
   },
   "см. слушал (TG)": {
    "count": 11,
    "err": "",
-   "ok": 1797793904
+   "ok": 1797806088
   }
  },
  "heartbeat": "2026-12-20",
@@ -903,26 +903,6 @@
    "ts": 1794331725.1883426,
    "why": "Анонс инди-альбома, явно в жанрах 3L"
   },
-  "4a7c29da96f4": {
-   "also": [],
-   "artist": "Eev Frances",
-   "fit": 3,
-   "id": "4a7c29da96f4",
-   "kind": "single",
-   "link": "https://stereogum.com/2516631/eev-frances-shake/music/",
-   "listen": {},
-   "major": false,
-   "msg_id": 310,
-   "release": "Shake",
-   "russian": false,
-   "source": "Stereogum",
-   "status": "new",
-   "summary_en": "The post Eev Frances – “Shake” appeared first on Stereogum .",
-   "summary_ru": "Stereogum опубликовал новый трек Ив Фрэнсис «Shake» в рубрике New Music. Больше подробностей о релизе в записи нет.",
-   "title": "Eev Frances – “Shake”",
-   "ts": 1793908440.7032313,
-   "why": "новый сингл, жанр по записи не ясен"
-  },
   "4b686b0ff535": {
    "also": [],
    "artist": "Bury Tomorrow",
@@ -1262,26 +1242,6 @@
    "title": "Cam Cole Unveils New Album ‘Lost In Creation’",
    "ts": 1793976784.877283,
    "why": "новый альбом малоизвестного артиста, жанр не указан"
-  },
-  "62a675ff3850": {
-   "also": [],
-   "artist": "Soup Activists",
-   "fit": 3,
-   "id": "62a675ff3850",
-   "kind": "single",
-   "link": "https://stereogum.com/2516634/soup-activists-the-castle/music/",
-   "listen": {},
-   "major": false,
-   "msg_id": 312,
-   "release": "The Castle",
-   "russian": false,
-   "source": "Stereogum",
-   "status": "new",
-   "summary_en": "The post Soup Activists – “The Castle” appeared first on Stereogum .",
-   "summary_ru": "Stereogum опубликовал новый трек «The Castle» группы Soup Activists в рубрике New Music. Из записи больше ничего не известно: ни дата выхода, ни лейбл, ни жанр.",
-   "title": "Soup Activists – “The Castle”",
-   "ts": 1793914135.9534328,
-   "why": "Неизвестный артист, звучание по записи не понять"
   },
   "66efbd120283": {
    "also": [],
@@ -2666,26 +2626,6 @@
    "ts": 1794505189.8836148,
    "why": "хип-хоп, не жанр 3L, юбилейное переиздание"
   },
-  "e9cced07a717": {
-   "also": [],
-   "artist": "Zelooperz",
-   "fit": 2,
-   "id": "e9cced07a717",
-   "kind": "single",
-   "link": "https://stereogum.com/2516633/zelooperz-black-noise-masons-dispatch-pin-breakers/music/",
-   "listen": {},
-   "major": false,
-   "msg_id": 311,
-   "release": "Masons Dispatch",
-   "russian": false,
-   "source": "Stereogum",
-   "status": "new",
-   "summary_en": "The post Zelooperz – “Masons Dispatch” appeared first on Stereogum .",
-   "summary_ru": "Zelooperz выпустил трек «Masons Dispatch», он вышел в рубрике New Music у Stereogum. В рубриках также указан лейбл Black Noi$e. Подробностей в записи нет.",
-   "title": "Zelooperz – “Masons Dispatch”",
-   "ts": 1793911566.5316315,
-   "why": "хип-хоп, не в жанрах 3L"
-  },
   "eaaed8e10896": {
    "also": [],
    "artist": "Sex Week",
@@ -3111,7 +3051,6 @@
   "0d44d53bc40a": 1794945710.4660888,
   "0d50e09b8028": 1794858852.6357007,
   "0d5441ff5d47": 1794945703.5364535,
-  "0d7b63072339": 1793908435.1339967,
   "0d858d64b8c6": 1796105619.0351355,
   "0d947043b88f": 1795135024.3519406,
   "0da9991a0ea1": 1797350678.7116175,
@@ -3503,7 +3442,6 @@
   "22c5395f0b0a": 1794417881.0017874,
   "22cc3e02298b": 1794413942.2975645,
   "22cc482ceb31": 1796263611.0920336,
-  "22e8f40f5de0": 1793908432.1087985,
   "22eb3d6c7816": 1796263597.6483085,
   "22f458bed795": 1797445632.0785189,
   "23020ec6cdb0": 1795632495.0845923,
@@ -3791,7 +3729,6 @@
   "334dfa0038ac": 1794140742.7496297,
   "335862c82166": 1795191984.8549228,
   "335e364118e1": 1794147316.3573399,
-  "337c1012d879": 1793908464.1997018,
   "339a301ddabd": 1794350303.4104295,
   "339caad5b91d": 1796392011.7641618,
   "33a126842d35": 1794858841.2127652,
@@ -3802,7 +3739,6 @@
   "33ff8f157753": 1797515271.6555471,
   "340b987d6b51": 1794601749.875938,
   "341a18549972": 1796180729.3202791,
-  "341f8d9ee9f8": 1793908454.5712588,
   "3424aa1c62bf": 1795778931.794598,
   "342aaee22ba5": 1796420524.2971592,
   "342e26bdcdf3": 1794338605.3217163,
@@ -3956,7 +3892,6 @@
   "3c47d6f12da2": 1796502291.8742223,
   "3c4b1d91e82a": 1797065070.1931012,
   "3c5e42090a9f": 1794331778.6474593,
-  "3c5f9fc701e6": 1793908468.9804993,
   "3c7598d1883b": 1796353777.6905537,
   "3c81bd21a2a8": 1795078446.0227468,
   "3c8d033f4ee0": 1796683717.9790158,
@@ -4183,7 +4118,6 @@
   "4a709f62b2a0": 1796105622.0643003,
   "4a70de37e178": 1794562155.4723535,
   "4a757807251a": 1794391436.437725,
-  "4a7c29da96f4": 1793908437.9867835,
   "4a8774fff908": 1794573483.602669,
   "4a8fdd704ded": 1796841962.1776147,
   "4a9751e2475e": 1797008501.2652678,
@@ -4636,7 +4570,6 @@
   "628bae0d9b00": 1795993330.8608232,
   "629af7f5207a": 1795028622.6585217,
   "629e5dbe7f65": 1797467631.6248586,
-  "62a675ff3850": 1793914133.7403796,
   "62afb58fdc2a": 1797445632.3569531,
   "62bd0301116a": 1794858842.859879,
   "62c59d873662": 1794998155.8777416,
@@ -5301,7 +5234,6 @@
   "8d455c14c780": 1795464617.9821246,
   "8d668896ec06": 1796582670.3127384,
   "8d7a6a16a819": 1797286469.6904957,
-  "8d7df88b1cbd": 1793914136.5112066,
   "8d8534e8d1f8": 1797065080.8227932,
   "8d92de2eb8c4": 1796263604.68951,
   "8d9717b20d7c": 1796841963.3386421,
@@ -5847,7 +5779,6 @@
   "ad1cee64aa5e": 1794238004.045734,
   "ad1de367462e": 1794915534.7138207,
   "ad2a1df990b8": 1794157102.3765945,
-  "ad3c27f32687": 1793908465.3296459,
   "ad61613e183c": 1794179740.2465603,
   "ad63aa9bbe02": 1794858841.2127707,
   "ad661bb67dfb": 1796683717.5013342,
@@ -6811,7 +6742,6 @@
   "e9b4fd3b6fee": 1794620458.253269,
   "e9c63f32f80b": 1797406903.1603618,
   "e9c7b7798ee9": 1795135031.1291766,
-  "e9cced07a717": 1793911563.986295,
   "e9cfd8baf54f": 1794601729.1930182,
   "e9d753c30ba8": 1796263603.688965,
   "e9d8951b9c46": 1796180736.236085,
