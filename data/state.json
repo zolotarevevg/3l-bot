@@ -3,12 +3,12 @@
   "Aquarium Drunkard": {
    "count": 15,
    "err": "",
-   "ok": 1797756003
+   "ok": 1797778383
   },
   "Bandcamp Daily": {
    "count": 36,
    "err": "ValueError: не разобрать ленту: <unknown>:15:4: not well-formed (invalid token)",
-   "err_ts": 1797756008,
+   "err_ts": 1797778389,
    "ok": 1795111704
   },
   "Beats Per Minute": {
@@ -18,26 +18,26 @@
   "BrooklynVegan": {
    "count": 15,
    "err": "",
-   "ok": 1797756008
+   "ok": 1797778389
   },
   "Clash": {
    "count": 10,
    "err": "",
-   "ok": 1797756000
+   "ok": 1797778378
   },
   "DIY": {
    "count": 50,
    "err": "",
-   "ok": 1797756002
+   "ok": 1797778380
   },
   "Dork": {
    "count": 200,
    "err": "",
-   "ok": 1797756003
+   "ok": 1797778381
   },
   "EARMILK": {
    "err": "HTTPError: 403 Client Error: Forbidden for url: https://earmilk.com/feed/",
-   "err_ts": 1797756003
+   "err_ts": 1797778383
   },
   "Fashionably Early": {
    "err": "ValueError: не разобрать ленту: <unknown>:12:65: not well-formed (invalid token)",
@@ -46,7 +46,7 @@
   "Gorilla vs. Bear": {
    "count": 35,
    "err": "",
-   "ok": 1797756003
+   "ok": 1797778383
   },
   "LeMellotron": {
    "err": "HTTPError: 404 Client Error: Not Found for url: https://www.lemellotron.com/feed",
@@ -55,85 +55,83 @@
   "NME": {
    "count": 10,
    "err": "",
-   "ok": 1797756000
+   "ok": 1797778377
   },
   "NME Reviews": {
    "count": 10,
    "err": "",
-   "ok": 1797756000
+   "ok": 1797778378
   },
   "Nbhap": {
    "count": 8,
    "err": "",
-   "ok": 1797756005
+   "ok": 1797778385
   },
   "Pitchfork Best Albums": {
    "count": 30,
    "err": "",
-   "ok": 1797756008
+   "ok": 1797778389
   },
   "Pitchfork Best Tracks": {
    "count": 30,
    "err": "",
-   "ok": 1797756008
+   "ok": 1797778389
   },
   "Pitchfork News": {
    "count": 30,
    "err": "",
-   "ok": 1797756008
+   "ok": 1797778389
   },
   "Stereogum": {
    "count": 40,
    "err": "",
-   "ok": 1797756000
+   "ok": 1797778377
   },
   "The Quietus": {
    "count": 32,
    "err": "",
-   "ok": 1797756002
+   "ok": 1797778381
   },
   "Under the Radar": {
    "count": 40,
-   "err": "HTTPError: 415 Client Error: Unsupported Media Type for url: https://www.undertheradarmag.com/site/rss",
-   "err_ts": 1797756003,
-   "ok": 1797733374
+   "err": "",
+   "ok": 1797778383
   },
   "musicOMH": {
    "count": 20,
-   "err": "ValueError: не разобрать ленту: <unknown>:2:116: not well-formed (invalid token)",
-   "err_ts": 1797756002,
-   "ok": 1797733372
+   "err": "",
+   "ok": 1797778381
   },
   "out out - music done": {
    "count": 10,
    "err": "",
-   "ok": 1797756008
+   "ok": 1797778389
   },
   "Альбомы по пятницам (TG)": {
    "count": 20,
    "err": "",
-   "ok": 1797756010
+   "ok": 1797778392
   },
   "Афиша Daily": {
    "count": 5,
    "err": "HTTPError: 404 Client Error: Not Found for url: https://daily.afisha.ru/rss/",
-   "err_ts": 1797756009,
+   "err_ts": 1797778391,
    "ok": 1796105623
   },
   "Родной звук (TG)": {
    "count": 19,
    "err": "",
-   "ok": 1797756011
+   "ok": 1797778395
   },
   "Сломанные пляски (TG)": {
    "count": 15,
    "err": "",
-   "ok": 1797756010
+   "ok": 1797778394
   },
   "см. слушал (TG)": {
    "count": 11,
    "err": "",
-   "ok": 1797756012
+   "ok": 1797778399
   }
  },
  "heartbeat": "2026-12-20",
@@ -1385,26 +1383,6 @@
    "ts": 1794149890.5173697,
    "why": "новый сингл инди-дуэта, жанр близкий к 3L"
   },
-  "688eea1296d4": {
-   "also": [],
-   "artist": "Kings Of Leon",
-   "fit": 2,
-   "id": "688eea1296d4",
-   "kind": "album",
-   "link": "https://www.nme.com/news/music/kings-of-leon-interview-o-my-beloved-vulnerability-country-roots-2027-shows-3975027?utm_source=rss&utm_medium=rss&utm_campaign=kings-of-leon-interview-o-my-beloved-vulnerability-country-roots-2027-shows",
-   "listen": {},
-   "major": false,
-   "msg_id": 300,
-   "release": "O My Beloved",
-   "russian": false,
-   "source": "NME",
-   "status": "new",
-   "summary_en": "Kings Of Leon have spoken to NME about their tender new album ‘O My Beloved’, which sees them strip things back, return to their country roots, and be “completely honest” with listeners. READ MORE: Kings Of Leon – ‘Can We Please Have Fun’ review: a return to their rugged roots… sort of The 10th album from the Tennessee rock veterans is distinctly different to its 2024 predecessor ‘ Can We Please Have Fun ’. While that album saw frontman Caleb Followill and co throw caution to the wind and embrace a feel-good sound, this sees them showcase their most vulnerable, stripped-back sound to date. Originally, the record was set to carry the same larger-than-life approach that took Kings Of Leon to headlining arenas and topping festival bills for years now. However, following the band having to scrap their tour earlier this year due to the singer breaking his foot, the band ultimately decided to go back to the drawing board and use the downtime to tackle some heavier subject matter that they previously pushed to one side. “It wasn’t planned,” Caleb explained, sharing how he ended up writing about his childhood and loss of his mother. “We were just doing our thing in the studio, writing and recording some exciting stuff. But when I busted my foot, my frame of mind went somewhere else because I was feeling down on myself. I felt like it was my fault that we had cancelled a tour. So I was sitting at home with a broken foot and I started playing the guitar… the first song that I wrote ended up being ‘My Whole World’.” Kings Of Leon, 2026. CREDIT: Josh Goleman Having the dates cancelled, he added, led to him injecting “a lot of love into” his lyrics, and feeling inspired to move away from the approach he had “grown accustomed to”, where he would simply start “digging in” and focus solely on getting “some fast songs and a ballad”. “This time, it felt like we only needed to follow what was speaking to us, and then everything started to come together,” he continued. “Before we knew it, we had a handful of songs that all felt cohesive, and we had moved away from using the tricks that we’ve learned over years to make a song that would fit on the radio. It became about being honest and writing songs from a good place… then just seeing what happened.” Check out the rest of the interview below, where Caleb and his brother and bassist Jared Followill also opened up about why younger generations are pushing artists to return to their roots, potential plans to celebrate 20 years of ‘Because Of The Times’, and whether they have plans to call it quits having already achieved more than they thought possible. Kings Of Leon ‘O My Beloved’ cover. CREDIT: Press NME : Hi Caleb and Jared. When you spoke to us last, you said that you learned that it “takes time” to heal from difficult periods. Those comments feel more aligned with this album. Are you now embracing things that have laid in waiting for a long time? Caleb: “Yeah, there was a lot that we buried and hadn’t addressed. W",
-   "summary_ru": "Kings Of Leon выпускают 10-й альбом O My Beloved, более камерный и откровенный, с возвращением к кантри-корням. Фронтмен Калеб Фоллилл рассказывает, что в записи появились темы детства и потери матери, которые группа раньше откладывала в сторону.",
-   "title": "Kings Of Leon on their “completely honest” album ‘O My Beloved’: “I finally allowed myself to address things I’d been scared to talk about”",
-   "ts": 1793871465.32338,
-   "why": "стадионный рок, кантри-оттенок, не любимый артист"
-  },
   "6a752bb3a4cc": {
    "also": [],
    "artist": "Silent Planet",
@@ -1504,26 +1482,6 @@
    "title": "D'Arcy has shared 'XTC', a late-night club single with a video that turns into a nightmare",
    "ts": 1794417854.3502605,
    "why": "клаб-сингл, соседний жанр, артист малоизвестен"
-  },
-  "700481a47acb": {
-   "also": [],
-   "artist": "A. Swayze & The Ghosts",
-   "fit": 2,
-   "id": "700481a47acb",
-   "kind": "single",
-   "link": "https://readdork.com/news/a-swayze-the-ghosts-hot-sun-single-da928ab844",
-   "listen": {},
-   "major": false,
-   "msg_id": 301,
-   "release": "Hot Sun",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "The Tasmanian five-piece’s new punk single confronts climate anxiety ahead of December dates supporting Jimmy Eat World.",
-   "summary_ru": "Тасманская группа A. Swayze & The Ghosts выпустила новый панк-сингл «Hot Sun», который поднимает тему климатической тревожности. В декабре группа выступит на разогреве у Jimmy Eat World.",
-   "title": "A. Swayze & The Ghosts are turning up the heat on climate anxiety with new single ‘Hot Sun’",
-   "ts": 1793878916.3294744,
-   "why": "панк, далеко от жанров 3L"
   },
   "741a71378c09": {
    "also": [],
@@ -1729,26 +1687,6 @@
    "title": "Watch Tinashe Bring Popstar to The Tonight Show",
    "ts": 1794407129.024476,
    "why": "Мейнстрим R&B-поп, ТВ-выступление без нового релиза"
-  },
-  "89d5a0e9c628": {
-   "also": [],
-   "artist": "Elton John & CMAT",
-   "fit": 2,
-   "id": "89d5a0e9c628",
-   "kind": "single",
-   "link": "https://readdork.com/news/elton-john-cmat-step-into-christmas-amazon-music-2405aa5bf4",
-   "listen": {},
-   "major": false,
-   "msg_id": 304,
-   "release": "Step Into Christmas",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "Elton John and CMAT’s new version of the festive favourite is available exclusively on Amazon Music now.",
-   "summary_ru": "Элтон Джон и CMAT выпустили новую версию рождественской песни «Step Into Christmas». Трек доступен эксклюзивно на Amazon Music.",
-   "title": "CMAT has joined Elton John for a new take on his festive favourite ‘Step Into Christmas’",
-   "ts": 1793878932.5922377,
-   "why": "праздничный мейнстрим-поп, кавер, не в жанрах 3L"
   },
   "8a32120db542": {
    "also": [],
@@ -1979,26 +1917,6 @@
    "title": "Part-Time Model have announced debut EP 'Seen Not Seen' and shared 'Big Fish', a song about escaping the 9-5",
    "ts": 1794486422.0543897,
    "why": "пост-панк, новый EP и сингл с видео"
-  },
-  "9a9af4345d34": {
-   "also": [],
-   "artist": "1tbsp",
-   "fit": 4,
-   "id": "9a9af4345d34",
-   "kind": "album",
-   "link": "https://readdork.com/news/1tbsp-big-soaps-carottes-miki-2a107bc7a8",
-   "listen": {},
-   "major": false,
-   "msg_id": 303,
-   "release": "big soaps",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "Australian producer 1tbsp will release debut album ‘big soaps’ in February 2027, led by new single and video ‘Carottes’ featuring miki.",
-   "summary_ru": "Австралийский продюсер 1tbsp анонсировал дебютный альбом big soaps, который выйдет в феврале 2027 года. Вместе с анонсом вышел новый сингл и видео «Carottes» с участием miki.",
-   "title": "Australian producer 1tbsp has announced debut album ‘big soaps’ and shared new single ‘Carottes’",
-   "ts": 1793878926.8423824,
-   "why": "анонс дебютного альбома, электронная инди-поп сцена"
   },
   "9b1266299a8a": {
    "also": [],
@@ -2567,26 +2485,6 @@
    "title": "U2 have turned Tate Modern into a concert venue for a new BBC special",
    "ts": 1794573498.1904643,
    "why": "мейнстрим-рок, не любимый артист, без нового релиза"
-  },
-  "d2339cc5e776": {
-   "also": [],
-   "artist": "Molly Payton",
-   "fit": 4,
-   "id": "d2339cc5e776",
-   "kind": "album",
-   "link": "https://readdork.com/news/molly-payton-eternity-album-london-social-show-7f0e428a3f",
-   "listen": {},
-   "major": false,
-   "msg_id": 302,
-   "release": "eternity",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "Molly Payton’s second album ‘eternity’ is out now, with a headline date at London’s The Social set for December.",
-   "summary_ru": "Молли Пэйтон выпустила второй альбом eternity. Также объявлен сольный концерт в лондонском The Social в декабре.",
-   "title": "Molly Payton has released her second album ‘eternity’ and announced a London headline show",
-   "ts": 1793878919.3240812,
-   "why": "новый альбом инди-артистки, жанр близкий к 3L"
   },
   "d3a24ea7a1ee": {
    "also": [],
@@ -3375,10 +3273,10 @@
   "108dca2850ed": 1796105619.5267706,
   "108eaeedb9a8": 1794307878.374695,
   "10946cd2cd01": 1794457504.1191552,
+  "109e7d27a4e3": 1797778389.3523917,
   "10d88c8ae9b3": 1796392011.7641642,
   "10dc2b5326ef": 1795214804.655768,
   "11330770714f": 1795191999.012122,
-  "113cf63a6718": 1793878901.8646586,
   "114d7ad9a28d": 1795533886.888753,
   "115081cb4744": 1795111703.4763489,
   "1165ac1bacbf": 1794587678.597424,
@@ -3439,7 +3337,6 @@
   "143541960dad": 1795028622.0834193,
   "143ad8443336": 1796263597.7628696,
   "1447ed3eaba9": 1794221738.3941996,
-  "14580be89b2d": 1793878881.5390747,
   "145a54510154": 1794709869.3108666,
   "1474e9363e90": 1797350677.1320906,
   "14785825e819": 1793899135.1432488,
@@ -3456,7 +3353,6 @@
   "1557065cfc25": 1795464617.982127,
   "156f715c16bb": 1795632488.6954494,
   "157466029305": 1797467660.6385932,
-  "157f57816bb7": 1793878861.8906329,
   "15944d1b667e": 1796716593.787954,
   "159f90207701": 1796263611.4262886,
   "15a8b22d3817": 1795810523.1577573,
@@ -3464,11 +3360,9 @@
   "15b3897bb44c": 1794505229.890531,
   "15bed58def2e": 1793982919.907632,
   "15c666730871": 1796105612.1478362,
-  "15d0e00b582b": 1793878941.2578294,
   "15d3b6b76fb8": 1794780469.2068024,
   "15fb50cd6f47": 1794417881.0017893,
   "1600c6c2de77": 1794398389.715795,
-  "1610f345c454": 1793882624.738032,
   "161ab268d621": 1797008494.1014972,
   "161ad013992f": 1794391501.9831693,
   "161c713a50d7": 1794152196.043492,
@@ -3479,7 +3373,6 @@
   "165d056e84af": 1795778919.948676,
   "1664b396fbe0": 1797065070.443858,
   "16793bd8fee3": 1794945701.910014,
-  "1683641ab9fb": 1793878942.3152492,
   "1687742970eb": 1797515255.260507,
   "168f3aa21533": 1794391480.7421868,
   "169bd6283dfc": 1794594492.9709952,
@@ -3662,8 +3555,6 @@
   "1feaf28e4c76": 1796420508.698002,
   "1ff71e5d3c25": 1795232048.4083486,
   "200188207ea3": 1796420508.7729611,
-  "2003aa453285": 1793887410.1568794,
-  "201af5868924": 1793882666.3556936,
   "2029b34e25d5": 1794338652.390074,
   "202f9b4e1c5b": 1794858839.8277185,
   "2050b1883e7c": 1795464617.9821222,
@@ -3748,7 +3639,6 @@
   "2431085c5c9c": 1797445627.1730778,
   "2447f2be3734": 1794915534.7138135,
   "24570eb734e4": 1796683710.478705,
-  "246ef43ec07c": 1793878884.2113018,
   "246f4c59b833": 1794314480.7050307,
   "24745e227148": 1794764489.6044815,
   "247ac776ef0c": 1794945693.8945675,
@@ -3824,7 +3714,6 @@
   "28627767f931": 1796420521.383296,
   "28838c114690": 1794338676.18315,
   "289b6b831342": 1796420514.3395705,
-  "28bd745f6427": 1793878910.1743426,
   "28c738a68d60": 1796760914.016539,
   "2909b09fa99a": 1794140742.749613,
   "2920745639ad": 1794172572.2035756,
@@ -3843,6 +3732,7 @@
   "29b298feae27": 1795111696.6829803,
   "29c57e2759e7": 1794338614.463012,
   "29d915d2b9d8": 1793890976.5116,
+  "2a10cea6e267": 1797778377.9955845,
   "2a208cee3fab": 1797286463.1652071,
   "2a223c0091ca": 1796105619.3918717,
   "2a27ec834c7f": 1794140719.983469,
@@ -3907,7 +3797,6 @@
   "2d125b2b5e84": 1796683723.047513,
   "2d12805c337c": 1794398398.3361626,
   "2d1a1e3180a7": 1796180730.8423812,
-  "2d225c4111e1": 1793887406.2525694,
   "2d265561c8f4": 1794417881.0017972,
   "2d3a87cd3e63": 1794036545.0030792,
   "2d3fbbcd57db": 1797286471.285401,
@@ -3985,7 +3874,6 @@
   "3153cc4c5cf6": 1794709866.567725,
   "31ace9de95e6": 1796582675.0020702,
   "31ad7f69262e": 1795810514.9101174,
-  "31bc81fe6593": 1793887323.1219733,
   "31c0067e9032": 1794272294.3118815,
   "31c1094d18de": 1796683709.526704,
   "31f3a256ea79": 1796180725.2789454,
@@ -4080,6 +3968,7 @@
   "36c5afbdc1f1": 1797532996.5760334,
   "36ca5210c094": 1794417857.3580537,
   "36cf2f066160": 1796105620.5806768,
+  "36e65bd9fc24": 1797778377.8062532,
   "36eb27caee68": 1795464631.5651574,
   "36f294a5e67b": 1796105623.481172,
   "36f85c692a0a": 1796420509.3657708,
@@ -4288,7 +4177,6 @@
   "42a5c3ff9404": 1793894812.0543294,
   "42a646c9fb99": 1794549380.3760636,
   "42a837372cac": 1796420514.3395731,
-  "42affdab7e14": 1793878907.669951,
   "42c032521cc6": 1794365433.767853,
   "42d282504231": 1794425554.3115482,
   "42d2fce82935": 1797445627.575471,
@@ -4313,7 +4201,6 @@
   "444cfcf05e17": 1795689881.1007938,
   "445c1d92ddd9": 1795632502.3460197,
   "446ddd00db75": 1794307873.3634152,
-  "4478b13a8d6a": 1793878878.719345,
   "447c10dd7077": 1793979960.2229474,
   "44ad5ddc6071": 1794731782.0337873,
   "44ae860de841": 1794968689.613584,
@@ -4321,7 +4208,6 @@
   "44b667afb25a": 1797224137.9506965,
   "44c5ab034013": 1795632493.5679982,
   "44d1e1cfe2e8": 1794152198.4660196,
-  "44da2b1bbb09": 1793871490.6199694,
   "44dbba0e4ba5": 1796683703.3073802,
   "44e2a029b2c2": 1794598221.8847163,
   "44e4f66a6c56": 1796952267.6427186,
@@ -4754,6 +4640,7 @@
   "5c990cb28316": 1797008514.1885016,
   "5c9af7e64d59": 1794681575.7734048,
   "5c9ca7bfd910": 1797008509.7603161,
+  "5cb128e05d69": 1797778389.1410499,
   "5cb1d6dab047": 1794591092.2019587,
   "5cc6a814d1ef": 1796263597.7628636,
   "5cd6e64a4b19": 1796440209.5452456,
@@ -4858,7 +4745,6 @@
   "618549afb96d": 1795632492.7413545,
   "619c9ac4ca8e": 1796760898.3167284,
   "619e0b8e0126": 1797445628.0947852,
-  "61aa34c3f355": 1793878890.6430411,
   "61d0cae1406c": 1793899124.2974973,
   "61dbff6784d6": 1794245862.3090713,
   "61de035ef5f9": 1796263597.9027722,
@@ -4940,7 +4826,6 @@
   "677c2d58bd53": 1794505201.4210248,
   "677ceda97fe3": 1793993262.7591088,
   "6781547bae6e": 1796841963.3386533,
-  "6795f66a5596": 1793882645.5370154,
   "679949e3695d": 1795778921.7726812,
   "679ce965edb6": 1794505217.4444933,
   "67a332b7cd19": 1796760895.667111,
@@ -4956,7 +4841,6 @@
   "68717c563b71": 1795348461.3622527,
   "687ad9f0922d": 1796180739.8977082,
   "6881f98268b7": 1795078448.6644273,
-  "688eea1296d4": 1793871463.6507676,
   "68afcb3189b7": 1794858848.465342,
   "68bd205cc8a1": 1795191995.7292907,
   "68c38b27faaf": 1794398395.5833821,
@@ -5068,7 +4952,6 @@
   "6ff35ffddec4": 1794945694.7932372,
   "6ff7151d040b": 1796841963.2390718,
   "70033c4d0b03": 1795421038.2634718,
-  "700481a47acb": 1793878913.132703,
   "70148afee245": 1794486386.432763,
   "701579dc3366": 1795191988.7439513,
   "705ee3e032fa": 1796792025.9381127,
@@ -5080,7 +4963,6 @@
   "70df5998eac8": 1796841963.3386593,
   "70edc061d971": 1794140703.0256279,
   "70f766eec829": 1797620640.388662,
-  "7124e3aa553a": 1793882648.358528,
   "7130a55e0b67": 1796841957.836215,
   "713684ee00df": 1797350689.0443234,
   "71554696fe90": 1794858841.2127814,
@@ -5167,7 +5049,6 @@
   "761de68dbfc8": 1795464616.673439,
   "762095e56689": 1796683709.6895857,
   "7633cec6ade9": 1796760900.3110662,
-  "7643e9f1b7ff": 1793882642.4965084,
   "7649a8255e79": 1794764510.030491,
   "7655dc01c6c5": 1795028622.7915645,
   "7659f5556788": 1794249047.8170803,
@@ -5228,7 +5109,6 @@
   "799983a28778": 1794140742.749633,
   "799a534823d1": 1796353777.2116206,
   "799caca28c45": 1795533893.4191048,
-  "79a087d6c8fb": 1793882670.2149513,
   "79bd605075bf": 1796683723.3996267,
   "79bff88ec37a": 1796683704.7276585,
   "79c00107b7f1": 1794218203.20497,
@@ -5257,7 +5137,6 @@
   "7afe2cfd3d9a": 1796263596.330869,
   "7b04d6d2cc9a": 1797065080.730118,
   "7b0b17f64848": 1795533880.7047486,
-  "7b0cc74cc8a4": 1793878922.691425,
   "7b17448efc5c": 1794858848.9963,
   "7b1f00ca8eb6": 1795111695.950306,
   "7b386347af9a": 1796683712.3601768,
@@ -5318,6 +5197,7 @@
   "7ea04fa80430": 1795028640.545418,
   "7ea1869e9f4e": 1794562173.739789,
   "7ea77c6b8dbd": 1796792032.22157,
+  "7eaca53168c8": 1797778395.8108444,
   "7ec129db1bde": 1794314475.8631518,
   "7f2401c945c3": 1794140742.7496104,
   "7f496fd2efb4": 1794615972.0966027,
@@ -5421,7 +5301,6 @@
   "84f890511699": 1797350674.100881,
   "852b82c35c6a": 1794681530.021909,
   "8559e9084395": 1794538518.705143,
-  "85676e93cd11": 1793887369.4071689,
   "85880823ecbe": 1795778915.7526004,
   "858e4ffc2652": 1795632495.0845993,
   "859d18ddcb1e": 1794172566.4029949,
@@ -5439,7 +5318,6 @@
   "863ac25c6e01": 1794347523.7308998,
   "863d9303a9f9": 1794238038.6627367,
   "8644a341c920": 1794945696.2633262,
-  "864887ccdf62": 1793887361.0973787,
   "86544a0941d7": 1794505198.0358188,
   "865d12741f4e": 1795722745.2623885,
   "867b426ad06d": 1794221744.0424697,
@@ -5473,7 +5351,6 @@
   "8817df706cda": 1796353775.7616317,
   "881982cd907d": 1794764509.6845012,
   "881c96e32983": 1796683710.47871,
-  "88485cce70b6": 1793875338.12118,
   "88811efb1fc9": 1794314505.6952934,
   "8886b8057887": 1797065085.8222673,
   "888a3cfc8a58": 1794331784.5292199,
@@ -5497,9 +5374,7 @@
   "8966b0d9a6da": 1796841963.3386517,
   "896b3226fec2": 1797406913.5386603,
   "89889c373a69": 1794858842.6328855,
-  "899086b742b1": 1793882660.747509,
   "89cf6d034340": 1797603407.0803883,
-  "89d5a0e9c628": 1793878930.303471,
   "89e0bd6d836b": 1797286484.4696662,
   "89f0b10f8029": 1794352650.0725064,
   "89f40bc53adc": 1796105621.402398,
@@ -5537,7 +5412,6 @@
   "8bc7c0190c0a": 1795810523.0844707,
   "8bcbc407f0ad": 1796582662.5253663,
   "8c0993a982a6": 1795533886.2647183,
-  "8c13776bbd87": 1793875351.061696,
   "8c1b14c89e94": 1794764509.9442217,
   "8c1e0f417cd5": 1796760908.7721827,
   "8c6d0dcce826": 1795111692.2696652,
@@ -5780,12 +5654,12 @@
   "99f4ba0643ee": 1797065071.2849326,
   "9a0dcf3e62e3": 1797008500.4550998,
   "9a3dab0d30d6": 1796105626.816383,
+  "9a45cdf5c859": 1797778377.9119284,
   "9a48aa0a58c1": 1793899188.4128473,
   "9a5584556ce3": 1796760908.6784792,
   "9a6137bfa52b": 1794486419.0440743,
   "9a78e7a85ff8": 1796105608.7256143,
   "9a960fa6ad39": 1797065080.6404479,
-  "9a9af4345d34": 1793878925.7574508,
   "9acf412258f3": 1796180728.890833,
   "9af58c2b60ab": 1797633892.2456179,
   "9b1203c2c111": 1795028633.6536112,
@@ -5882,6 +5756,7 @@
   "9fd8d393aed7": 1794915533.1195326,
   "9fdbd51a4f91": 1797008500.7512004,
   "9fec25b9efd9": 1795285046.0940127,
+  "9ff04a3cbd10": 1797778395.8972762,
   "9ff2209b1348": 1797620628.908572,
   "9ffec1859c0a": 1796180729.7270753,
   "a0008d17210a": 1797008493.9337137,
@@ -6020,7 +5895,6 @@
   "a7e20aaf2136": 1793986187.8428068,
   "a7e8941a1578": 1795658344.330756,
   "a7eba3a7be25": 1794159336.9966085,
-  "a7f50a92279c": 1793882633.7462986,
   "a7fdac256e18": 1796683723.2222354,
   "a81063350fae": 1794573480.8285177,
   "a821d79f2074": 1794945709.8759525,
@@ -6221,7 +6095,6 @@
   "b300574b2570": 1795261563.4692907,
   "b304a5a121ea": 1794998165.647984,
   "b30fb5c22473": 1796683710.4787097,
-  "b3163fa2ffef": 1793871493.356247,
   "b319665f98ab": 1797008496.1220276,
   "b31a4c878291": 1795135024.3519397,
   "b3276eeae1d2": 1796263603.6889904,
@@ -6305,7 +6178,6 @@
   "b832d42fdf6d": 1796180729.8158956,
   "b840dd6d0959": 1794681537.0648026,
   "b86411bc6d3b": 1796180729.8159158,
-  "b86ebf5f82a9": 1793878919.8610122,
   "b86fd90fab58": 1795191981.60213,
   "b87f1697181c": 1794262895.0029747,
   "b88f51f5119c": 1796263603.6890028,
@@ -6442,7 +6314,6 @@
   "c0c611f2e117": 1795464626.7469409,
   "c0cd6977875c": 1794601774.0515263,
   "c0dae25560cc": 1794501965.4086642,
-  "c0f719e57b8c": 1793882652.2407956,
   "c0fad18f099b": 1795564942.1351042,
   "c11e2600401a": 1794681547.8208413,
   "c11e2a037955": 1794573498.736356,
@@ -6493,8 +6364,6 @@
   "c3cc7a24cf0e": 1794140742.7496345,
   "c3e0058b8af6": 1796841962.819997,
   "c3e58461cbc2": 1794681541.464924,
-  "c40e15463af7": 1793875322.3969045,
-  "c41100a29335": 1793878896.5759706,
   "c429dbe5991a": 1794764503.3115165,
   "c43aaea04e0b": 1795971113.122498,
   "c43e0bbac20f": 1794234219.2746818,
@@ -6582,7 +6451,6 @@
   "c99d0db62de7": 1794338627.4949317,
   "c9a50420c176": 1796353769.4046738,
   "c9ac2f9f863b": 1795722742.8373125,
-  "c9acaced4ffe": 1793882636.6558118,
   "c9b223990f5c": 1795135024.3519104,
   "c9ba6771a17c": 1796952272.2571456,
   "c9beb71e8471": 1794395074.6816223,
@@ -6709,7 +6577,6 @@
   "d1f5e9f40ba0": 1794737852.929848,
   "d20604e6219e": 1796353777.3133276,
   "d20d2899902f": 1794234240.7024853,
-  "d2339cc5e776": 1793878916.9069479,
   "d253c09a4d7d": 1796353777.018733,
   "d260ddbd2067": 1796952266.6454847,
   "d26649c819ec": 1797286479.7980404,
@@ -6867,7 +6734,6 @@
   "db95bc6208f2": 1793993267.7900167,
   "dbc6fd7c5d0d": 1796263603.6889915,
   "dbcbfd7ceac3": 1795421038.049091,
-  "dc0eeee447a8": 1793878927.3412986,
   "dc2e5c806e42": 1795810515.8651733,
   "dc363795f5cf": 1794858832.862592,
   "dc573f567d90": 1794613578.0551636,
@@ -6913,7 +6779,6 @@
   "df1451f82bdb": 1797445628.6101441,
   "df15e9d91b60": 1794398401.3704655,
   "df37c8375ba5": 1794734789.1610165,
-  "df40553104ec": 1793878893.3278913,
   "df479ef360d2": 1796420521.2934136,
   "df53eccb318f": 1796263603.688966,
   "df77d721cada": 1794945701.3770294,
@@ -6980,7 +6845,6 @@
   "e2ccddd435e5": 1794512230.8080573,
   "e2dff4eb2cf3": 1796683704.8439567,
   "e2e3f4bed61f": 1797603407.2435284,
-  "e2e615d409d3": 1793878904.8275948,
   "e2e977f34d81": 1794417844.1590903,
   "e2f101673252": 1793973279.5149038,
   "e30f90d377b2": 1795632493.6943462,
@@ -7212,6 +7076,7 @@
   "efb234881bf5": 1794237987.6681347,
   "efec512e64ee": 1796841960.2052083,
   "f0011bedbcd4": 1795464588.2747831,
+  "f0074b1c06b7": 1797778377.4266388,
   "f00c55149caa": 1796841956.531979,
   "f01dd0679758": 1797633892.55802,
   "f02addd20739": 1795464625.2474632,
@@ -7228,7 +7093,6 @@
   "f0da6c7056b3": 1796952271.4813256,
   "f0f750fbac1e": 1796105620.6497638,
   "f123c26bd00c": 1794478260.1691954,
-  "f128a1a60eec": 1793871465.8965466,
   "f12dbd4a9376": 1796353775.651275,
   "f13fb2380504": 1794915534.7138214,
   "f151d2611878": 1795632495.0845938,
@@ -7240,7 +7104,6 @@
   "f1b162613f9f": 1794140731.4821742,
   "f1b5e711bb33": 1795533886.7146568,
   "f1fa3a14cfde": 1794384182.1448472,
-  "f20a34fe89aa": 1793878899.468921,
   "f23590da5067": 1795192001.654745,
   "f236251ae3ea": 1793993233.7208812,
   "f23c40a0c872": 1795028624.190232,
@@ -7360,6 +7223,7 @@
   "f878e6b671d0": 1794221721.2275932,
   "f89a3e8554c0": 1796263603.6889822,
   "f8bc1cdbccca": 1794734789.4676929,
+  "f8c55fe69b07": 1797778396.002544,
   "f8cde2013bbe": 1794410404.2430718,
   "f8d6416116ec": 1794482548.7804627,
   "f8dbed87f4b0": 1797603407.5884118,
