@@ -3,12 +3,12 @@
   "Aquarium Drunkard": {
    "count": 15,
    "err": "",
-   "ok": 1798228994
+   "ok": 1798243020
   },
   "Bandcamp Daily": {
    "count": 36,
    "err": "ValueError: не разобрать ленту: <unknown>:15:4: not well-formed (invalid token)",
-   "err_ts": 1798229000,
+   "err_ts": 1798243025,
    "ok": 1795111704
   },
   "Beats Per Minute": {
@@ -18,26 +18,26 @@
   "BrooklynVegan": {
    "count": 15,
    "err": "",
-   "ok": 1798229000
+   "ok": 1798243025
   },
   "Clash": {
    "count": 10,
    "err": "",
-   "ok": 1798228990
+   "ok": 1798243016
   },
   "DIY": {
    "count": 50,
    "err": "",
-   "ok": 1798228992
+   "ok": 1798243018
   },
   "Dork": {
    "count": 200,
    "err": "",
-   "ok": 1798228993
+   "ok": 1798243019
   },
   "EARMILK": {
    "err": "HTTPError: 403 Client Error: Forbidden for url: https://earmilk.com/feed/",
-   "err_ts": 1798228995
+   "err_ts": 1798243020
   },
   "Fashionably Early": {
    "err": "ValueError: не разобрать ленту: <unknown>:12:65: not well-formed (invalid token)",
@@ -46,7 +46,7 @@
   "Gorilla vs. Bear": {
    "count": 35,
    "err": "",
-   "ok": 1798228995
+   "ok": 1798243020
   },
   "LeMellotron": {
    "err": "HTTPError: 404 Client Error: Not Found for url: https://www.lemellotron.com/feed",
@@ -55,83 +55,83 @@
   "NME": {
    "count": 10,
    "err": "",
-   "ok": 1798228990
+   "ok": 1798243015
   },
   "NME Reviews": {
    "count": 10,
    "err": "",
-   "ok": 1798228990
+   "ok": 1798243015
   },
   "Nbhap": {
    "count": 8,
    "err": "",
-   "ok": 1798228996
+   "ok": 1798243022
   },
   "Pitchfork Best Albums": {
    "count": 30,
    "err": "",
-   "ok": 1798228999
+   "ok": 1798243025
   },
   "Pitchfork Best Tracks": {
    "count": 30,
    "err": "",
-   "ok": 1798228999
+   "ok": 1798243025
   },
   "Pitchfork News": {
    "count": 30,
    "err": "",
-   "ok": 1798228999
+   "ok": 1798243025
   },
   "Stereogum": {
    "count": 40,
    "err": "",
-   "ok": 1798228990
+   "ok": 1798243014
   },
   "The Quietus": {
    "count": 32,
    "err": "",
-   "ok": 1798228993
+   "ok": 1798243019
   },
   "Under the Radar": {
    "count": 40,
    "err": "",
-   "ok": 1798228994
+   "ok": 1798243020
   },
   "musicOMH": {
    "count": 20,
    "err": "",
-   "ok": 1798228992
+   "ok": 1798243018
   },
   "out out - music done": {
    "count": 10,
    "err": "",
-   "ok": 1798228999
+   "ok": 1798243025
   },
   "Альбомы по пятницам (TG)": {
    "count": 20,
    "err": "",
-   "ok": 1798229001
+   "ok": 1798243027
   },
   "Афиша Daily": {
    "count": 5,
    "err": "HTTPError: 404 Client Error: Not Found for url: https://daily.afisha.ru/rss/",
-   "err_ts": 1798229001,
+   "err_ts": 1798243026,
    "ok": 1796105623
   },
   "Родной звук (TG)": {
    "count": 14,
    "err": "",
-   "ok": 1798229003
+   "ok": 1798243029
   },
   "Сломанные пляски (TG)": {
    "count": 15,
    "err": "",
-   "ok": 1798229002
+   "ok": 1798243028
   },
   "см. слушал (TG)": {
    "count": 11,
    "err": "",
-   "ok": 1798229004
+   "ok": 1798243029
   }
  },
  "heartbeat": "2026-12-25",
@@ -383,31 +383,6 @@
    "title": "Armand Hammer Surprise-Release New Album, Snakes & Ladders",
    "ts": 1794407126.0048103,
    "why": "хип-хоп, не в жанрах 3L"
-  },
-  "211040608ba5": {
-   "also": [
-    {
-     "link": "http://www.undertheradarmag.com/news/dirty_projectors_share_new_song_jumbotron",
-     "source": "Under the Radar"
-    }
-   ],
-   "artist": "Dirty Projectors",
-   "fit": 4,
-   "id": "211040608ba5",
-   "kind": "single",
-   "link": "https://thequietus.com/news/dirty-projectors-share-new-song-jumbotron/",
-   "listen": {},
-   "major": false,
-   "msg_id": 371,
-   "release": "Jumbotron",
-   "russian": false,
-   "source": "The Quietus",
-   "status": "new",
-   "summary_en": "Its release marks their signing to Indiana label Joyful Noise, and the founding of their own imprint, Well-Tempered Zealot Dirty Projectors have released a new song, called 'Jumbotron'. It comes amid a flurry of activity from the project, which is led by David Longstreth. They've newly signed to Indiana label Joyful Noise, and launched their own imprint, Well-Tempered Zealot. Speaking about 'Jumbotron', Longstreth said: \"I was thinking about the big screen and the small screen. The big tent and the kind of tent you can make in the living room with a couple couch cushions and a blanket or two. Life and entertainment; attention and volume; focus and detail; quality and value. Listen to the song!\" Longstreth is set to take Dirty Projectors out... The post Dirty Projectors Share New Song, ‘Jumbotron’ appeared first on The Quietus .",
-   "summary_ru": "Dirty Projectors выпустили новый трек «Jumbotron». Релиз совпал с подписанием контракта с инди-лейблом Joyful Noise из Индианы и запуском собственного лейбла Well-Tempered Zealot.",
-   "title": "Dirty Projectors Share New Song, ‘Jumbotron’",
-   "ts": 1794350315.5681334,
-   "why": "новый сингл инди-группы, близкий к арт-попу"
   },
   "2143dd239ad9": {
    "also": [],
@@ -779,26 +754,6 @@
    "ts": 1794587671.6118746,
    "why": "психоделический инструментальный саунд, соседний жанр"
   },
-  "5a60a53b8ea4": {
-   "also": [],
-   "artist": "King Gizzard & the Lizard Wizard",
-   "fit": 3,
-   "id": "5a60a53b8ea4",
-   "kind": "album",
-   "link": "https://pitchfork.com/story/king-gizzard-and-the-lizard-wizard-announce-new-album-entropy-two-north-american-tours/",
-   "listen": {},
-   "major": false,
-   "msg_id": 372,
-   "release": "Entropy",
-   "russian": false,
-   "source": "Pitchfork News",
-   "status": "new",
-   "summary_en": "It’s a companion LP to their last album, Alien Metal",
-   "summary_ru": "King Gizzard & the Lizard Wizard анонсировали новый альбом Entropy, парную пластинку к Alien Metal. Также объявлены два североамериканских тура.",
-   "title": "King Gizzard & the Lizard Wizard Announce New Album Entropy, Two North American Tours",
-   "ts": 1794352679.5954726,
-   "why": "соседний психоделический рок, анонс альбома, но не поп"
-  },
   "5b2f072be0b5": {
    "also": [],
    "artist": "Parent Teacher",
@@ -1098,26 +1053,6 @@
    "title": "Brògeal – “The Last Noel” (Feat. Rianne Downey)",
    "ts": 1794598221.2739813,
    "why": "новый сингл малоизвестного артиста, звучание не ясно"
-  },
-  "96769dd789dd": {
-   "also": [],
-   "artist": "Atmosphere",
-   "fit": 2,
-   "id": "96769dd789dd",
-   "kind": "album",
-   "link": "https://stereogum.com/2517300/atmosphere-announce-new-album-good-bye-make-party-hear-nostalgia/music/",
-   "listen": {},
-   "major": false,
-   "msg_id": 370,
-   "release": "Good Bye Make Party",
-   "russian": false,
-   "source": "Stereogum",
-   "status": "new",
-   "summary_en": "The post Atmosphere Announce New Album <em>Good Bye Make Party</em>: Hear “Nostalgia” appeared first on Stereogum .",
-   "summary_ru": "Atmosphere анонсировали новый альбом Good Bye Make Party и выпустили трек Nostalgia. - Подробностей о дате выхода и лейбле в записи нет.",
-   "title": "Atmosphere Announce New Album Good Bye Make Party: Hear “Nostalgia”",
-   "ts": 1794341869.9519582,
-   "why": "хип-хоп дуэт, не любимый артист"
   },
   "967ee2e3c416": {
    "also": [],
@@ -2066,7 +2001,6 @@
   "1c1450cdeef2": 1795722744.1934762,
   "1c193cc11930": 1795111709.209041,
   "1c2f0689cefd": 1794858841.212782,
-  "1c32a969627c": 1794352665.062086,
   "1c3bfad6661f": 1796440209.0978534,
   "1c3ec7045e03": 1797949809.105302,
   "1c44b68a397d": 1796420514.1677337,
@@ -2146,7 +2080,6 @@
   "20e99168e2e0": 1794407124.9690628,
   "20f3dff25449": 1796683722.3750994,
   "210605fe8259": 1797875176.618503,
-  "211040608ba5": 1794350313.148899,
   "211c631a3e68": 1796353775.8538985,
   "2122e26483ee": 1794578083.1637852,
   "212998a554c3": 1797008493.8422003,
@@ -2284,7 +2217,6 @@
   "295d9da31d46": 1796683705.02639,
   "29892859011f": 1795028623.4475698,
   "29994dcfa903": 1797008501.073009,
-  "29a6ab4adca6": 1794352668.1832123,
   "29b1d4f1141e": 1794945693.8135743,
   "29b298feae27": 1795111696.6829803,
   "2a10cea6e267": 1797778377.9955845,
@@ -2293,7 +2225,6 @@
   "2a35620f81e6": 1795464589.1426604,
   "2a35df36dbb6": 1796472122.6777406,
   "2a396f9a5139": 1796952267.5162773,
-  "2a45a802990a": 1794347512.2055879,
   "2a4c12c5588a": 1795078436.7032979,
   "2a65927bfeec": 1796420509.9311574,
   "2a67623a56fa": 1794362272.88424,
@@ -2337,7 +2268,6 @@
   "2cbe1c84db30": 1794486406.3162467,
   "2cdb81ba59e4": 1795421038.0138059,
   "2cdc177067e7": 1795810514.39263,
-  "2ce1040cd013": 1794352653.122022,
   "2ce41443a965": 1796716593.7112935,
   "2cffc86c2011": 1795689881.0042617,
   "2d0b8ad8aaad": 1794505235.4043665,
@@ -2439,7 +2369,6 @@
   "332a0293d3f3": 1794858841.2127676,
   "335862c82166": 1795191984.8549228,
   "3386397b6bf7": 1798143067.5713575,
-  "339a301ddabd": 1794350303.4104295,
   "339caad5b91d": 1796392011.7641618,
   "33a126842d35": 1794858841.2127652,
   "33ed77e2889a": 1795632501.6147683,
@@ -2454,7 +2383,6 @@
   "344e0a4e69d4": 1794417836.3342583,
   "344f1eab927c": 1794945701.9800627,
   "346d58526cb3": 1795564954.8238065,
-  "347c477aeeb5": 1794352658.8634157,
   "34832250a055": 1797286465.1515293,
   "348e1a951997": 1797065070.8030007,
   "34a05945210b": 1796180729.815895,
@@ -2802,7 +2730,6 @@
   "4b763a2deecb": 1798035850.7993364,
   "4b7e465c4e51": 1797286464.029639,
   "4ba191f475ae": 1795421039.3364403,
-  "4bb2951349fd": 1794341884.2599678,
   "4bbbfe42e6b7": 1795533893.3275888,
   "4bbfa28d5e8e": 1794587642.4959822,
   "4bd0144eff7e": 1794858841.2127807,
@@ -2897,7 +2824,6 @@
   "4ff047121b6d": 1794858833.9366138,
   "5004fcfe7a03": 1796263603.688988,
   "50145aa6a743": 1796392011.7641597,
-  "5018f9640a0d": 1794344897.3191261,
   "501b9d53ace6": 1794505184.0999646,
   "5037d3d624c5": 1798122245.349455,
   "504ed7f42c0b": 1797897048.4405923,
@@ -3071,7 +2997,6 @@
   "5a17adeabedf": 1797663853.9976847,
   "5a2c845ee9b1": 1797350681.3282967,
   "5a5121316066": 1794410398.497347,
-  "5a60a53b8ea4": 1794352677.0778909,
   "5a704ccbddbb": 1794531555.1500895,
   "5aa09c6d6c71": 1794681544.808013,
   "5ae0d1ae33ff": 1796353785.6840708,
@@ -3214,7 +3139,6 @@
   "630baf1809f1": 1797350688.6606734,
   "630d49288588": 1796180740.0348015,
   "631d5235d34d": 1796392011.7641628,
-  "63430a788ef4": 1794352662.2480752,
   "63521155272c": 1794998166.6619964,
   "6352b8401257": 1795214801.3598607,
   "637b9bee69d0": 1798229003.4330523,
@@ -3446,7 +3370,6 @@
   "7542cbedc7ac": 1794858833.402605,
   "7548f3065fa5": 1795214811.520776,
   "75668eedbaf6": 1795971103.6655674,
-  "75862f90e68b": 1794347529.0172057,
   "759642b8b16e": 1794573531.9054368,
   "759c5c58ad79": 1794407081.5899444,
   "75adc4fb6578": 1797170112.3811238,
@@ -3457,7 +3380,6 @@
   "75e263cff6cd": 1796105621.766128,
   "75e29de07cce": 1798035839.5721314,
   "75ec0adfdd04": 1796263603.6889818,
-  "75f50041575e": 1794341864.6491199,
   "7617f82af15b": 1794417901.232606,
   "761de68dbfc8": 1795464616.673439,
   "762095e56689": 1796683709.6895857,
@@ -3510,7 +3432,6 @@
   "79c335edc433": 1797793884.3916848,
   "79c3ebbe9268": 1794945703.2997293,
   "79e966b950b5": 1796105627.4633584,
-  "79fc4dbd9c98": 1794347526.006774,
   "7a0f7170df2c": 1797008514.2797315,
   "7a1de5feef93": 1796760896.2230723,
   "7a32874a70f7": 1797949799.7392874,
@@ -3540,7 +3461,6 @@
   "7b4880f25c15": 1795135024.3519206,
   "7b50ea7acf7b": 1798094210.6692436,
   "7b54c01919d4": 1795111696.682993,
-  "7b61157cccc1": 1794344900.7726257,
   "7b7b05dd7ed4": 1794858832.9647949,
   "7b8b47286c43": 1795595129.805866,
   "7b94cb9951f4": 1794681575.7734056,
@@ -3691,7 +3611,6 @@
   "8605e24fa5be": 1795191981.265735,
   "86149dbe3962": 1795191980.4110093,
   "861d6a20177a": 1795191988.7439559,
-  "863ac25c6e01": 1794347523.7308998,
   "8644a341c920": 1794945696.2633262,
   "86544a0941d7": 1794505198.0358188,
   "865d12741f4e": 1795722745.2623885,
@@ -3746,7 +3665,6 @@
   "89889c373a69": 1794858842.6328855,
   "89cf6d034340": 1797603407.0803883,
   "89e0bd6d836b": 1797286484.4696662,
-  "89f0b10f8029": 1794352650.0725064,
   "89f40bc53adc": 1796105621.402398,
   "8a067f2309ec": 1796952270.117525,
   "8a0cab155b45": 1795135024.3519099,
@@ -3912,7 +3830,6 @@
   "94ccbaa4fc97": 1794531575.159486,
   "94cee09b566d": 1795111695.3534622,
   "950753ea0fa7": 1795191987.2040637,
-  "950f4ebeb41a": 1794352656.1326177,
   "9519271f8120": 1797702195.4956875,
   "9539cfabb790": 1795464625.0218356,
   "957790bc4ba5": 1796180724.9685748,
@@ -3928,7 +3845,6 @@
   "964a8f36682d": 1796053622.2514868,
   "965b8f2fff90": 1794407078.631011,
   "966db92b8791": 1794573517.6313407,
-  "96769dd789dd": 1794341867.631585,
   "967ea4b6485c": 1795232047.3805537,
   "967ee2e3c416": 1794417864.6944706,
   "96821ba1cfc6": 1796263603.689,
@@ -4072,7 +3988,6 @@
   "9f48dcecf4c4": 1796889414.4443343,
   "9f56420d5dcf": 1797445644.7088363,
   "9f66093e0205": 1796263603.6890023,
-  "9f6afd4697de": 1794344903.8236172,
   "9f72b3fa78fd": 1794858841.2127826,
   "9f76cb927b64": 1795632504.4693356,
   "9f7bf0bb8493": 1797065085.7295704,
@@ -4757,7 +4672,6 @@
   "ce9d52205b9a": 1795232048.4083538,
   "ce9e15350472": 1797603396.4662812,
   "cead8a6da5dd": 1796353778.1847632,
-  "ceaf5fd4dacc": 1794350300.3681998,
   "cec2879c9f76": 1795191980.9333363,
   "cedc4e05c93f": 1794858834.768504,
   "cee5b5c91a56": 1796841963.338651,
@@ -5050,7 +4964,6 @@
   "e3427fa4df0f": 1795810525.3323317,
   "e35567941ebd": 1794883923.7529066,
   "e382cfdefdde": 1797603407.8425953,
-  "e3930a410844": 1794347509.4528308,
   "e39af8ff9773": 1794945710.0895305,
   "e3b3bb537ec4": 1796760902.9476926,
   "e3c247a6890f": 1797920439.9780736,
