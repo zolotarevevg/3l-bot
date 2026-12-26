@@ -3,12 +3,12 @@
   "Aquarium Drunkard": {
    "count": 15,
    "err": "",
-   "ok": 1798306619
+   "ok": 1798319095
   },
   "Bandcamp Daily": {
    "count": 36,
    "err": "ValueError: не разобрать ленту: <unknown>:15:4: not well-formed (invalid token)",
-   "err_ts": 1798306624,
+   "err_ts": 1798319101,
    "ok": 1795111704
   },
   "Beats Per Minute": {
@@ -18,26 +18,26 @@
   "BrooklynVegan": {
    "count": 15,
    "err": "",
-   "ok": 1798306624
+   "ok": 1798319101
   },
   "Clash": {
    "count": 10,
    "err": "",
-   "ok": 1798306615
+   "ok": 1798319091
   },
   "DIY": {
    "count": 50,
    "err": "",
-   "ok": 1798306616
+   "ok": 1798319093
   },
   "Dork": {
    "count": 200,
    "err": "",
-   "ok": 1798306617
+   "ok": 1798319094
   },
   "EARMILK": {
    "err": "HTTPError: 403 Client Error: Forbidden for url: https://earmilk.com/feed/",
-   "err_ts": 1798306619
+   "err_ts": 1798319096
   },
   "Fashionably Early": {
    "err": "ValueError: не разобрать ленту: <unknown>:12:65: not well-formed (invalid token)",
@@ -46,7 +46,7 @@
   "Gorilla vs. Bear": {
    "count": 35,
    "err": "",
-   "ok": 1798306619
+   "ok": 1798319096
   },
   "LeMellotron": {
    "err": "HTTPError: 404 Client Error: Not Found for url: https://www.lemellotron.com/feed",
@@ -55,83 +55,83 @@
   "NME": {
    "count": 10,
    "err": "",
-   "ok": 1798306615
+   "ok": 1798319091
   },
   "NME Reviews": {
    "count": 10,
    "err": "",
-   "ok": 1798306615
+   "ok": 1798319091
   },
   "Nbhap": {
    "count": 8,
    "err": "",
-   "ok": 1798306620
+   "ok": 1798319098
   },
   "Pitchfork Best Albums": {
    "count": 30,
    "err": "",
-   "ok": 1798306623
+   "ok": 1798319101
   },
   "Pitchfork Best Tracks": {
    "count": 30,
    "err": "",
-   "ok": 1798306623
+   "ok": 1798319101
   },
   "Pitchfork News": {
    "count": 30,
    "err": "",
-   "ok": 1798306623
+   "ok": 1798319101
   },
   "Stereogum": {
    "count": 40,
    "err": "",
-   "ok": 1798306615
+   "ok": 1798319090
   },
   "The Quietus": {
    "count": 32,
    "err": "",
-   "ok": 1798306617
+   "ok": 1798319094
   },
   "Under the Radar": {
    "count": 40,
    "err": "",
-   "ok": 1798306618
+   "ok": 1798319095
   },
   "musicOMH": {
    "count": 20,
    "err": "",
-   "ok": 1798306617
+   "ok": 1798319093
   },
   "out out - music done": {
    "count": 10,
    "err": "",
-   "ok": 1798306623
+   "ok": 1798319101
   },
   "Альбомы по пятницам (TG)": {
    "count": 20,
    "err": "",
-   "ok": 1798306625
+   "ok": 1798319103
   },
   "Афиша Daily": {
    "count": 5,
    "err": "HTTPError: 404 Client Error: Not Found for url: https://daily.afisha.ru/rss/",
-   "err_ts": 1798306625,
+   "err_ts": 1798319102,
    "ok": 1796105623
   },
   "Родной звук (TG)": {
    "count": 16,
    "err": "",
-   "ok": 1798306626
+   "ok": 1798319105
   },
   "Сломанные пляски (TG)": {
    "count": 15,
    "err": "",
-   "ok": 1798306626
+   "ok": 1798319104
   },
   "см. слушал (TG)": {
    "count": 11,
    "err": "",
-   "ok": 1798306627
+   "ok": 1798319106
   }
  },
  "heartbeat": "2026-12-26",
@@ -439,46 +439,6 @@
    "ts": 1794486408.8835258,
    "why": "хип-хоп, вне жанров 3L"
   },
-  "2e9fdaf2e9e2": {
-   "also": [],
-   "artist": "Racing Mount Pleasant",
-   "fit": 3,
-   "id": "2e9fdaf2e9e2",
-   "kind": "single",
-   "link": "https://stereogum.com/2517628/racing-mount-pleasant-great-destroyer/music/",
-   "listen": {},
-   "major": false,
-   "msg_id": 391,
-   "release": "Great Destroyer",
-   "russian": false,
-   "source": "Stereogum",
-   "status": "new",
-   "summary_en": "The post Racing Mount Pleasant – “Great Destroyer” appeared first on Stereogum .",
-   "summary_ru": "Racing Mount Pleasant выпустили новый трек «Great Destroyer», о котором написал Stereogum в рубрике New Music. В записи нет других подробностей о релизе.",
-   "title": "Racing Mount Pleasant – “Great Destroyer”",
-   "ts": 1794421233.9724226,
-   "why": "новый трек, жанр не ясен из записи"
-  },
-  "42d282504231": {
-   "also": [],
-   "artist": "Gang of Youths",
-   "fit": 4,
-   "id": "42d282504231",
-   "kind": "single",
-   "link": "https://readdork.com/news/gang-youths-bennys-video-dated-album-companero",
-   "listen": {},
-   "major": true,
-   "msg_id": 392,
-   "release": "Benny's Video",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "'Benny's Video' takes its name from a 1992 Michael Haneke film. It's the second single from 'Compañero', due 12th March, and the band have a North American tour lined up for the spring.",
-   "summary_ru": "Gang of Youths выпустили сингл «Benny's Video» и назвали дату нового альбома «Compañero» - 12 марта. Это второй сингл с пластинки; у группы также запланирован североамериканский тур весной.",
-   "title": "Gang of Youths have shared 'Benny's Video' and dated new album 'Compañero' for March",
-   "ts": 1794425555.5911696,
-   "why": "новый сингл и анонс альбома, инди-рок"
-  },
   "44e2a029b2c2": {
    "also": [],
    "artist": "Veeze",
@@ -563,26 +523,6 @@
    "title": "Beastie Boys will mark 40 years of 'Licensed to Ill' with a remastered 2-LP and a silent side four",
    "ts": 1794505193.1186106,
    "why": "хип-хоп, не любимый артист, переиздание"
-  },
-  "51642060cd6e": {
-   "also": [],
-   "artist": "Runnner",
-   "fit": 4,
-   "id": "51642060cd6e",
-   "kind": "single",
-   "link": "https://stereogum.com/2517624/runnner-announces-new-album-love-songs-from-the-hottest-summer-on-record-hear-want-to-want-to/music/",
-   "listen": {},
-   "major": false,
-   "msg_id": 390,
-   "release": "Want To Want To",
-   "russian": false,
-   "source": "Stereogum",
-   "status": "new",
-   "summary_en": "The post Runnner Announces New Album <em>Love Songs From The Hottest Summer On Record</em>: Hear “Want To Want To” appeared first on Stereogum .",
-   "summary_ru": "Runnner анонсировал новый альбом Love Songs From The Hottest Summer On Record и выпустил трек «Want To Want To». Подробностей о лейбле и дате релиза в записи нет.",
-   "title": "Runnner Announces New Album Love Songs From The Hottest Summer On Record: Hear “Want To Want To”",
-   "ts": 1794421231.0779827,
-   "why": "Новый сингл и анонс альбома, инди-звучание"
   },
   "54b7468b37c5": {
    "also": [],
@@ -1295,7 +1235,6 @@
   "05f5802922b8": 1797532996.0870402,
   "05f6683812ca": 1796582662.8137953,
   "05fcaf89257f": 1795632495.084591,
-  "06097450414d": 1794425550.960374,
   "060d42489b7b": 1796263603.688975,
   "06149d6734e5": 1796760900.2209175,
   "06218c5db67b": 1794531566.3983364,
@@ -1717,7 +1656,6 @@
   "21bc326bc716": 1797286484.3518982,
   "21d303ade25f": 1798035843.6304164,
   "21e15e09e958": 1796420514.3395634,
-  "21e34c574497": 1794425547.9497836,
   "21eb096648b4": 1797445628.4351032,
   "21f42141f50b": 1794486422.6419291,
   "2205c0f01c6b": 1794584225.143002,
@@ -1817,6 +1755,7 @@
   "28006c44dc55": 1795135024.3519094,
   "2817541c3673": 1797620652.2344217,
   "281d12c9c6ea": 1794584215.9987159,
+  "281fccb35ed8": 1798319090.629547,
   "284bea204c7d": 1794858834.6482322,
   "2859f77ad539": 1795135022.6747677,
   "28627767f931": 1796420521.383296,
@@ -1904,7 +1843,6 @@
   "2e85091b64eb": 1796180724.7882495,
   "2e87c261e6c6": 1796634311.9289923,
   "2e9e8d9cb438": 1794518737.6075318,
-  "2e9fdaf2e9e2": 1794421231.5094976,
   "2eac6fc0f112": 1796105621.4675012,
   "2ec172ec68b7": 1796353778.184765,
   "2ed0a0ca7259": 1797065065.604693,
@@ -2196,7 +2134,6 @@
   "41ebf1dfa3f2": 1795810526.9714909,
   "41facee169a5": 1795495742.9435356,
   "42053a8a1e2b": 1796105609.2621138,
-  "421648e15b84": 1794425531.5223856,
   "4250b63ed3ad": 1796760900.6952448,
   "4257bbf0bb07": 1796053622.4541626,
   "426648a9c742": 1796053623.9468129,
@@ -2208,7 +2145,6 @@
   "42a646c9fb99": 1794549380.3760636,
   "42a837372cac": 1796420514.3395731,
   "42c33bbedd92": 1797920447.304392,
-  "42d282504231": 1794425554.3115482,
   "42d2fce82935": 1797445627.575471,
   "43113690218a": 1797897040.818238,
   "431c95f9c1cd": 1796105620.0065556,
@@ -2386,7 +2322,6 @@
   "4f246df45642": 1795232047.8460534,
   "4f2618b195bf": 1795214804.074365,
   "4f30d096ad8a": 1796420508.1357903,
-  "4f331804e1e1": 1794421234.428548,
   "4f34de0478e6": 1795135024.351899,
   "4f392d8c9a84": 1794945713.510759,
   "4f3aef9a4052": 1794945710.3943024,
@@ -2424,7 +2359,6 @@
   "51423af6e786": 1794578113.014033,
   "51505517384d": 1794505190.420887,
   "515351b24ba8": 1795658333.5136392,
-  "51642060cd6e": 1794421229.85696,
   "517b9e1f2045": 1795348461.5421636,
   "5182a3b70d21": 1797445628.276402,
   "5197b5e0b241": 1795533886.888752,
@@ -2844,7 +2778,6 @@
   "6e8af17c0baf": 1796105625.9448879,
   "6e92abc6d406": 1794681575.7734141,
   "6eb8a6f08dcb": 1794945701.8364801,
-  "6ed1d771491d": 1794425528.1982281,
   "6ef7fe8c474d": 1796353778.1847637,
   "6f07b1b3d6ea": 1794998155.780965,
   "6f0beac7d778": 1798035843.1591825,
@@ -3178,7 +3111,6 @@
   "872653995e17": 1796841963.3386471,
   "87265fcf5e1b": 1795464628.7850096,
   "872fc207d9ec": 1795111692.1415486,
-  "874f7117faf4": 1794425556.1272223,
   "876a4475bc96": 1797065073.0133824,
   "877eefe8a76d": 1797350702.8951294,
   "878fd6f03448": 1796263605.2877104,
@@ -3336,7 +3268,6 @@
   "927a7186c380": 1795028629.8071625,
   "92808d6a41b1": 1794883916.4470098,
   "9288d52b0ad5": 1794681565.7470582,
-  "928cc3008422": 1794421257.6816072,
   "929c40f0ad59": 1795111706.557416,
   "92a59aa7068e": 1795191988.7439554,
   "92b72e76c4ab": 1794858841.2127845,
@@ -3398,7 +3329,6 @@
   "96c830f3a41c": 1794573474.861997,
   "96d3c19e0532": 1795191990.0762472,
   "96d65a742e99": 1797008496.2057145,
-  "96ea4884c907": 1794421246.4615135,
   "96f7e67d918a": 1797350681.3282924,
   "970132891b19": 1798208899.4598489,
   "9709e33589b1": 1797350689.6511195,
@@ -4270,7 +4200,6 @@
   "d5528b2b1d5f": 1794945703.2305574,
   "d554f0ee4960": 1796760898.4365153,
   "d564ddef9225": 1796263603.6889982,
-  "d567de99570a": 1794425534.681136,
   "d5690b66c253": 1794915532.9969509,
   "d574441237e3": 1796105619.1078568,
   "d5795f3030c7": 1796760894.4951892,
@@ -4410,7 +4339,6 @@
   "e01ee93c1e3f": 1794681575.7734106,
   "e023efd8ecfb": 1796420509.4635003,
   "e0253316ded8": 1797008494.1843798,
-  "e025aff8ede3": 1794425537.3834095,
   "e028aa40a060": 1795464617.9821289,
   "e03f9607bb35": 1796952273.1766903,
   "e04012e13730": 1797065066.1095848,
@@ -4436,7 +4364,6 @@
   "e186c55d0abc": 1794438710.5282161,
   "e191a93854d9": 1796760899.1818604,
   "e19a2bb43900": 1798122245.1829584,
-  "e1b019a59ad7": 1794421254.6916382,
   "e1b814826f0e": 1795028642.7164571,
   "e1bf66f5b1a8": 1796841963.3386488,
   "e1cc3278bd11": 1795891923.1475623,
