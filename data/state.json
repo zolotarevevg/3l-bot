@@ -3,12 +3,12 @@
   "Aquarium Drunkard": {
    "count": 15,
    "err": "",
-   "ok": 1798263500
+   "ok": 1798286262
   },
   "Bandcamp Daily": {
    "count": 36,
    "err": "ValueError: не разобрать ленту: <unknown>:15:4: not well-formed (invalid token)",
-   "err_ts": 1798263506,
+   "err_ts": 1798286268,
    "ok": 1795111704
   },
   "Beats Per Minute": {
@@ -18,26 +18,26 @@
   "BrooklynVegan": {
    "count": 15,
    "err": "",
-   "ok": 1798263506
+   "ok": 1798286269
   },
   "Clash": {
    "count": 10,
    "err": "",
-   "ok": 1798263497
+   "ok": 1798286258
   },
   "DIY": {
    "count": 50,
    "err": "",
-   "ok": 1798263498
+   "ok": 1798286261
   },
   "Dork": {
    "count": 200,
    "err": "",
-   "ok": 1798263499
+   "ok": 1798286262
   },
   "EARMILK": {
    "err": "HTTPError: 403 Client Error: Forbidden for url: https://earmilk.com/feed/",
-   "err_ts": 1798263501
+   "err_ts": 1798286263
   },
   "Fashionably Early": {
    "err": "ValueError: не разобрать ленту: <unknown>:12:65: not well-formed (invalid token)",
@@ -46,7 +46,7 @@
   "Gorilla vs. Bear": {
    "count": 35,
    "err": "",
-   "ok": 1798263501
+   "ok": 1798286263
   },
   "LeMellotron": {
    "err": "HTTPError: 404 Client Error: Not Found for url: https://www.lemellotron.com/feed",
@@ -55,83 +55,85 @@
   "NME": {
    "count": 10,
    "err": "",
-   "ok": 1798263497
+   "ok": 1798286258
   },
   "NME Reviews": {
    "count": 10,
    "err": "",
-   "ok": 1798263497
+   "ok": 1798286258
   },
   "Nbhap": {
    "count": 8,
    "err": "",
-   "ok": 1798263502
+   "ok": 1798286265
   },
   "Pitchfork Best Albums": {
    "count": 30,
    "err": "",
-   "ok": 1798263506
+   "ok": 1798286268
   },
   "Pitchfork Best Tracks": {
    "count": 30,
    "err": "",
-   "ok": 1798263506
+   "ok": 1798286268
   },
   "Pitchfork News": {
    "count": 30,
    "err": "",
-   "ok": 1798263506
+   "ok": 1798286268
   },
   "Stereogum": {
    "count": 40,
    "err": "",
-   "ok": 1798263496
+   "ok": 1798286258
   },
   "The Quietus": {
    "count": 32,
    "err": "",
-   "ok": 1798263499
+   "ok": 1798286261
   },
   "Under the Radar": {
    "count": 40,
-   "err": "",
+   "err": "HTTPError: 415 Client Error: Unsupported Media Type for url: https://www.undertheradarmag.com/site/rss",
+   "err_ts": 1798286262,
    "ok": 1798263500
   },
   "musicOMH": {
    "count": 20,
-   "err": "",
+   "err": "ValueError: не разобрать ленту: <unknown>:2:116: not well-formed (invalid token)",
+   "err_ts": 1798286261,
    "ok": 1798263498
   },
   "out out - music done": {
    "count": 10,
    "err": "",
-   "ok": 1798263506
+   "ok": 1798286268
   },
   "Альбомы по пятницам (TG)": {
    "count": 20,
    "err": "",
-   "ok": 1798263508
+   "ok": 1798286271
   },
   "Афиша Daily": {
    "count": 5,
    "err": "HTTPError: 404 Client Error: Not Found for url: https://daily.afisha.ru/rss/",
-   "err_ts": 1798263507,
+   "err_ts": 1798286270,
    "ok": 1796105623
   },
   "Родной звук (TG)": {
-   "count": 14,
+   "count": 16,
    "err": "",
-   "ok": 1798263509
+   "ok": 1798286273
   },
   "Сломанные пляски (TG)": {
    "count": 15,
    "err": "",
-   "ok": 1798263508
+   "ok": 1798286272
   },
   "см. слушал (TG)": {
    "count": 11,
    "err": "",
-   "ok": 1798263510
+   "ok": 1798286274
   }
  },
  "heartbeat": "2026-12-26",
@@ -773,26 +775,6 @@
    "title": "London newcomer Unflirt is looking for love in another lifetime on ‘Meet You Again’",
    "ts": 1794573502.996837,
    "why": "новый сингл новичка, инди-поп звучание вероятно"
-  },
-  "5d249739af36": {
-   "also": [],
-   "artist": "Skepta",
-   "fit": 2,
-   "id": "5d249739af36",
-   "kind": "review",
-   "link": "https://www.nme.com/reviews/album/skepta-the-fork-and-knife-review-3975634",
-   "listen": {},
-   "major": false,
-   "msg_id": 374,
-   "release": "The Fork And Knife",
-   "russian": false,
-   "source": "NME Reviews",
-   "status": "new",
-   "summary_en": "The UK’s social climate has changed a lot since Skepta ‘s last album, 2019’s ‘Ignorance Is Bliss’ . Even in the 33 months since the titan of British rap music first teased ‘The Fork And Knife’ with the single ‘Gas Me Up’ in January 2024, hostility towards immigrants and minorities has surged from fringe to mainstream, reflected by the success of right-wing electoral forces like Reform UK. Skepta’s decision to tackle this landscape head-on in his new LP reflects his confidence and authority at the genre’s summit. READ MORE: Sarah Julia: the folk sister duo finding magic and possibility in change ‘The Fork And Knife’ is full of compelling storytelling about this political picture, modern multiculturalism and the British-Nigerian experience. Ever self-reflective, he digs into childhood confrontations ( “Adenuga, what kind of name is that?” pipes a skit on ‘Secrets Of Patriarchy’), charts seismic social change (“It was ‘no blacks, no dogs, no Irish’ / Now it’s ‘Excuse me, can I help you sir?'” he raps on ‘Currency’) and enlists two-tone pioneer Suggs for ‘Innocent Smile’, an urgent, punk-ish breakbeat rhythm where he vents: “The way that we’re living is wild / Ain’t no love for an immigrant child… MPs lie, they treat us like idiots / How you turn around and blame it on immigrants?” These moments show that Skepta understands his responsibility as an elder of British rap. Still, the tighter, more cohesive structure that underpinned the brilliance of his Mercury Prize-winning mainstream breakthrough ‘Konnichiwa’ is missing. Tracks like ‘Melody’ and ‘Gas Me Up’ lazily squeeze uninsightful bars into ill-fitting rhythmic structures ( “And we just went triple platinum, check the digits / Most of these brothers is tired and washed up bro but they won’t admit it” ), offering a stark warning of how this record could’ve sounded if released at the height of Adenuga’s recent dalliances with bland, Auto-Tuned rap. Thankfully, by biding his time, he’s allowed for enhanced social commentary and the inclusion of some extremely talented emerging rappers, most notably MCs like Kibo and Kruz Leone, who both feature on eight-minute all-star grime rampage ‘Belly’ – a real highlight. Elsewhere, smooth Afrobeat collabs with artists like Asake and French vocalist Aya Nakamura feel natural for a global-facing artist whose relentless overseas hustling was integral to UK rap generating the wide renown it currently enjoys. By closing with dancefloor-crushing Fred Again.. link-up ‘Victory Lap’, Skepta rounds off a globe-conquering portion of his glittering career in music and fashion; nevertheless, ‘The Fork And Knife’ feels more like a raucous live encore than a considered attempt to culminate a cohesive sonic journey. Across the project, examples of impactful storytelling abound – not least the eye-opening dissection of his late-2000s career missteps, identity crisis and subsequent mastery of the grime renaissance in ‘Revenge’ – but you’d hope that such an influential figure wi",
-   "summary_ru": "Рецензия NME на новый альбом Скепты The Fork And Knife, его первый LP после Ignorance Is Bliss (2019). В записи на альбоме Suggs из Madness в треке Innocent Smile, в текстах затронуты политика, иммиграция и британско-нигерийский опыт. Рецензент отмечает сильные социальные темы, но критикует менее цельную структуру по сравнению с Konnichiwa.",
-   "title": "Skepta – ‘The Fork And Knife’ review: timely social commentary amid a hazy narrative structure",
-   "ts": 1794391442.7842553,
-   "why": "британский хип-хоп, не любимый артист"
   },
   "5d2ad3771682": {
    "also": [],
@@ -1734,7 +1716,6 @@
   "0c590d87acea": 1797008501.4329438,
   "0c5f72f919bf": 1794494471.033523,
   "0c7abd4030c4": 1796053622.1424806,
-  "0c990301eba5": 1794384165.620118,
   "0c9c15634b7b": 1796263603.688972,
   "0ca432f303ba": 1796105621.0149505,
   "0cd9d56ae228": 1795722754.813321,
@@ -1762,7 +1743,6 @@
   "0ea4f23b3077": 1795191988.3173454,
   "0ea7ffbbc2af": 1795810527.0110614,
   "0eb0da90b920": 1794482519.806969,
-  "0eba28662957": 1794391496.9530838,
   "0ed15880952e": 1797897040.7854798,
   "0edcc193e490": 1796105613.053597,
   "0ee4e69249ff": 1796760900.408651,
@@ -1872,7 +1852,6 @@
   "15fb50cd6f47": 1794417881.0017893,
   "1600c6c2de77": 1794398389.715795,
   "161ab268d621": 1797008494.1014972,
-  "161ad013992f": 1794391501.9831693,
   "161cfcaf33fc": 1796180729.4149358,
   "163d1c19da42": 1797350680.7839587,
   "164156462abf": 1797122359.0285537,
@@ -1881,7 +1860,6 @@
   "1664b396fbe0": 1797065070.443858,
   "16793bd8fee3": 1794945701.910014,
   "1687742970eb": 1797515255.260507,
-  "168f3aa21533": 1794391480.7421868,
   "169bd6283dfc": 1794594492.9709952,
   "16a7c0a2d9d0": 1796952268.1096232,
   "16b1d86ef747": 1794764509.8643658,
@@ -2065,6 +2043,7 @@
   "212cc71457a0": 1797875169.1428971,
   "213cc04e05de": 1794587716.8362784,
   "2143dd239ad9": 1794498128.9626281,
+  "214ac4870da7": 1798286273.1497107,
   "2182eccbe670": 1796263603.6889708,
   "218763c4c751": 1794594486.5875971,
   "21a1fa139bc9": 1795564949.5067723,
@@ -2140,7 +2119,6 @@
   "25e65f631523": 1796683709.9421136,
   "25f5ea9cd0dd": 1794505180.9467678,
   "25fadd4bfb18": 1796392011.0602274,
-  "2601ef6dfba1": 1794391461.293337,
   "2609bdc18907": 1796420509.1100557,
   "260c9a744226": 1796392010.4221175,
   "260d19d6dc10": 1794968689.6457298,
@@ -2220,7 +2198,6 @@
   "2b1bed93c8b0": 1797122359.1202543,
   "2b23baa691df": 1796420509.2761858,
   "2b3e4e338c26": 1795564949.621596,
-  "2b55ec2b830d": 1794391475.4559534,
   "2b6dd2dde18f": 1795050673.8925364,
   "2b77dc3f3414": 1794673473.5385725,
   "2b7835033f13": 1794591083.8939652,
@@ -2393,7 +2370,6 @@
   "3621672329b9": 1795191981.0366604,
   "3640f51e8cc3": 1795111696.6829808,
   "3655d652d128": 1795191988.7439556,
-  "365b5c78c2fe": 1794384174.5080779,
   "365d6e5dfc13": 1795135024.3519375,
   "365e2734c61b": 1796420513.1907644,
   "366c06318f44": 1797406907.725477,
@@ -2655,7 +2631,6 @@
   "479db80d9742": 1794681575.7734025,
   "47a97dc8ed3e": 1797515258.3939712,
   "47e8596f31f9": 1797620652.1419885,
-  "47ffd14f4fa4": 1794384168.5253694,
   "482f2b5001c8": 1795028630.1895158,
   "4848966a271b": 1797971442.6511705,
   "48691abec128": 1794417870.509879,
@@ -2664,7 +2639,6 @@
   "48b021635a7e": 1796420513.9025037,
   "48d05229051c": 1797949802.8836927,
   "48d45d3ba54b": 1796952267.5162787,
-  "48d51bf033b0": 1794387627.7563865,
   "48d55a06514a": 1795028640.1884875,
   "48d7440eeca8": 1796683712.2784295,
   "48db40110965": 1794764509.596111,
@@ -2691,7 +2665,6 @@
   "4a66e9a71557": 1796683709.7718081,
   "4a709f62b2a0": 1796105622.0643003,
   "4a70de37e178": 1794562155.4723535,
-  "4a757807251a": 1794391436.437725,
   "4a8774fff908": 1794573483.602669,
   "4a8fdd704ded": 1796841962.1776147,
   "4a9751e2475e": 1797008501.2652678,
@@ -2740,7 +2713,6 @@
   "4d3f0d5247ae": 1794598215.8510883,
   "4d56e011ee7f": 1796053620.3601825,
   "4d5b57173fb5": 1794508420.4949532,
-  "4d5b73501f6c": 1794387632.1476653,
   "4d679ad8956f": 1795232047.9166455,
   "4d72e608f67d": 1796011919.270342,
   "4d772b8259a3": 1797008500.9127712,
@@ -2829,7 +2801,6 @@
   "51edad13425f": 1797406906.0868886,
   "51ef2e7ae174": 1795533886.888755,
   "51efae47294e": 1795348461.7430894,
-  "51f475dfb1bf": 1794391467.29475,
   "51f491d005b0": 1796420515.7955468,
   "5216d080d496": 1794764488.9317017,
   "521aadd00b88": 1794858849.116108,
@@ -2926,7 +2897,6 @@
   "576c5bd0318c": 1796180728.0099962,
   "578319b22b29": 1797839625.9909,
   "5788dcd74bbf": 1796760895.847617,
-  "57ac7e5a4efb": 1794391470.1269543,
   "57c65e7edc85": 1796053616.300489,
   "57c71bf4b282": 1797515258.6005864,
   "57cd0ca23f8c": 1797445628.520106,
@@ -3008,7 +2978,6 @@
   "5cd6e64a4b19": 1796440209.5452456,
   "5ce62d4acd76": 1794498173.476496,
   "5cf614cfd44d": 1796420509.0260878,
-  "5d249739af36": 1794391439.8811612,
   "5d2ad3771682": 1794410368.1433268,
   "5d5bc615a716": 1796180739.4426613,
   "5d6722d898c0": 1796760900.9746144,
@@ -3063,7 +3032,6 @@
   "60289e7ed466": 1794858836.328678,
   "603e800040e5": 1795028645.085275,
   "604f699e4524": 1794417881.0017922,
-  "6051c10ba2b8": 1794379654.544879,
   "606e92a7bab2": 1796180731.4441278,
   "607b3a928ebb": 1795632506.92667,
   "609479d6f43c": 1796263596.666738,
@@ -3316,6 +3284,7 @@
   "738a13516894": 1796760900.7876217,
   "73cd5cde67e2": 1796105622.2232652,
   "73deacb6c18c": 1796105613.1265993,
+  "741220212a80": 1798286273.2467241,
   "7413c1e8356f": 1795564949.7247221,
   "741a71378c09": 1794591059.6258974,
   "7422ee5a638b": 1796420513.2859519,
@@ -3595,7 +3564,6 @@
   "8724ccc07c34": 1795533881.0869045,
   "872653995e17": 1796841963.3386471,
   "87265fcf5e1b": 1795464628.7850096,
-  "872a22acfa41": 1794391477.6765664,
   "872fc207d9ec": 1795111692.1415486,
   "874f7117faf4": 1794425556.1272223,
   "876a4475bc96": 1797065073.0133824,
@@ -3687,7 +3655,6 @@
   "8da05097979b": 1797008501.432933,
   "8da97d3e368d": 1794681575.7734108,
   "8dc2ef298737": 1794794875.4739697,
-  "8dd5f7df3006": 1794395068.3373132,
   "8ddde9deedf8": 1795464616.9241354,
   "8de6137c4d02": 1797445630.5713904,
   "8e01161253ec": 1795464619.6348572,
@@ -4101,7 +4068,6 @@
   "a8bea6898605": 1797406913.349855,
   "a8dc68a75c87": 1795135024.3519013,
   "a8e04d2119d3": 1794858840.2618861,
-  "a9171991c7d7": 1794395082.6891637,
   "a91e3e90628c": 1795464617.9821236,
   "a94ca8851959": 1796263617.476595,
   "a950333c0cbe": 1797406913.488266,
@@ -4139,7 +4105,6 @@
   "ab2d56b52fe8": 1795111695.4671316,
   "ab3a205b33e6": 1795564946.099602,
   "ab4fdf424071": 1796716590.2020965,
-  "ab67f1192278": 1794391464.502084,
   "ab8c83d52db4": 1794858832.622362,
   "ab945c868e5d": 1796841963.3386579,
   "abaa9b140f1d": 1795285037.238374,
@@ -4228,7 +4193,6 @@
   "b13fc302a1ca": 1796683703.78253,
   "b157168ac9c4": 1797875169.3450606,
   "b161e55a0694": 1795191988.135912,
-  "b17098131698": 1794379621.2267287,
   "b17480cd534b": 1797008510.0031807,
   "b1772018e998": 1794858834.3288245,
   "b17b547d1c89": 1797286470.432172,
@@ -4308,9 +4272,7 @@
   "b6bae459f1a8": 1796105620.5111833,
   "b6dd537f9905": 1797620627.9687676,
   "b6f78bc639f8": 1798143052.2670045,
-  "b7181cbd4f8b": 1794391433.9649558,
   "b72d9b8dd6dd": 1797286479.4229882,
-  "b73ae73dcc84": 1794387641.0801458,
   "b76b2986354a": 1794587713.2358334,
   "b76d2a9f5f8b": 1795632487.7438712,
   "b7791bc91b6d": 1796683703.4954095,
@@ -4487,7 +4449,6 @@
   "c32698f81021": 1797350679.220828,
   "c332e6b2f038": 1796952279.6995506,
   "c3470a59cfa7": 1796053615.4813435,
-  "c3531e56dbe9": 1794379640.623508,
   "c36e197f5eb2": 1796263603.5750518,
   "c37a18cdc3d7": 1794494443.6551077,
   "c3a53f0f61b3": 1795214803.8556595,
@@ -4575,7 +4536,6 @@
   "c9ac2f9f863b": 1795722742.8373125,
   "c9b223990f5c": 1795135024.3519104,
   "c9ba6771a17c": 1796952272.2571456,
-  "c9beb71e8471": 1794395074.6816223,
   "c9c4a6243398": 1795111706.7882488,
   "c9efb76a7170": 1796263604.9667118,
   "c9fe615b423e": 1795533882.952548,
@@ -4619,7 +4579,6 @@
   "cd76c0f351b9": 1797839628.293248,
   "cd7ef19abe7f": 1795111696.6829922,
   "cdd0248af6e0": 1796105621.9834054,
-  "cde07c441a63": 1794395065.378937,
   "cdf4b5eb4524": 1797949799.1660657,
   "cdf54dad8769": 1794883923.649503,
   "cdfc2921f90b": 1795214803.9294307,
@@ -4719,7 +4678,6 @@
   "d51753309089": 1797533015.5250611,
   "d51e737df56f": 1795160782.999961,
   "d52d2328b042": 1797515259.1011415,
-  "d544d868ef3a": 1794391485.8099518,
   "d5528b2b1d5f": 1794945703.2305574,
   "d554f0ee4960": 1796760898.4365153,
   "d564ddef9225": 1796263603.6889982,
@@ -4762,7 +4720,6 @@
   "d892976a833d": 1797620628.7264853,
   "d89a7ad89f34": 1794494461.904454,
   "d8aea41c14cd": 1794478270.5594342,
-  "d8bec5a2af9b": 1794395057.0142438,
   "d8c20828122c": 1796353769.3039174,
   "d8eb798ada04": 1795160782.6492662,
   "d8eec2761f65": 1797065080.945724,
@@ -5047,7 +5004,6 @@
   "ec89456bc62b": 1794591053.4862611,
   "ec9a9cbefab5": 1798122241.1593275,
   "ec9ae1bf45af": 1794457496.6941872,
-  "ecba10727e38": 1794384171.754708,
   "ecd078f252b3": 1796683705.3641226,
   "ece004daec76": 1798228990.115613,
   "ecf40289ea32": 1794584256.386233,
@@ -5132,7 +5088,6 @@
   "f1a087bfe1fe": 1798208863.1387718,
   "f1a4d19ef167": 1795135024.3519502,
   "f1b5e711bb33": 1795533886.7146568,
-  "f1fa3a14cfde": 1794384182.1448472,
   "f23590da5067": 1795192001.654745,
   "f23c40a0c872": 1795028624.190232,
   "f23ed9366163": 1796105619.5875492,
