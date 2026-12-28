@@ -3,12 +3,12 @@
   "Aquarium Drunkard": {
    "count": 15,
    "err": "",
-   "ok": 1798425062
+   "ok": 1798453365
   },
   "Bandcamp Daily": {
    "count": 36,
    "err": "ValueError: не разобрать ленту: <unknown>:15:4: not well-formed (invalid token)",
-   "err_ts": 1798425068,
+   "err_ts": 1798453371,
    "ok": 1795111704
   },
   "Beats Per Minute": {
@@ -18,26 +18,26 @@
   "BrooklynVegan": {
    "count": 15,
    "err": "",
-   "ok": 1798425068
+   "ok": 1798453371
   },
   "Clash": {
    "count": 10,
    "err": "",
-   "ok": 1798425057
+   "ok": 1798453362
   },
   "DIY": {
    "count": 50,
    "err": "",
-   "ok": 1798425059
+   "ok": 1798453363
   },
   "Dork": {
    "count": 200,
    "err": "",
-   "ok": 1798425060
+   "ok": 1798453364
   },
   "EARMILK": {
    "err": "HTTPError: 403 Client Error: Forbidden for url: https://earmilk.com/feed/",
-   "err_ts": 1798425062
+   "err_ts": 1798453366
   },
   "Fashionably Early": {
    "err": "ValueError: не разобрать ленту: <unknown>:12:65: not well-formed (invalid token)",
@@ -46,7 +46,7 @@
   "Gorilla vs. Bear": {
    "count": 35,
    "err": "",
-   "ok": 1798425062
+   "ok": 1798453365
   },
   "LeMellotron": {
    "err": "HTTPError: 404 Client Error: Not Found for url: https://www.lemellotron.com/feed",
@@ -55,83 +55,83 @@
   "NME": {
    "count": 10,
    "err": "",
-   "ok": 1798425057
+   "ok": 1798453362
   },
   "NME Reviews": {
    "count": 10,
    "err": "",
-   "ok": 1798425057
+   "ok": 1798453362
   },
   "Nbhap": {
    "count": 8,
    "err": "",
-   "ok": 1798425064
+   "ok": 1798453367
   },
   "Pitchfork Best Albums": {
    "count": 30,
    "err": "",
-   "ok": 1798425067
+   "ok": 1798453371
   },
   "Pitchfork Best Tracks": {
    "count": 30,
    "err": "",
-   "ok": 1798425067
+   "ok": 1798453371
   },
   "Pitchfork News": {
    "count": 30,
    "err": "",
-   "ok": 1798425067
+   "ok": 1798453370
   },
   "Stereogum": {
    "count": 40,
    "err": "",
-   "ok": 1798425057
+   "ok": 1798453361
   },
   "The Quietus": {
    "count": 32,
    "err": "",
-   "ok": 1798425060
+   "ok": 1798453364
   },
   "Under the Radar": {
    "count": 40,
    "err": "",
-   "ok": 1798425062
+   "ok": 1798453365
   },
   "musicOMH": {
    "count": 20,
    "err": "",
-   "ok": 1798425060
+   "ok": 1798453363
   },
   "out out - music done": {
    "count": 10,
    "err": "",
-   "ok": 1798425067
+   "ok": 1798453370
   },
   "Альбомы по пятницам (TG)": {
    "count": 20,
    "err": "",
-   "ok": 1798425070
+   "ok": 1798453373
   },
   "Афиша Daily": {
    "count": 5,
    "err": "HTTPError: 404 Client Error: Not Found for url: https://daily.afisha.ru/rss/",
-   "err_ts": 1798425069,
+   "err_ts": 1798453372,
    "ok": 1796105623
   },
   "Родной звук (TG)": {
    "count": 17,
    "err": "",
-   "ok": 1798425072
+   "ok": 1798453374
   },
   "Сломанные пляски (TG)": {
    "count": 15,
    "err": "",
-   "ok": 1798425071
+   "ok": 1798453373
   },
   "см. слушал (TG)": {
    "count": 11,
    "err": "",
-   "ok": 1798425073
+   "ok": 1798453374
   }
  },
  "heartbeat": "2026-12-28",
@@ -459,26 +459,6 @@
    "ts": 1794573502.996837,
    "why": "новый сингл новичка, инди-поп звучание вероятно"
   },
-  "6b81c2072bd7": {
-   "also": [],
-   "artist": "Say Now",
-   "fit": 2,
-   "id": "6b81c2072bd7",
-   "kind": "ep",
-   "link": "https://www.nme.com/reviews/album/say-now-say-what-you-see-ep-review-3975820",
-   "listen": {},
-   "major": false,
-   "msg_id": 415,
-   "release": "Say What You See",
-   "russian": false,
-   "source": "NME Reviews",
-   "status": "new",
-   "summary_en": "Say Now ‘s debut EP arrives four years after they launched as Needanamebro, a gimmicky moniker they swapped out around 12 months later. On the one hand, ‘Say What You See’ does feel a bit tardy – or at least a long time coming. But on the other, Say Now’s steady build since 2022 – support slots with Kylie Minogue and JADE , followed by festival sets this summer – reflects the patience it now takes to break a new British girl group. When Say Now appeared on NME ’s The Cover just over a year ago, band member Amelia Onuorah noted wryly: “If we were industry plants, we’d have a Number One single by now.” READ MORE: On The Cover: Say Now are bringing back the chaotic energy of iconic UK girl groups At the time, Say Now were promoting ‘Supermarket’, a glossy single clearly indebted to skittering, Y2K-era R&B . The influence of Destiny’s Child also loomed large on ‘Brick By Brick’, another 2025 single that helped to expand their fanbase. But since then, this sparky and likeable trio – Onuorah, Ysabelle Angeli and Maddie Haynes – have retooled their sound. Executive produced by British pop alchemist PinkPantheress , ‘Say What You See’ is a more vivid and musically varied affair that often draws from the UK girl group gene pool. PinkPantheress’s nimble fingerprints are definitely felt on ‘Pillow’, a liquid UK garage update, and ‘No Pyjamas’, a slinky mix of hyperpop vocals and Y2K-era beats. ‘Money Man’, which sounds a little like Pussycat Dolls grinding next to ‘Circus’-era Britney Spears , also finds an infectious sonic blend. Say Now have said they channelled Girls Aloud on recent single ‘Hot & Talking’, an electropop stomper that doesn’t really sound like the Anglo-Irish girlband, but does pile on the hooks in a very Girls Aloud way. The trio wear their influences most proudly on ‘Girl Of The Moment’, a dreamy ballad that recalls William Orbit ’s era-defining work with All Saints . The spoken word part – “I know it’s greedy, but why can’t I have it all?” – has a welcome hint of Kate Moss energy . Actually, this EP has its share of sharp, quotable lyrics. “Always had a taste for a plate of drama” , Onuorah sings on the off-kilter bop ‘Met My Match’. “I can ruin your life, just for starters.” To continue the song’s food metaphor, with this couplet, Say Now really ate. At this stage, are Say Now the finished article? Probably not. In a recent interview , they said they’ve been “trying to bring back Cath Kidston”, a British home furnishings brand whose chintzy aesthetic (see the video for ‘Met My Match’) doesn’t fully match their cooler, less whimsical music. But this supremely entertaining EP does a great job of showcasing their growing musical range and go-getting personalities. Perhaps most importantly, it makes you very excited for Say Now’s debut album, whenever that may come. Details Record label: Atlantic Records Release date: November 13, 2026 The post Say Now – ‘Say What You See’ EP review: another step closer to becoming girls of the moment appe",
-   "summary_ru": "Британское girl-группа Say Now выпустила дебютный EP «Say What You See», спродюсированный PinkPantheress. В записи упоминаются треки «Pillow», «No Pyjamas» и «Money Man», а также недавний сингл «Hot & Talking».",
-   "title": "Say Now – ‘Say What You See’ EP review: another step closer to becoming girls of the moment",
-   "ts": 1794562146.814751,
-   "why": "поп-группа, Y2K R&B и UK garage вне жанров 3L"
-  },
   "741a71378c09": {
    "also": [],
    "artist": "Zsela",
@@ -498,26 +478,6 @@
    "title": "Zsela Announces New Album The Party: Hear “Real Romantic”",
    "ts": 1794591061.9726188,
    "why": "Новый альбом инди-группы с синглом, в жанрах 3L"
-  },
-  "8559e9084395": {
-   "also": [],
-   "artist": "Росалия",
-   "fit": 2,
-   "id": "8559e9084395",
-   "kind": "video",
-   "link": "https://pitchfork.com/story/watch-rosalia-perform-a-lux-medley-at-the-2026-latin-grammys/",
-   "listen": {},
-   "major": false,
-   "msg_id": 413,
-   "release": "Lux",
-   "russian": false,
-   "source": "Pitchfork News",
-   "status": "new",
-   "summary_en": "Her 2025 album is up for seven statuettes tonight",
-   "summary_ru": "Росалия выступила с медли из песен альбома Lux на церемонии Latin Grammys 2026. Альбом номинирован сегодня сразу на семь статуэток.",
-   "title": "Watch Rosalía Perform a Lux Medley at the 2026 Latin Grammys",
-   "ts": 1794538521.119239,
-   "why": "мейнстрим-поп, далеко от жанров 3L"
   },
   "8a4bc392df27": {
    "also": [],
@@ -659,26 +619,6 @@
    "ts": 1794581443.2412117,
    "why": "хип-хоп, вне жанров 3L"
   },
-  "d7a044b2c9e3": {
-   "also": [],
-   "artist": "Radie Peat",
-   "fit": 2,
-   "id": "d7a044b2c9e3",
-   "kind": "review",
-   "link": "https://www.musicomh.com/reviews/albums/radie-peat-no-human-tongue-can-tell",
-   "listen": {},
-   "major": false,
-   "msg_id": 414,
-   "release": "No Human Tongue Can Tell",
-   "russian": false,
-   "source": "musicOMH",
-   "status": "new",
-   "summary_en": "The Lankum and ØXN star's debut solo album of trad folk and murder ballads showcases songs that emphasise struggle, pain and, most importantly, strength The post Radie Peat – No Human Tongue Can Tell appeared first on musicOMH .",
-   "summary_ru": "Рецензия musicOMH на дебютный сольный альбом Рэди Пит, участницы Lankum и ØXN. Пластинка сочетает традиционный фолк и баллады об убийствах, а песни посвящены борьбе, боли и прежде всего силе.",
-   "title": "Radie Peat – No Human Tongue Can Tell",
-   "ts": 1794553738.031774,
-   "why": "фолк вне жанров 3L, но новый альбом"
-  },
   "d7e540d0916c": {
    "also": [],
    "artist": "Devon Again",
@@ -718,26 +658,6 @@
    "title": "Ella Langley has released 'Here Then We're Gone' for The Hunger Games: Sunrise on the Reaping",
    "ts": 1794613580.22996,
    "why": "кантри, мейнстрим, вне жанров 3L"
-  },
-  "dea25637eb02": {
-   "also": [],
-   "artist": "FLO",
-   "fit": 2,
-   "id": "dea25637eb02",
-   "kind": "single",
-   "link": "https://www.clashmusic.com/news/flo-drop-fan-favourite-leave-you-never/",
-   "listen": {},
-   "major": false,
-   "msg_id": 416,
-   "release": "Leave You (Never)",
-   "russian": false,
-   "source": "Clash",
-   "status": "new",
-   "summary_en": "FLO have shared radiant new single ‘Leave You (Never)’. The record-busting girl group have had a thrilling 2026, chalking up a number of career highs. Second album ‘Therapy At The Club’ won rave reviews, but the creativity hasn’t stopped there. Dropped in to their live sets, new single ‘Leave You… The post FLO Drop Fan Favourite ‘Leave You (Never)’ appeared first on Clash Magazine Music News, Reviews & Interviews .",
-   "summary_ru": "FLO выпустили новый сингл «Leave You (Never)». Группа в 2026 году получила несколько карьерных достижений, а их второй альбом «Therapy At The Club» получил восторженные отзывы.",
-   "title": "FLO Drop Fan Favourite ‘Leave You (Never)’",
-   "ts": 1794562154.7927988,
-   "why": "мейнстрим-поп-группа, не в жанрах 3L"
   }
  },
  "playlists": {},
@@ -969,7 +889,6 @@
   "103341b5e3a6": 1796392006.0539901,
   "104e9f5aac02": 1796263603.6889856,
   "105e3aeb2da6": 1794858841.2127745,
-  "1065cccec746": 1794549383.6700137,
   "106ce54217f7": 1797875175.0204608,
   "107c4beef804": 1794613580.7417123,
   "108dca2850ed": 1796105619.5267706,
@@ -1308,7 +1227,6 @@
   "271ed0d25f3c": 1795348471.852772,
   "27248391582d": 1796420509.6803002,
   "2730cdc19367": 1796683717.390502,
-  "2753d4bdd2ce": 1794562179.6337845,
   "27669c4ce63b": 1798228990.0249338,
   "276df396c6c5": 1797406903.0663562,
   "27982570423a": 1794945696.5534704,
@@ -1673,6 +1591,7 @@
   "40753cad4de6": 1794681575.7734094,
   "40819dbb0f33": 1795111708.500975,
   "4094142a3eec": 1796180725.7412922,
+  "409828e30971": 1798453364.4563532,
   "409edbf3d660": 1795028633.0634894,
   "40cb46a9d3c9": 1795632495.0845845,
   "40e67c4ea28f": 1796841995.3165548,
@@ -1696,7 +1615,6 @@
   "4284b507e4c6": 1795421044.0538352,
   "42943ee2f0c8": 1795191987.520545,
   "42a34b4e752f": 1794587734.125318,
-  "42a646c9fb99": 1794549380.3760636,
   "42a837372cac": 1796420514.3395731,
   "42c33bbedd92": 1797920447.304392,
   "42d2fce82935": 1797445627.575471,
@@ -1791,7 +1709,6 @@
   "4a3a55ad9d58": 1796420509.7623377,
   "4a66e9a71557": 1796683709.7718081,
   "4a709f62b2a0": 1796105622.0643003,
-  "4a70de37e178": 1794562155.4723535,
   "4a757807251a": 1798306615.2609851,
   "4a8774fff908": 1794573483.602669,
   "4a8fdd704ded": 1796841962.1776147,
@@ -1885,7 +1802,6 @@
   "4fc3c00eab9f": 1794858841.0012739,
   "4fc8ab36d62c": 1796392011.1411235,
   "4fe55daeccd7": 1795232047.5892792,
-  "4fec17ae18cd": 1794538515.5115023,
   "4ff047121b6d": 1794858833.9366138,
   "5004fcfe7a03": 1796263603.688988,
   "50145aa6a743": 1796392011.7641597,
@@ -2159,7 +2075,6 @@
   "62393e27939b": 1795050657.2222848,
   "623ca994bbb9": 1794734789.0134602,
   "62538d231888": 1796760894.4016402,
-  "6267fa9e987d": 1794558321.4301424,
   "628b84e3d4e0": 1794764489.4397051,
   "628bae0d9b00": 1795993330.8608232,
   "629af7f5207a": 1795028622.6585217,
@@ -2200,6 +2115,7 @@
   "658183dc7020": 1796760896.1332033,
   "65a6c2fe7a65": 1797712593.942887,
   "65a925a8e844": 1797170096.0884964,
+  "65b7a4406fe6": 1798453362.1348026,
   "65bfd7aaf8af": 1795191980.832949,
   "6613c872d213": 1795135024.3519285,
   "661de4b87f4c": 1795810516.2547758,
@@ -2261,7 +2177,6 @@
   "6b4a1bda18bc": 1795214804.8023424,
   "6b626c48112b": 1797875170.5517132,
   "6b75720c8501": 1795135024.3519256,
-  "6b81c2072bd7": 1794562145.3060682,
   "6b91adbc1547": 1794656739.981633,
   "6ba0e78d3b98": 1798208900.2550566,
   "6bb24720c577": 1794998155.600229,
@@ -2439,7 +2354,6 @@
   "7a32874a70f7": 1797949799.7392874,
   "7a35e25d5516": 1796263601.4070628,
   "7a3da2467cb8": 1797949799.3220384,
-  "7a3f485f5314": 1794562164.7088432,
   "7a4588f9d1e4": 1796105618.0734456,
   "7a48894c6ddf": 1794734788.790468,
   "7a51f8259635": 1795658338.7557578,
@@ -2499,7 +2413,6 @@
   "7e7afb4851f7": 1795810512.2923455,
   "7e9f5e0d6aa9": 1796952279.9137168,
   "7ea04fa80430": 1795028640.545418,
-  "7ea1869e9f4e": 1794562173.739789,
   "7ea77c6b8dbd": 1796792032.22157,
   "7eaca53168c8": 1797778395.8108444,
   "7ecbcf98d3ac": 1798122256.148011,
@@ -2515,7 +2428,6 @@
   "80410c150a01": 1796841963.338648,
   "805431f44ab3": 1795135024.3519268,
   "80548e7819d6": 1795971115.2610018,
-  "808143ce3567": 1794562170.687875,
   "809571dd721e": 1796105613.1265986,
   "80a05c7f2167": 1796105621.0149527,
   "80bdaf53f781": 1797008494.2749097,
@@ -2588,7 +2500,6 @@
   "84ec66e385c4": 1797445645.6917973,
   "84f890511699": 1797350674.100881,
   "852b82c35c6a": 1794681530.021909,
-  "8559e9084395": 1794538518.705143,
   "85880823ecbe": 1795778915.7526004,
   "858e4ffc2652": 1795632495.0845993,
   "859d50db8837": 1794945694.5628488,
@@ -2803,7 +2714,6 @@
   "93ff08b6ee97": 1795722742.9114585,
   "942689a2cf3b": 1796841994.9482832,
   "944072573160": 1795564947.3603811,
-  "94488065d631": 1794545717.575152,
   "9462e599b8c2": 1795191988.2296958,
   "948b96385d97": 1797949802.5301392,
   "9498add16dcb": 1796105612.9761364,
@@ -3076,7 +2986,6 @@
   "a79a9c0f9555": 1797286464.5187454,
   "a7ad705fa81e": 1794601771.237694,
   "a7b5e79e56d8": 1797620640.8752124,
-  "a7b608c6ae3e": 1794558305.4901457,
   "a7ba82e44c58": 1797445632.4730744,
   "a7dbdfd945b2": 1797286464.651921,
   "a7e8941a1578": 1795658344.330756,
@@ -3164,12 +3073,12 @@
   "ae5fc925f9c6": 1796053629.650402,
   "ae6e84046d1c": 1794998157.6218271,
   "ae84328dc975": 1795533886.8887541,
+  "aed4a5ef244d": 1798453365.9781005,
   "aeede90bb32c": 1796760894.9458716,
   "af05360d80f6": 1795533886.8033726,
   "af2fe5bd8a3d": 1796263617.24823,
   "af40ee5be056": 1797065070.8973176,
   "af4773f46ad0": 1798208896.5196238,
-  "af5197dc146f": 1794562161.452768,
   "af5daa1d669c": 1796353772.2159832,
   "af60888c8ac6": 1796420509.194917,
   "af74948dd92d": 1796841963.3386493,
@@ -3216,7 +3125,6 @@
   "b19a35b117e0": 1794587658.7148974,
   "b1b224f8dd6c": 1795464589.7936563,
   "b1c7e4046061": 1796180725.6931055,
-  "b1c925060f98": 1794562193.825008,
   "b1e0363d9ff5": 1797008501.432941,
   "b1f3cf8de491": 1798071659.3415658,
   "b2041270e8b8": 1795050657.5705774,
@@ -3276,7 +3184,6 @@
   "b61b2ec9ca75": 1796353769.4945016,
   "b61e245e12b1": 1795464616.7972922,
   "b61e446d56f2": 1794945694.192732,
-  "b637a7d99878": 1794553739.925129,
   "b6498df2a828": 1795722755.411687,
   "b652d23efdf8": 1795564941.6925795,
   "b695fb6afaee": 1795564959.9446664,
@@ -3439,7 +3346,6 @@
   "c2772d57b550": 1796792032.3065271,
   "c2833118b6d6": 1795111688.7264178,
   "c28d4f5c795a": 1795464589.690626,
-  "c29f053afeb0": 1794558308.642863,
   "c2ac63f1e954": 1796716586.7222738,
   "c314d176e63c": 1795632495.0845947,
   "c319e9c0b991": 1794681575.7733996,
@@ -3673,6 +3579,7 @@
   "d574441237e3": 1796105619.1078568,
   "d5795f3030c7": 1796760894.4951892,
   "d601b6236cda": 1797467660.5746882,
+  "d61715d48203": 1798453362.0603867,
   "d61d6bceb053": 1795214804.7231154,
   "d61e56fb637b": 1798208863.030885,
   "d634abb83d3b": 1794587703.2247047,
@@ -3694,7 +3601,6 @@
   "d76dff096347": 1795285048.411639,
   "d780c8017635": 1796392010.98001,
   "d79487024a05": 1796889420.3634377,
-  "d7a044b2c9e3": 1794553735.6588066,
   "d7ab30d69c94": 1796420509.4635322,
   "d7adcba5fdba": 1795778921.4033437,
   "d7e540d0916c": 1794608203.734137,
@@ -3778,7 +3684,6 @@
   "de76a8fb9b0a": 1794998151.5676332,
   "de96e7f9d38f": 1796053620.1350691,
   "de9be4542438": 1796841963.0326219,
-  "dea25637eb02": 1794562152.0886781,
   "dea5b58ee99c": 1795464615.3612192,
   "ded3eb6690f3": 1797971442.7636995,
   "dede433217f0": 1796180725.154014,
@@ -4105,7 +4010,6 @@
   "f5bbb2fc4629": 1796420514.339569,
   "f5cd08e089e3": 1794581398.4015677,
   "f6142f633e29": 1797445627.494668,
-  "f62b4a70f956": 1794562176.8813584,
   "f653a67c2448": 1796841995.2202435,
   "f69f2d98a89e": 1796353768.3166642,
   "f6a74250b7b4": 1795464588.9216263,
@@ -4168,7 +4072,6 @@
   "fc3d201815d5": 1796263596.8902998,
   "fc44f74408d7": 1795464615.1415083,
   "fc477fe42e2b": 1796952273.3380454,
-  "fc4de2a3a40c": 1794562167.7007706,
   "fc5c55637197": 1796420520.5297594,
   "fc66c786b908": 1795028630.4085093,
   "fc78f17119bd": 1797406906.1367118,
