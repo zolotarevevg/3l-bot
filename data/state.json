@@ -3,12 +3,12 @@
   "Aquarium Drunkard": {
    "count": 15,
    "err": "",
-   "ok": 1798491782
+   "ok": 1798515670
   },
   "Bandcamp Daily": {
    "count": 36,
    "err": "ValueError: не разобрать ленту: <unknown>:15:4: not well-formed (invalid token)",
-   "err_ts": 1798491829,
+   "err_ts": 1798515677,
    "ok": 1795111704
   },
   "Beats Per Minute": {
@@ -17,27 +17,28 @@
   },
   "BrooklynVegan": {
    "count": 15,
-   "err": "",
+   "err": "ReadTimeout: HTTPSConnectionPool(host='www.brooklynvegan.com', port=443): Read timed out. (read timeout=25)",
+   "err_ts": 1798515702,
    "ok": 1798491829
   },
   "Clash": {
    "count": 10,
    "err": "",
-   "ok": 1798491777
+   "ok": 1798515665
   },
   "DIY": {
    "count": 50,
    "err": "",
-   "ok": 1798491779
+   "ok": 1798515666
   },
   "Dork": {
    "count": 200,
    "err": "",
-   "ok": 1798491781
+   "ok": 1798515669
   },
   "EARMILK": {
    "err": "HTTPError: 403 Client Error: Forbidden for url: https://earmilk.com/feed/",
-   "err_ts": 1798491783
+   "err_ts": 1798515670
   },
   "Fashionably Early": {
    "err": "ValueError: не разобрать ленту: <unknown>:12:65: not well-formed (invalid token)",
@@ -46,7 +47,7 @@
   "Gorilla vs. Bear": {
    "count": 35,
    "err": "",
-   "ok": 1798491783
+   "ok": 1798515670
   },
   "LeMellotron": {
    "err": "HTTPError: 404 Client Error: Not Found for url: https://www.lemellotron.com/feed",
@@ -55,107 +56,87 @@
   "NME": {
    "count": 10,
    "err": "",
-   "ok": 1798491776
+   "ok": 1798515664
   },
   "NME Reviews": {
    "count": 10,
    "err": "",
-   "ok": 1798491777
+   "ok": 1798515665
   },
   "Nbhap": {
    "count": 8,
    "err": "",
-   "ok": 1798491824
+   "ok": 1798515672
   },
   "Pitchfork Best Albums": {
    "count": 30,
    "err": "",
-   "ok": 1798491828
+   "ok": 1798515677
   },
   "Pitchfork Best Tracks": {
    "count": 30,
    "err": "",
-   "ok": 1798491828
+   "ok": 1798515677
   },
   "Pitchfork News": {
    "count": 30,
    "err": "",
-   "ok": 1798491828
+   "ok": 1798515675
   },
   "Stereogum": {
    "count": 40,
    "err": "",
-   "ok": 1798491776
+   "ok": 1798515664
   },
   "The Quietus": {
    "count": 32,
    "err": "",
-   "ok": 1798491780
+   "ok": 1798515668
   },
   "Under the Radar": {
    "count": 40,
    "err": "",
-   "ok": 1798491782
+   "ok": 1798515670
   },
   "musicOMH": {
    "count": 20,
    "err": "",
-   "ok": 1798491780
+   "ok": 1798515667
   },
   "out out - music done": {
    "count": 10,
    "err": "",
-   "ok": 1798491828
+   "ok": 1798515675
   },
   "Альбомы по пятницам (TG)": {
    "count": 20,
    "err": "",
-   "ok": 1798491831
+   "ok": 1798515704
   },
   "Афиша Daily": {
    "count": 5,
    "err": "HTTPError: 404 Client Error: Not Found for url: https://daily.afisha.ru/rss/",
-   "err_ts": 1798491831,
+   "err_ts": 1798515703,
    "ok": 1796105623
   },
   "Родной звук (TG)": {
    "count": 17,
    "err": "",
-   "ok": 1798491833
+   "ok": 1798515705
   },
   "Сломанные пляски (TG)": {
    "count": 15,
    "err": "",
-   "ok": 1798491832
+   "ok": 1798515705
   },
   "см. слушал (TG)": {
    "count": 11,
    "err": "",
-   "ok": 1798491834
+   "ok": 1798515706
   }
  },
- "heartbeat": "2026-12-28",
+ "heartbeat": "2026-12-29",
  "items": {
-  "107c4beef804": {
-   "also": [],
-   "artist": "Trivium",
-   "fit": 2,
-   "id": "107c4beef804",
-   "kind": "album",
-   "link": "https://readdork.com/news/trivium-have-dropped-their-new-album-crown-in-the-grave",
-   "listen": {},
-   "major": false,
-   "msg_id": 440,
-   "release": "Crown in the Grave",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "Made at the band's own studio in Orlando and steered by Akira Kurosawa's 'Throne Of Blood', it follows 2021's 'In The Court Of The Dragon'.",
-   "summary_ru": "Trivium выпустили одиннадцатый альбом Crown in the Grave, первый с барабанщиком Алексом Рюдингером. Записан в собственной студии группы в Орландо, вдохновлён фильмом Акиры Куросавы «Трон в крови»; предыдущий альбом - In the Court of the Dragon (2021).",
-   "title": "Trivium have released 'Crown in the Grave', their eleventh album and first with drummer Alex Rüdinger",
-   "ts": 1794613582.0481315,
-   "why": "метал, не любимый артист"
-  },
   "4b686b0ff535": {
    "also": [],
    "artist": "Bury Tomorrow",
@@ -175,66 +156,6 @@
    "title": "How Bury Tomorrow filmed their ‘You & I’ video and where it was broadcast",
    "ts": 1794681556.1629555,
    "why": "метalcore, клип на известный трек, не любимый артист"
-  },
-  "c4dfe589c4a3": {
-   "also": [],
-   "artist": "Desperate Journalist",
-   "fit": 4,
-   "id": "c4dfe589c4a3",
-   "kind": "album",
-   "link": "https://readdork.com/news/desperate-journalists-new-album-gilding-the-lily-is-out-on-20th-november",
-   "listen": {},
-   "major": false,
-   "msg_id": 441,
-   "release": "Gilding the Lily",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "The London post-punk band's follow-up to 2024's 'No Hero' is out on Fierce Panda, with a tour running into January.",
-   "summary_ru": "Лондонская пост-панк группа Desperate Journalist выпустила шестой альбом Gilding the Lily на лейбле Fierce Panda - продолжение пластинки No Hero 2024 года. Тексты во многом о смертности, в конце января намечен тур.",
-   "title": "Desperate Journalist have released 'Gilding the Lily', their sixth album, with a lot to say about mortality",
-   "ts": 1794613584.454167,
-   "why": "новый альбом в жанре пост-панк, не любимый артист"
-  },
-  "d7e540d0916c": {
-   "also": [],
-   "artist": "Devon Again",
-   "fit": 2,
-   "id": "d7e540d0916c",
-   "kind": "single",
-   "link": "https://readdork.com/news/devon-again-broken-ballpoint-pen-single-slug",
-   "listen": {},
-   "major": false,
-   "msg_id": 438,
-   "release": "slug",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "The track is out now via Amusement / Interscope, as she opens for Olivia Rodrigo on the Unraveled Tour.",
-   "summary_ru": "Девон Эгейн выпустила новый сингл «slug» на лейбле Amusement / Interscope. Артистка выступит на разогреве у Olivia Rodrigo в рамках арена-тура Unraveled.",
-   "title": "Devon Again has shared new single ‘slug’ ahead of her arena tour with Olivia Rodrigo",
-   "ts": 1794608206.2798862,
-   "why": "мейнстрим-поп, новый сингл, не любимый артист"
-  },
-  "dc573f567d90": {
-   "also": [],
-   "artist": "Ella Langley",
-   "fit": 2,
-   "id": "dc573f567d90",
-   "kind": "single",
-   "link": "https://readdork.com/news/ella-langley-released-here-then-gone-hunger",
-   "listen": {},
-   "major": false,
-   "msg_id": 439,
-   "release": "Here Then We're Gone",
-   "russian": false,
-   "source": "Dork",
-   "status": "new",
-   "summary_en": "The acoustic country song, produced by Dave Cobb, is out now as part of the film's 29-track soundtrack.",
-   "summary_ru": "Элла Лэнгли выпустила акустическую кантри-песню «Here Then We're Gone» для фильма «Голодные игры: На заре жатвы». Продюсер трека Дэйв Кобб, песня вошла в 29-трековый саундтрек фильма.",
-   "title": "Ella Langley has released 'Here Then We're Gone' for The Hunger Games: Sunrise on the Reaping",
-   "ts": 1794613580.22996,
-   "why": "кантри, мейнстрим, вне жанров 3L"
   }
  },
  "playlists": {},
@@ -461,7 +382,6 @@
   "105e3aeb2da6": 1794858841.2127745,
   "1065cccec746": 1798491828.769252,
   "106ce54217f7": 1797875175.0204608,
-  "107c4beef804": 1794613580.7417123,
   "108dca2850ed": 1796105619.5267706,
   "109e7d27a4e3": 1797778389.3523917,
   "10d88c8ae9b3": 1796392011.7641642,
@@ -936,6 +856,7 @@
   "3273500f0992": 1794858848.676645,
   "32846f86618e": 1796716586.5654032,
   "3285e81eb17c": 1796392010.106346,
+  "328952b9b08f": 1798515667.030815,
   "32a10924f075": 1796263597.451274,
   "32a34c1ed5a2": 1796841963.3386388,
   "32e3f984de20": 1794858840.6123343,
@@ -1509,6 +1430,7 @@
   "5c9af7e64d59": 1794681575.7734048,
   "5c9ca7bfd910": 1797008509.7603161,
   "5cb128e05d69": 1797778389.1410499,
+  "5cb1d6dab047": 1798515666.9441886,
   "5cc6a814d1ef": 1796263597.7628636,
   "5cd6e64a4b19": 1796440209.5452456,
   "5cf614cfd44d": 1796420509.0260878,
@@ -1637,7 +1559,6 @@
   "6690fb30e091": 1796683704.2321239,
   "66b277d0cf7a": 1797224134.572257,
   "66c1e1d49bac": 1794915546.5653121,
-  "6714554ec5b1": 1794613584.930087,
   "672776847124": 1794945710.9780502,
   "673017a91697": 1797685935.7862797,
   "6747faebf6b4": 1795135024.351934,
@@ -1731,8 +1652,8 @@
   "6f38de7c17f0": 1796180725.423435,
   "6f64c17f5488": 1796263603.6889977,
   "6f6d30c4e548": 1795421043.949543,
+  "6f7ce5ff6602": 1798515704.6236362,
   "6f86cd690663": 1796841962.4539714,
-  "6fd22b86f66e": 1794611026.0469685,
   "6fe9ea537f2b": 1795028622.2144544,
   "6ff35ffddec4": 1794945694.7932372,
   "6ff7151d040b": 1796841963.2390718,
@@ -1773,7 +1694,6 @@
   "7346ce1bda95": 1796392018.451022,
   "7359cb6a5b5d": 1795028641.7235281,
   "735b001f0d0a": 1796353786.1547813,
-  "73606a134d1d": 1794613570.5702925,
   "736e432a670c": 1796353785.591357,
   "737762a88d8b": 1797712594.0532334,
   "738a13516894": 1796760900.7876217,
@@ -1920,7 +1840,6 @@
   "7ea77c6b8dbd": 1796792032.22157,
   "7eaca53168c8": 1797778395.8108444,
   "7ecbcf98d3ac": 1798122256.148011,
-  "7f496fd2efb4": 1794615972.0966027,
   "7f4db0cfc7ae": 1795348461.4498615,
   "7f8f4e442d76": 1797620641.2095478,
   "7fc19aca6e9e": 1795564947.036863,
@@ -2072,6 +1991,7 @@
   "8a0cab155b45": 1795135024.3519099,
   "8a1d0ddb2861": 1797350673.5528278,
   "8a3e84a371cd": 1796263603.0840204,
+  "8a5bd8b4f880": 1798515704.5338664,
   "8a890e4fb7ef": 1795810516.290928,
   "8a97469cdfd4": 1795722740.2311091,
   "8aaa2c79c011": 1796683710.4787076,
@@ -2207,6 +2127,7 @@
   "93c1f0ac58b6": 1795778932.801293,
   "93ca117608f8": 1796683717.6877112,
   "93e7a1db7222": 1795135024.3519022,
+  "93eb472338e0": 1798515667.1157963,
   "93f52d55e49a": 1795810512.3277779,
   "93fbfe083907": 1794945710.7617383,
   "93ff08b6ee97": 1795722742.9114585,
@@ -2397,6 +2318,7 @@
   "a16900b38d68": 1797008502.5391526,
   "a16e4eba542f": 1794945696.644109,
   "a19d816a1463": 1796889411.6339185,
+  "a1d5bc19728a": 1798515666.7676854,
   "a1d910c2e10c": 1797008499.5778785,
   "a1f5c0d859fe": 1796952282.5638134,
   "a201f0a8d519": 1796180725.011055,
@@ -2579,7 +2501,6 @@
   "b095c87421eb": 1798035839.2630548,
   "b09c4f532962": 1796105614.7770796,
   "b0b943e3f498": 1797445631.53081,
-  "b0c974c1f10c": 1794620455.4002995,
   "b0d3c532a9f2": 1794858839.6104467,
   "b0d62e35053a": 1794681575.773407,
   "b0da3d77dd3b": 1797603396.2801363,
@@ -2762,6 +2683,7 @@
   "beca0a0a9391": 1795111696.6829891,
   "bed2c28983d4": 1794858841.2127752,
   "beef3be8734d": 1796760896.317187,
+  "bf0309238d08": 1798515666.682524,
   "bf119f27677a": 1797008494.3489404,
   "bf1c9dee50ef": 1796263605.0782585,
   "bf61d4f1c4f5": 1795464617.739085,
@@ -2832,7 +2754,6 @@
   "c4c12d6fc295": 1794858833.723388,
   "c4c3e3ca8bf1": 1795232047.3094234,
   "c4d4dc291f6a": 1796792022.1500149,
-  "c4dfe589c4a3": 1794613582.5547092,
   "c5275809b580": 1796180724.9191275,
   "c539eebed6f0": 1796180729.8158906,
   "c55e8e3df8bd": 1795689881.1996322,
@@ -2847,6 +2768,7 @@
   "c6080d88d827": 1795348457.9005208,
   "c627160f3012": 1795778914.5762625,
   "c6330b29d6d7": 1796353778.184764,
+  "c63d1fe1bea2": 1798515664.4880033,
   "c6453bb115cb": 1797603416.2277946,
   "c64d3cf059ca": 1797350677.27237,
   "c64d8f7bcd5d": 1796353785.7763836,
@@ -3052,7 +2974,6 @@
   "d79487024a05": 1796889420.3634377,
   "d7ab30d69c94": 1796420509.4635322,
   "d7adcba5fdba": 1795778921.4033437,
-  "d7e540d0916c": 1794608203.734137,
   "d831e95d2a51": 1796180728.0535574,
   "d868cbb27020": 1796105604.2416115,
   "d892976a833d": 1797620628.7264853,
@@ -3101,7 +3022,6 @@
   "dbcbfd7ceac3": 1795421038.049091,
   "dc2e5c806e42": 1795810515.8651733,
   "dc363795f5cf": 1794858832.862592,
-  "dc573f567d90": 1794613578.0551636,
   "dc648ae2c067": 1795111698.1889307,
   "dc6816df585b": 1796683718.5207605,
   "dc72f39582d2": 1797065071.1815622,
@@ -3188,7 +3108,6 @@
   "e2245c27bffe": 1798491776.95994,
   "e2287048a03c": 1796392012.59249,
   "e2309e2f5bd2": 1795232048.339206,
-  "e28595b4ebbe": 1794613576.7098737,
   "e28bf7046583": 1798035840.1041684,
   "e2a47068983c": 1797008501.1808414,
   "e2b44515eebc": 1795192001.5532439,
@@ -3269,7 +3188,6 @@
   "e96ef258de6c": 1795632496.626304,
   "e99ae59be93a": 1796053624.2524877,
   "e9b26be9ea47": 1797122359.3004127,
-  "e9b4fd3b6fee": 1794620458.253269,
   "e9c63f32f80b": 1797406903.1603618,
   "e9c7b7798ee9": 1795135031.1291766,
   "e9d753c30ba8": 1796263603.688965,
@@ -3287,7 +3205,6 @@
   "ea98b966826d": 1797224134.843561,
   "ea99687497b8": 1795050657.0596638,
   "ead325633185": 1794764513.1577213,
-  "eaec4dd707a5": 1794605059.1257677,
   "eafa043466a8": 1797286470.1808863,
   "eb084dd76321": 1797875182.3122578,
   "eb1fbf5cee99": 1795464629.020117,
@@ -3295,6 +3212,7 @@
   "eb60f3ae3bd7": 1796841963.3386407,
   "eb692a18065a": 1797971447.0386922,
   "eb85d9829171": 1796683710.4787028,
+  "eb99fc44c0ea": 1798515666.8620324,
   "ebb24adfd20f": 1795464617.9821305,
   "ebc100cdd831": 1795375363.2244933,
   "ebd9b86a0993": 1794858841.2127733,
@@ -3319,7 +3237,6 @@
   "ed8ffea2b642": 1794945699.0491033,
   "ed9a7f36254f": 1796263602.6472478,
   "ed9de01619fa": 1796952272.257139,
-  "eda9f3662a35": 1794613573.8039844,
   "edc3f00273ba": 1795135023.3655524,
   "edcf9cb6913f": 1797065067.1001,
   "ede0739d5f25": 1795632495.0845852,
@@ -3494,6 +3411,7 @@
   "fb34a774f4c2": 1796353793.4475873,
   "fb3a619febb2": 1796263603.6889987,
   "fb96476ca739": 1796760908.1373355,
+  "fbbf5ba67c23": 1798515670.190894,
   "fbc6a2356aec": 1794731781.6174824,
   "fbf1db936a5b": 1795028648.132913,
   "fbfbbe61515f": 1796105614.7109418,
