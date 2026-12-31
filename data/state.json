@@ -3,12 +3,12 @@
   "Aquarium Drunkard": {
    "count": 15,
    "err": "",
-   "ok": 1798682355
+   "ok": 1798708591
   },
   "Bandcamp Daily": {
    "count": 36,
    "err": "ValueError: не разобрать ленту: <unknown>:15:4: not well-formed (invalid token)",
-   "err_ts": 1798682361,
+   "err_ts": 1798708596,
    "ok": 1795111704
   },
   "Beats Per Minute": {
@@ -18,26 +18,26 @@
   "BrooklynVegan": {
    "count": 30,
    "err": "",
-   "ok": 1798682361
+   "ok": 1798708597
   },
   "Clash": {
    "count": 10,
    "err": "",
-   "ok": 1798682349
+   "ok": 1798708588
   },
   "DIY": {
    "count": 50,
    "err": "",
-   "ok": 1798682351
+   "ok": 1798708589
   },
   "Dork": {
    "count": 200,
    "err": "",
-   "ok": 1798682352
+   "ok": 1798708590
   },
   "EARMILK": {
    "err": "HTTPError: 403 Client Error: Forbidden for url: https://earmilk.com/feed/",
-   "err_ts": 1798682355
+   "err_ts": 1798708591
   },
   "Fashionably Early": {
    "err": "ValueError: не разобрать ленту: <unknown>:12:65: not well-formed (invalid token)",
@@ -46,7 +46,7 @@
   "Gorilla vs. Bear": {
    "count": 35,
    "err": "",
-   "ok": 1798682355
+   "ok": 1798708591
   },
   "LeMellotron": {
    "err": "HTTPError: 404 Client Error: Not Found for url: https://www.lemellotron.com/feed",
@@ -55,83 +55,85 @@
   "NME": {
    "count": 10,
    "err": "",
-   "ok": 1798682349
+   "ok": 1798708587
   },
   "NME Reviews": {
    "count": 10,
    "err": "",
-   "ok": 1798682349
+   "ok": 1798708587
   },
   "Nbhap": {
    "count": 8,
    "err": "",
-   "ok": 1798682357
+   "ok": 1798708593
   },
   "Pitchfork Best Albums": {
    "count": 30,
    "err": "",
-   "ok": 1798682361
+   "ok": 1798708596
   },
   "Pitchfork Best Tracks": {
    "count": 30,
    "err": "",
-   "ok": 1798682361
+   "ok": 1798708596
   },
   "Pitchfork News": {
    "count": 30,
    "err": "",
-   "ok": 1798682360
+   "ok": 1798708596
   },
   "Stereogum": {
    "count": 40,
    "err": "",
-   "ok": 1798682348
+   "ok": 1798708587
   },
   "The Quietus": {
    "count": 32,
    "err": "",
-   "ok": 1798682352
+   "ok": 1798708590
   },
   "Under the Radar": {
    "count": 40,
-   "err": "",
+   "err": "HTTPError: 415 Client Error: Unsupported Media Type for url: https://www.undertheradarmag.com/site/rss",
+   "err_ts": 1798708590,
    "ok": 1798682354
   },
   "musicOMH": {
    "count": 20,
-   "err": "",
+   "err": "ValueError: не разобрать ленту: <unknown>:2:116: not well-formed (invalid token)",
+   "err_ts": 1798708589,
    "ok": 1798682351
   },
   "out out - music done": {
    "count": 10,
    "err": "",
-   "ok": 1798682360
+   "ok": 1798708596
   },
   "Альбомы по пятницам (TG)": {
    "count": 20,
    "err": "",
-   "ok": 1798682364
+   "ok": 1798708673
   },
   "Афиша Daily": {
    "count": 5,
-   "err": "HTTPError: 404 Client Error: Not Found for url: https://daily.afisha.ru/rss/",
-   "err_ts": 1798682363,
+   "err": "ConnectTimeout: HTTPSConnectionPool(host='daily.afisha.ru', port=443): Max retries exceeded with url: /rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='daily.afisha.ru', port=443) at 0x7f09a",
+   "err_ts": 1798708672,
    "ok": 1796105623
   },
   "Родной звук (TG)": {
-   "count": 9,
+   "count": 11,
    "err": "",
-   "ok": 1798682366
+   "ok": 1798708675
   },
   "Сломанные пляски (TG)": {
    "count": 17,
    "err": "",
-   "ok": 1798682365
+   "ok": 1798708674
   },
   "см. слушал (TG)": {
    "count": 11,
    "err": "",
-   "ok": 1798682366
+   "ok": 1798708676
   }
  },
  "heartbeat": "2026-12-31",
@@ -507,6 +509,7 @@
   "1b72812662be": 1798380174.9967794,
   "1b72f798cf78": 1796105610.013057,
   "1b7c2de8e8b0": 1797633892.4684522,
+  "1b9c3a12a44d": 1798708675.0168853,
   "1ba0d1640172": 1797875174.4914615,
   "1bb30eb9c114": 1798229003.3568916,
   "1bc735f80ff1": 1797065085.6385288,
@@ -1983,7 +1986,6 @@
   "8d9b77ff3042": 1797633891.9387324,
   "8da05097979b": 1797008501.432933,
   "8db96f2ccf5a": 1798491833.2347395,
-  "8dc2ef298737": 1794794875.4739697,
   "8ddde9deedf8": 1795464616.9241354,
   "8de6137c4d02": 1797445630.5713904,
   "8e01161253ec": 1795464619.6348572,
@@ -2497,6 +2499,7 @@
   "b31a4c878291": 1795135024.3519397,
   "b3276eeae1d2": 1796263603.6889904,
   "b3383421c334": 1797875192.6067955,
+  "b359a9f4964f": 1798708591.2270923,
   "b38be568f3a0": 1796180731.490013,
   "b3944ce4c663": 1795192000.202732,
   "b39af189aa79": 1795111696.6829934,
@@ -3203,6 +3206,7 @@
   "ee4aef370075": 1797603405.9607193,
   "ee633b251b3c": 1794998153.3816564,
   "ee822d74413f": 1797515270.050324,
+  "ee8afff22f34": 1798708675.126063,
   "ee8d93e1b944": 1797350679.9920788,
   "eea8b1216b5f": 1796105609.9353232,
   "eeaacaf58349": 1796263603.6890078,
@@ -3334,7 +3338,6 @@
   "f7e28d446b18": 1796683711.8217294,
   "f7f3d2ac9740": 1796105618.1579628,
   "f80359265400": 1796683703.4084566,
-  "f81a0f13d5df": 1794794875.6011918,
   "f85db0262e20": 1797008510.2607012,
   "f87414676a42": 1797065070.535869,
   "f89a3e8554c0": 1796263603.6889822,
